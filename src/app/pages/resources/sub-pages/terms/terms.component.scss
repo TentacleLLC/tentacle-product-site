@@ -1,0 +1,45 @@
+@import "../../../../styles/theme.scss";
+
+.terms-page-wrapper {
+    min-height: 1000px;
+    width: 100%;
+    padding: 0px 32px;
+    @media screen and (max-width: 800px) {
+        padding: 0px 16px;
+        min-height: 100%;
+    }
+}
+
+.terms-page-content {
+    max-width: 1280px;
+    margin: 90px auto;
+    @media screen and (max-width: 800px) {
+        margin: 48px auto;
+    }
+}
+
+.terms-header {
+    display: block;
+}
+.terms-sub-header {
+    margin-bottom: 40px;
+    font-weight: 100;
+}
+
+.terms-widget-wrapper {
+     border: 1px solid $waveCrest;
+    padding: 24px 32px;
+    border-radius: 8px;
+    background: $waveWash;
+    margin-bottom: 32px;
+    box-shadow: 5px 6px 11px rgb(238 238 238 / 49%);
+    border-radius: 8px;
+    .term {
+        font-size: 16px;
+        margin-bottom: 8px;
+        font-weight: 600;
+    }
+    .definition {
+        font-weight: 100;
+    }
+}

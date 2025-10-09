@@ -1,0 +1,15 @@
+<div class="core-functionalities-wrapper">
+  <div class="title-container">
+    <h2 class="title">{{ sectionTitle }}</h2>
+  </div>
+  <div class="content-card-container">
+    <div *ngFor="let card of contentCards" (click)="jumpToSection(card.jumpId)">
+      <content-card
+        class="core-card"
+        [title]="card.title"
+        [body]="card.body"
+        [iconName]="card.icon"
+      ></content-card>
+    </div>
+  </div>
+</div>

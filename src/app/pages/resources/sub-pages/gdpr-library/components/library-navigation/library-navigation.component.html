@@ -1,0 +1,62 @@
+<div class="navigation-container tentacle-pre-launch-page-card" style="border-radius: 6px;">
+  <div class="navigation-header">
+    <div [ngClass]="{ 'navigation-button': true, 'active-button': showChapters }" (click)="changeNavigationType('chapters')">
+      Chapters
+    </div>
+    <div [ngClass]="{ 'navigation-button': true, 'active-button': showRecitals }" (click)="changeNavigationType('recitals')">
+      Recitals
+    </div>
+  </div>
+  <div class="navigation-content">
+    <ng-container *ngIf="showChapters">
+      <mat-accordion multi>
+        <ng-container *ngFor="let chapter of chapterData">
+          <mat-expansion-panel class="chapter-select">
+            <mat-expansion-panel-header class="panel-header">
+              <div class="select-header">
+                <div class="chapter-number">{{ chapter.chapter }}</div>
+                <div class="chapter-title">{{ chapter.title }}</div>
+              </div>
+            </mat-expansion-panel-header>
+            <div>
+              <!-- Display articles under sections -->
+              <ng-container *ngIf="chapter.sections">
+                <ng-container *ngFor="let section of chapter.sections">
+                  <div class="section-container">
+                    <div class="section-name">{{ section.section }}</div>
+                    <ng-container *ngFor="let article of section.articles">
+                      <div class="section-article-link">
+                        <a (click)="navigateToContent('article', article)">
+                          Article {{ article }}
+                          <br />
+                          <span class="article-title">{{ printArticleTitle(article) }}</span>
+                        </a>
+                      </div>
+                    </ng-container>
+                  </div>
+                </ng-container>
+              </ng-container>
+              <!-- Display articles without sections -->
+              <ng-container *ngFor="let article of chapter.articles">
+                <div class="article-link">
+                  <a (click)="navigateToContent('article', article)">
+                    Article {{ article }}
+                    <br />
+                    <span class="article-title">{{ printArticleTitle(article) }}</span>
+                  </a>
+                </div>
+              </ng-container>
+            </div>
+          </mat-expansion-panel>
+        </ng-container>
+      </mat-accordion>
+    </ng-container>
+    <ng-container *ngIf="showRecitals">
+      <div class="recital-boxes">
+        <ng-container *ngFor="let recital of recitalArray">
+          <div class="recital-box" (click)="navigateToContent('recital', recital)">{{ recital }}</div>
+        </ng-container>
+      </div>
+    </ng-container>
+  </div>
+</div>

@@ -1,0 +1,44 @@
+@import "../../../../styles/theme.scss";
+
+.core-functionalities-wrapper {
+  background-color: $tideWhite;
+  padding: 58px 35px;
+  width: 100%;
+  border-top: 1px solid $waveCrest;
+  border-bottom: 1px solid $waveCrest;
+
+  @media only screen and (min-width: $sm-laptop) {
+    padding: 80px 50px 118px 50px;
+  }
+}
+
+.title-container {
+  display: flex;
+  margin-bottom: 40px;
+  justify-content: center;
+
+  .title {
+    font-size: 26px;
+    font-weight: 600;
+    padding-bottom: 20px;
+  }
+}
+
+.content-card-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  /* grid-template-columns: repeat(3, 1fr); */
+  grid-column-gap: 60px;
+  grid-row-gap: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.core-card {
+  margin-bottom: 60px;
+  cursor: pointer;
+}
+
+.core-card:last-child {
+  margin-right: 0;
+}

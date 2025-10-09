@@ -1,0 +1,40 @@
+<div class="sub-feature-content-wrapper">
+    <div style="width: 100%;">
+        <div class="content" style="width:100%;padding: 10px 0px 10px 10px;">
+            <h2 class="title" style="margin:0px;">{{sectionTitle}}</h2>
+            <div style="width: 80%;">
+                <p class="copy">
+                    {{sectionDescription}}
+                </p>
+            </div>
+        </div>
+        <div #twoWayAnimation class="two-column-street">
+            <div class="column">
+                <div class="header">
+                    <div #assessorAnimation class="animation" (click)="onClickReplayTwoWayLottie()">
+                        <ng-lottie [options]="assessorLottie" [width]="500" [height]="400" (animationCreated)="assessorAnimationCreated($event)"></ng-lottie>
+                    </div>
+                    <div class="title">
+                        {{assessorTitle}}
+                    </div>
+                </div>
+                <div class="points">
+                    <div *ngFor="let p of assessorPoints" class="point">{{p.point}}</div>
+                </div>
+            </div>
+            <div class="column">
+                <div class="header">
+                    <div #assessedAnimation class="animation" style="height: 46px;width: 141px;" (click)="onClickReplayTwoWayLottie()">
+                        <ng-lottie [options]="assessedLottie" [width]="500" [height]="400" (animationCreated)="assessedAnimationCreated($event)"></ng-lottie>
+                    </div>
+                    <div class="title">
+                        {{assessedTitle}}
+                    </div>
+                </div>
+                <div class="points">
+                    <div *ngFor="let p of assessedPoints" class="point blue">{{p.point}}</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

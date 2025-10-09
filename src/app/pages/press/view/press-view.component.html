@@ -1,0 +1,22 @@
+<div class="ten-blog-navigation-bar">
+  <a href="/press">Back to Press</a>
+</div>
+
+<div class="tentacle-blog-post-wrapper">
+  <ng-container *ngIf="releaseData">
+    <ng-container *ngIf="!releaseData.pageH1">
+      <h1 class="blog-title">{{ releaseData.name }}</h1>
+    </ng-container>
+    
+    <ng-container *ngIf="releaseData.pageH1">
+      <h1 class="page-h1">{{ releaseData.pageH1 }}</h1>
+      <div class="blog-title">{{ releaseData.name }}</div>
+    </ng-container>
+    
+    <div class="published-date">
+      Published: {{ releaseData.date }} on: {{ releaseData.author }}
+    </div>
+  </ng-container>
+  <div markdown class="blog-body" [src]="releasePath"></div>
+</div>
+<conversion-bar></conversion-bar>

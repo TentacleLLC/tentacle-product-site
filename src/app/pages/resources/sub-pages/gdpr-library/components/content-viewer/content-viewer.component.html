@@ -1,0 +1,102 @@
+<div class="viewer-container tentacle-pre-launch-page-card">
+  <!-- Article View -->
+  <ng-container *ngIf="currentArticle">
+    <div class="chapter-link-wrapper">
+      <a
+      class="chapter-link"
+      (click)="navigateToContent('chapter', currentArticle.chapter)"
+    >
+      See Chapter {{ currentArticle.chapter }} Index
+    </a>
+    </div>
+    <div class="content-header">
+      <div class="content-number">Article {{ currentArticle.name }}</div>
+      <div class="content-title">{{ currentArticle.title }}</div>
+    </div>
+    <hr />
+    <!-- Article Text -->
+    <ng-container
+      *ngFor="
+        let requirement of currentArticle.requirements | keyvalue: keyValueComparator
+      "
+    >
+      <div class="text-content">
+        <div class="requirement-text">
+          <span *ngIf="requirement.value.name">{{ requirement.value.name }} &nbsp;</span>
+          <span [innerHTML]="parseArticleDetails(requirement.value.details)"></span>
+        </div>
+        <ng-container
+          *ngFor="let subrequirement of requirement.value.subrequirements | keyvalue"
+        >
+          <div class="subrequirement-text">
+            <span *ngIf="subrequirement.value.number">
+              {{ subrequirement.value.number }} &nbsp;
+            </span>
+            <span [innerHTML]="parseArticleDetails(subrequirement.value.details)"></span>
+          </div>
+        </ng-container>
+      </div>
+    </ng-container>
+  </ng-container>
+
+  <!-- Chapter View -->
+  <ng-container *ngIf="currentChapter">
+    <div class="chapter-navigation"></div>
+    <div class="content-header">
+      <div class="content-number">{{ currentChapter.chapter }}</div>
+      <div class="content-title">{{ currentChapter.title }}</div>
+    </div>
+    <hr />
+
+    <!-- Display articles under sections -->
+    <ng-container *ngIf="currentChapter.sections">
+      <ng-container *ngFor="let section of currentChapter.sections">
+        <div class="section-content">
+          <div class="section-header">
+            <span class="section-name">{{ section.section }} - </span>
+            <span class="section-title">{{ section.title }}</span>
+          </div>
+          <ul>
+            <ng-container *ngFor="let article of section.articles">
+              <li>
+                <a (click)="navigateToContent('article', article)">
+                  Article {{ article }}
+                  <span class="article-title">- {{ retrieveArticleTitle(article) }}</span>
+                </a>
+              </li>
+            </ng-container>
+          </ul>
+        </div>
+      </ng-container>
+    </ng-container>
+
+    <!-- Display articles without sections -->
+    <ng-container *ngFor="let article of currentChapter.articles">
+      <div class="chapter-index-link">
+        <a (click)="navigateToContent('article', article)">
+          Article {{ article }}
+          <span class="article-title">- {{ retrieveArticleTitle(article) }}</span>
+        </a>
+      </div>
+    </ng-container>
+  </ng-container>
+
+  <!-- Recital View -->
+  <ng-container *ngIf="currentRecital">
+    <div class="content-header">
+      <div class="content-number">
+        Recital {{ trimRecitalNumber(currentRecital.name) }}
+      </div>
+    </div>
+    <hr />
+    <!-- Recital Text -->
+    <div class="text-content">
+      <div class="requirement-text" [innerHTML]="parseArticleDetails(currentRecital.details)"></div>
+      <div
+        *ngIf="currentRecital.secondParagraph"
+        class="recital-second-paragraph"
+        [innerHTML]="parseArticleDetails(currentRecital.secondParagraph)"
+      ></div>
+    </div>
+  </ng-container>
+</div>

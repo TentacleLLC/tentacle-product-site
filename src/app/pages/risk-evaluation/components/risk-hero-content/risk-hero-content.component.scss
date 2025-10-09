@@ -1,0 +1,169 @@
+@import '../../../../styles/theme.scss';
+
+.features-hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 34px 25px 5px 25px;
+  overflow: hidden;
+  background: #fffef7;
+  background-image: url('../../../../../assets/backgrounds/imgBackgroundOrangeWave.svg');
+  background-size: auto;
+  background-position-y: bottom;
+  background-position-x: center;
+  min-height: 420px;
+
+
+  @media only screen and (min-width: 1600px) {
+    padding: 60px 225px 0 225px;
+    min-height: 960px;
+    background-size: cover;
+    background-position-y: bottom;
+  }
+
+  @media only screen and (min-width: 500px) {
+    min-height: 488px;
+  }
+
+  @media only screen and (min-width: 768px) {
+    min-height: 500px;
+  }
+
+  @media only screen and (min-width: 1440px) {
+    min-height: 660px;
+  }
+
+  .hero-title {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    max-width: 500px;
+    line-height: 34px;
+    margin-top: 20px;
+    color: $abyss;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 34px;
+      margin-bottom: 20px;
+      max-width: none;
+    }
+
+    @media only screen and (min-width: $lg-laptop) {
+      max-width: none;
+    }
+  }
+
+  .hero-cta {
+    font-size: 16px;
+    font-weight: 200;
+    padding: 10px 0px 18px 0px;
+    margin-bottom: 8px;
+    color: #5E6473;
+    text-align: center;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 18px;
+      max-width: 1170px;
+      line-height: 32px;
+    }
+  }
+
+  .hero-image {
+    margin-bottom: -10px;
+    max-height: 600px;
+    width: 100%;
+    max-width: 1000px;
+    border-top: 1px solid #eff0f4;
+    border-left: 1px solid #eff0f4;
+    border-right: 1px solid #eff0f4;
+    img {
+      height: 100%;
+      width: 100%;
+    }
+  }
+}
+
+.hero-action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0px 0px 32px;
+  width: 100%;
+
+  @media only screen and (min-width: 500px) {
+    flex-direction: row;
+    align-items: flex-start;
+    width: max-content;
+  }
+
+  .action-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    &:first-child {
+      margin-bottom: 16px;
+    }
+
+    @media only screen and (min-width: 500px) {
+      width: inherit;
+
+      &:first-child {
+        margin-bottom: 0;
+        margin-right: 32px;
+      }
+    }
+  }
+}
+
+.cta-button {
+  background-color: $clover-green;
+  border: none;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: $tideWhite;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  width: 100%;
+
+  @media only screen and (min-width: 500px) {
+    width: max-content;
+  }
+}
+
+.cta-button-outline {
+  background-color: $abyss;
+  border: 1px solid $clover-green;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 13px;
+  color: $tideWhite;
+  text-decoration: none;
+  z-index: 200;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+
+  @media only screen and (min-width: 500px) {
+    width: max-content;
+  }
+}
+
+.premium-callout {
+  color: #4f5157;
+  font-size: 10px;
+  font-weight: 300;
+  font-style: italic;
+  margin-top: 8px;
+  display: none;
+
+  @media only screen and (min-width: 500px) {
+    display: block;
+  }
+}

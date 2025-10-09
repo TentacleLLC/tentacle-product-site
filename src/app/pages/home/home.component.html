@@ -1,0 +1,23 @@
+<!-- <div *ngIf="showVideo" class="tentacle-video-overlay">
+  <div class="close-video" (click)="onClickCloseVideo()">
+    <img class="close-overlay-btn" src="../../../assets/icons/circle-close.svg" alt="dismiss">
+  </div>
+  <div class="video">
+    <div>
+      <iframe *ngIf="aBVideoResult" src="https://player.vimeo.com/video/511181252" width="100%" height="360"
+        frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+      <iframe *ngIf="!aBVideoResult" src="https://player.vimeo.com/video/511191949" width="100%" height="360"
+        frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</div> -->
+
+<div>
+  <particle-generator *ngIf="lazy"></particle-generator>
+  <home-hero></home-hero>
+  <testimonial-strip></testimonial-strip>
+  <find-solution *ngIf="lazy"></find-solution>
+  <framework-offerings *ngIf="lazy"></framework-offerings>
+  <connections-overview *ngIf="lazy"></connections-overview>
+  <conversion-bar *ngIf="lazy"></conversion-bar>
+</div>

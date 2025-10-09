@@ -1,0 +1,26 @@
+<div class="page-container">
+  <div class="library-header">
+    <h1>GDPR Documentation</h1>
+  </div>
+  <div class="gdpr-library-wrapper">
+    <div class="navigation-wrapper">
+      <library-navigation
+        [articleKeys]="articleKeys"
+        [articleIndex]="articleIndex"
+        [chapterData]="chapterData"
+        [navigateToContent]="navigateToContent"
+        [showingRecitals]="showingRecitals"
+      ></library-navigation>
+    </div>
+    <div class="content-wrapper">
+      <content-viewer
+        [currentChapter]="currentChapter"
+        [currentArticle]="currentArticle"
+        [currentRecital]="currentRecital"
+        [navigateToContent]="navigateToContent"
+        [articleKeys]="articleKeys"
+        [articleIndex]="articleIndex"
+      ></content-viewer>
+    </div>
+  </div>
+</div>

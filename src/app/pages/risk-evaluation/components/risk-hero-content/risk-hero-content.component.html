@@ -1,0 +1,21 @@
+<div class="features-hero-wrapper">
+  <h1 class="hero-title">{{ heroTitle }}</h1>
+  <div class="hero-cta">{{ heroSubTitle }}</div>
+  <div class="hero-action-container">
+    <div class="action-content">
+      <button class="cta-button" (click)="onClickHeroConversion()">
+        Get Started for Free
+      </button>
+      <div class="premium-callout">Try it free. No card required. Instant setup.</div>
+    </div>
+    <div class="action-content">
+      <a routerLink="/schedule-demo" class="cta-button-outline"> Schedule a Demo </a>
+    </div>
+  </div>
+  <div #heroAnimation class="hero-image" (click)="onClickReplayHeroLottie()">
+    <ng-lottie
+      [options]="options"
+      (animationCreated)="animationCreated($event)"
+    ></ng-lottie>
+  </div>
+</div>

@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  # Triggers the workflow on any push to main
+  workflow_dispatch:
+  pull_request:
+    types: [opened, ready_for_review]
+    branches: 
+      - main
+    paths:
+      - '**'
+  push:
+    branches: 
+      - main
+      - prod-site-v2
+    paths:
+      - '**'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          
+      - name: Cache node modules
+        uses: actions/cache@v4
+        with:
+          path: ~/.npm
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
+    
+      - name: Install packages
+        run: npm i
+  
+      - name: Run tests
+        run: NODE_OPTIONS=--openssl-legacy-provider npm run test:ci 
+        

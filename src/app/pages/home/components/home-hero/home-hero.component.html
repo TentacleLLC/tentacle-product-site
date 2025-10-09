@@ -1,0 +1,26 @@
+<div class="landing-hero-wrapper">
+  <div class="content-area">
+    <h1 class="hero-title">{{ heroTitle }}</h1>
+    <h2 class="hero-subtitle">{{ heroContent.heroSubtitle }}</h2>
+    <div class="hero-action-container">
+      <button class="cta-button" (click)="onClickHeroConversion()">
+        {{ heroContent.callToAction }}
+      </button>
+      <a routerLink="/schedule-demo" (click)="onClickDemo()" class="cta-button-outline">
+        {{ heroContent.scheduleDemo }}
+      </a>
+    </div>
+  </div>
+  <div
+    #heroAnimation
+    *ngIf="showAnimation"
+    class="hero-image"
+    (click)="onClickReplayHeroLottie()"
+  >
+    <div class="nav-fix"></div>
+    <ng-lottie
+      [options]="options"
+      (animationCreated)="animationCreated($event)"
+    ></ng-lottie>
+  </div>
+</div>

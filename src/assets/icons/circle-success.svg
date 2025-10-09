@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="22px" viewBox="0 0 22 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group</title>
+    <g id="Linear" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-dasharray="0,0" stroke-linecap="round" stroke-linejoin="round">
+        <g id="Essetional" transform="translate(-781.000000, -189.000000)" fill-rule="nonzero" stroke="#292D32" stroke-width="1.5">
+            <g id="Group" transform="translate(782.000000, 190.000000)">
+                <path d="M20,10 C20,4.5 15.5,0 10,0 C4.5,0 0,4.5 0,10 C0,15.5 4.5,20 10,20 C15.5,20 20,15.5 20,10 Z" id="Vector"></path>
+                <path d="M5.75,10.0000439 L8.57999992,12.8300438 L14.25,7.17004395" id="Vector"></path>
+            </g>
+        </g>
+    </g>
+</svg>

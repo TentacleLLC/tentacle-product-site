@@ -1,0 +1,33 @@
+<hero-banner
+  [iconName]="heroBanner.iconName"
+  [heading]="heroBanner.heading"
+  [subtitle]="heroBanner.subtitle"
+>
+</hero-banner>
+
+<div class="standard-page-wrapper">
+  <div class="ten-blog-card-wrapper">
+    <ng-container *ngIf="blogEntries">
+      <a
+        href="blog/post/{{ blog.url }}"
+        class="ten-blog-card"
+        *ngFor="let blog of blogEntries"
+      >
+        <div class="title">{{ blog?.name }}</div>
+        <div class="date">Published: {{ blog?.date }}</div>
+        <div
+          class="category"
+          [ngClass]="{
+            equality: blog.category === 'Equality',
+            voices: blog.category === 'Tentacle Voices',
+            security: blog.category === 'Security',
+            general: blog.category === 'General'
+          }"
+        >
+          {{ blog?.category }}
+        </div>
+        <div class="preview">{{ blog?.preview }}</div>
+      </a>
+    </ng-container>
+  </div>
+</div>

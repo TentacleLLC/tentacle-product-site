@@ -1,0 +1,8 @@
+enum CookieTypes {
+  CONSENT = 'COOKIE_CONSENT',
+  EMAIL = 'EMAIL_SUBMITTED',
+  WELCOME = 'WELCOME_SUBMITTED',
+  FEEDBACK = 'FEEDBACK_SUBMITTED'
+};
+
+export default CookieTypes;

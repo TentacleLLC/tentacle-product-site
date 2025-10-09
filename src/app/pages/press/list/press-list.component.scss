@@ -1,0 +1,79 @@
+@import '../../../styles/theme.scss';
+
+.ten-blog-card-wrapper {
+  margin: 0 auto;
+  margin-top: 64px;
+  display: grid;
+
+  @media only screen and (min-width: $mobile) {
+    padding: 0px 30px;
+  }
+
+  @media only screen and (min-width: $tablet) {
+    padding: 0px 30px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    grid-template-columns: repeat(2, 25fr);
+    grid-column-gap: 56px;
+    padding-bottom: 230px;
+  }
+}
+
+.ten-blog-card {
+  display: inline-block;
+  width: 100%;
+  border: 1px solid $light-blue;
+  padding: 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 64px;
+  box-shadow: 5px 9px 11px rgb(175 175 175 / 10%);
+  text-decoration: none !important;
+  color: inherit;
+  .title {
+    font-size: $md-text;
+    font-weight: 500;
+    color: inherit;
+  }
+  .date {
+    font-size: 12px;
+    font-weight: 100;
+    margin-bottom: 20px;
+    margin-top: 7px;
+  }
+  .category {
+    height: 31px;
+    width: max-content;
+    padding: 0 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: grey;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 11px;
+    margin-bottom: 20px;
+    &.equality {
+      background: #bdd4f3;
+      color: #112c51;
+    }
+    &.voices {
+      background: #e9f3cc;
+      color: #4f6903;
+    }
+    &.security {
+      background: #f5c6c6;
+      color: #9c4141;
+    }
+    &.general {
+      background: #e9f3cc;
+      color: #4f6903;
+    }
+  }
+  .preview {
+    color: $dark-gray;
+    font-size: 14px;
+    font-weight: 100;
+  }
+}

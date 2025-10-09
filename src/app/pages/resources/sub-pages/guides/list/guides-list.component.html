@@ -1,0 +1,22 @@
+<hero-banner
+  [iconName]="heroBanner.iconName"
+  [heading]="heroBanner.heading"
+  [subtitle]="heroBanner.subtitle"
+>
+</hero-banner>
+
+<div class="standard-page-wrapper">
+  <div class="ten-blog-card-wrapper">
+    <ng-container *ngIf="guides">
+      <a
+        href="resources/guides/guide/{{ g.url }}"
+        class="ten-blog-card"
+        *ngFor="let g of guides"
+      >
+        <div class="title">{{ g?.name }}</div>
+        <div class="date">Published: {{ g?.date }}</div>
+        <div class="preview">{{ g?.preview }}</div>
+      </a>
+    </ng-container>
+  </div>
+</div>

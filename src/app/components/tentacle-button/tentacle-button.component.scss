@@ -1,0 +1,41 @@
+@import '../../styles/theme.scss';
+
+.standard-button, .alt-lavender, .alt-green {
+  border-radius: 5px;
+  width: 100%;
+  text-align: center;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  font-size: $standard-text;
+  font-weight: 600;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.standard-button {
+  background-color: $green-600;
+  color: $white;
+
+  a {
+    color: $white;
+  }
+}
+
+.alt-lavender {
+  border: 1px solid $lavender;
+  color: red;
+
+  a {
+    color: $lavender;
+  }
+}
+
+.alt-green {
+  border: 1px solid $clover-green;
+
+  a {
+    color: $clover-green;
+  }
+}

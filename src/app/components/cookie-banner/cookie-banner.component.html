@@ -1,0 +1,7 @@
+<div class="tentacle-cookie-consent-banner" *ngIf="!isConsented">
+  <div class="message">
+    We use cookies to improve user experience, assist in our marketing efforts, and analyze website traffic. For these reasons, we may share your site usage data with our analytics partners. See our
+    <a href="/cookie-policy">Cookie Policy</a>
+  </div>
+  <div class="action" (click)="acknowledgeUserConsent()">Agree</div>
+</div>

@@ -1,0 +1,196 @@
+@import '../../../../styles/theme.scss';
+
+.landing-hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  overflow: hidden;
+  background-image: url('../../../../../assets/backgrounds/imgBackgroundDarkWave.svg');
+  background-position: bottom;
+  background-size: cover;
+  min-height: 420px;
+
+  @media only screen and (min-width: $lg-view) {
+    flex-direction: column;
+    padding: 4rem;
+    min-height: 600px;
+  }
+
+  @media only screen and (min-width: $xl-view) {
+    flex-direction: row;
+    min-height: 800px;
+
+    :first-child {
+      margin-right: 48px;
+    }
+  }
+
+  .content-area {
+    max-width: 520px;
+  }
+
+  .hero-title {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 auto 16px auto;
+    color: $tideWhite;
+    max-width: 350px;
+
+    @media only screen and (min-width: $md-view) {
+      font-size: $lg-hero-text;
+      max-width: 450px;
+    }
+    
+    @media only screen and (min-width: $xl-view) {
+      text-align: left;
+      margin: 0 0 16px 0;
+    }
+  }
+
+  .hero-subtitle {
+    font-size: $md-text;
+    font-weight: 300;
+    color: $tideWhite;
+    text-align: left;
+    line-height: $body-line-height;
+    max-width: 350px;
+    margin: 0 auto;
+
+    @media only screen and (min-width: $md-view) {
+      font-size: $lg-text;
+      text-align: center;
+      max-width: none;
+    }
+    
+    @media only screen and (min-width: $xl-view) {
+      text-align: left;
+      margin: 0;
+    }
+  }
+
+  .hero-image {
+    display: none;
+    max-height: 700px;
+    margin-bottom: 0px;
+    width: 100%;
+    max-width: 696px;
+    background: $tideWhite;
+    box-shadow: 0px 0px 20px rgb(47 54 61 / 55%);
+    transform: translateY(10px);
+    z-index: 130;
+    contain: content;
+    img {
+      height: 100%;
+      width: 100%;
+    }
+
+    @media only screen and (min-width: $md-view) {
+      display: block;
+      max-width: 920px;
+    }
+  }
+}
+
+.hero-action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 32px auto;
+  width: 100%;
+
+  :first-child {
+    margin-bottom: 16px;
+  }
+
+  @media only screen and (min-width: $md-view) {
+    flex-direction: row;
+
+    :first-child {
+      margin-right: 24px;
+      margin-bottom: 0;
+    }
+  }
+
+  @media only screen and (min-width: $xl-view) {
+    margin: 32px 0 0 0;
+    width: 90%;
+  }
+}
+
+// .video-link {
+//   color: $white;
+//   font-weight: 300;
+//   cursor: pointer;
+//   display: flex;
+//   align-items: center;
+//   font-size: 10px;
+//   margin-top: 8px;
+//   display: none;
+
+//   @media only screen and (min-width: 600px) {
+//     display: block;
+//   }
+// }
+
+.landing-button-row {
+  display: flex;
+  margin-bottom: 48px;
+
+  @media only screen and (max-width: $tablet) {
+      flex-direction: column-reverse;
+      justify-content: center;
+      margin-bottom: 24px;
+  }
+}
+
+.cta-button {
+  background-color: $green-600;
+  border: none;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: $sm-text;
+  color: $tideWhite;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  width: 100%;
+  z-index: 200;
+
+  @media only screen and (min-width: $lg-view) {
+    font-size: $standard-text;
+    width: 50%;
+  }
+}
+
+.cta-button-outline {
+  background-color: $abyss;
+  border: 1px solid $green-600;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: $sm-text;
+  color: $tideWhite;
+  text-decoration: none;
+  z-index: 200;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+
+  @media only screen and (min-width: $lg-view) {
+    font-size: $standard-text;
+    width: 50%;
+  }
+}
+
+.nav-fix {
+  height: 50px;
+  width: 4.553%;
+  background: #2a323b;
+  position: absolute;
+  bottom: 0px;
+}

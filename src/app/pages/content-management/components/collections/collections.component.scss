@@ -1,0 +1,112 @@
+@import "../../../../styles/theme.scss";
+
+.collections-wrapper {
+  background-color: #F8F9FA;
+  width: 100%;
+  padding: 80px 0px 110px 10px;
+  border-top: 1px solid $waveCrest;
+
+  @media only screen and (max-width: 960px) {
+    padding: 0px 0px 50px 0px;
+  }
+}
+
+.collections-content {
+    max-width: 1270px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  
+    @media only screen and (min-width: $sm-laptop) {
+      padding: 0px;
+      flex-direction: row;
+    }
+}
+
+.content {
+    padding-right: 110px;
+    margin-bottom: 30px;
+      .title {
+        font-weight: bold;
+        font-size: 26px;
+        padding: 30px 0px 20px 0px;
+        line-height: 1.4;
+        @media only screen and (max-width: 960px) {
+            font-size: 26px;
+            padding: 0px 0px 20px 0px;
+            line-height: 1.8;
+          }
+      }
+      .copy {
+        color: $dark-gray;
+        font-weight: 300;
+        line-height: 36px;
+      }
+      @media only screen and (max-width: 960px) {
+        padding: 60px 30px 10px 30px;
+        width: 100%;
+      }
+  }
+
+  .collections-half-card {
+    display: block;
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 40px;
+
+    @media only screen and (min-width: $sm-laptop) {
+       display: none;
+    }
+    @media only screen and (max-width: 560px) {
+        width: 100%;
+        border-bottom: 1px solid #e7e7e7;
+        padding: 0px 17px;
+      }
+  
+    img {
+      width: 100%;
+    }
+  }
+
+  .collections-card {
+    padding-top: 28px;
+    display: none;
+    min-width: 420px;
+    min-height: 414px;
+
+    @media only screen and (min-width: $sm-laptop) {
+        padding-top: 48px;
+        display: block;
+    }
+  
+    img {
+      max-width: 420px;
+    }
+  }
+
+.collections-image {
+    padding: 0px 0px 0px 0px;
+}
+
+.cta-wrapper {
+    max-width: 340px;
+
+    @media only screen and (max-width: 960px) {
+        max-width: 100%;
+        padding: 0px 30px;
+    }
+}
+
+.bounce-transition {
+  animation: bounce;
+  animation-duration: 0.8s;
+  animation-fill-mode: forwards;
+  animation-timing-function: ease;
+}
+
+@keyframes bounce {
+  0%  {transform: translateY(0); opacity: 0;} 
+  40% {transform: translateY(-10px);} 
+  100%  {transform: translateY(0); opacity: 1;} 
+} 

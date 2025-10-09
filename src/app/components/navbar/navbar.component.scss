@@ -1,0 +1,264 @@
+@import '../../styles/theme.scss';
+
+.navbar-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  position: relative;
+  width: 100%;
+  background: $trench;
+  padding: 0 32px;
+  z-index: 800;
+  position: fixed;
+  top: 0;
+}
+
+.logo-container {
+  cursor: pointer;
+  padding-top: 4px;
+}
+
+.logo-svg {
+  height: 32px;
+  width: 162px;
+}
+
+.vertical-divider {
+  height: 40px;
+  background-color: $scubaDiver;
+  width: 1px;
+  margin-right: 32px;
+  position: relative;
+}
+
+.horizontal-divider {
+  height: 1px;
+  width: 100%;
+  background-color: $scubaDiver;
+  margin: 16px 0px;
+  position: relative;
+}
+
+.nav-item-container {
+  display: none;
+
+  @media only screen and (min-width: $lg-view) {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-right: 2.5rem;
+  font-family: $Poppins;
+  font-weight: 400;
+  font-size: $sm-text;
+  color: $tideWhite;
+  cursor: pointer;
+  text-decoration: none;
+
+  @media only screen and (min-width: $xl-view) {
+    font-size: $standard-text;
+  }
+}
+
+.sign-in {
+  margin-right: 0;
+}
+
+.registration-button {
+  background-color: $green-700;
+  border-radius: 6px;
+  margin-left: 40px;
+  margin-right: 0;
+  padding: 0.25rem 1rem;
+  color: $tideWhite;
+  font-size: 14px;
+  text-align: center;
+  align-items: center;
+}
+
+.mobile-nav-container {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  justify-content: space-between;
+  padding: 2rem;
+  margin-top: 62px;
+}
+
+
+.hamburger-button {
+  display: flex;
+  flex-direction: column;
+  height: 19px;
+  justify-content: space-between;
+  z-index: 801;
+  position: fixed;
+  right: 32px;
+  top: 32px;
+
+  @media only screen and (min-width: $lg-view) {
+    display: none;
+  }
+}
+
+.mobile-nav-item {
+  display: flex;
+  align-items: center;
+  font-size: $md-text;
+  margin: 8px 0px;
+}
+
+.menu-arrow {
+  margin-left: 1rem;
+  width: 24px;
+  height: 24px;
+}
+
+.mobile-dropdown {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1rem;
+  margin-left: 1rem;
+
+  .mobile-dropdown-item {
+    font-size: $standard-text;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    color: $tideWhite;
+  }
+}
+
+.bar {
+  height: 3px;
+  width: 24px;
+  opacity: 1;
+  background: $white;
+  border-radius: 5px;
+
+  &.hide {
+    opacity: 0;
+  }
+  &.rotate-forward {
+    -webkit-transform: translateY(8px) rotate(45deg);
+    transform: translateY(8px) rotate(45deg);
+    background: $white;
+    transition: all 650ms cubic-bezier(1, -0.16, 0.39, 0.95) 0ms;
+  }
+  &.rotate-back {
+    -webkit-transform: translateY(-8px) rotate(-45deg);
+    transform: translateY(-8px) rotate(-45deg);
+    background: $white;
+    transition: all 650ms cubic-bezier(1, -0.16, 0.39, 0.95) 0ms;
+  }
+}
+
+.tentacle-mobile-menu-wrapper {
+  position: fixed;
+  top: 15px;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background: rgb(35 46 53 / 95%);
+  backdrop-filter: blur(6px);
+  z-index: 800;
+  backdrop-filter: blur(4px);
+  overflow: scroll;
+}
+
+.animate__slideInLeft {
+  animation-duration: 500ms;
+  animation-timing-function: cubic-bezier(1, -0.16, 0.39, 0.95);
+}
+
+::ng-deep .nav-dropdown {
+  background: $abyss;
+  max-width: none !important;
+
+  ::ng-deep a {
+    text-decoration: none;
+    font-family: $Lato;
+    font-weight: 400;
+    color: $tideWhite;
+    height: 100%;
+    line-height: 100%;
+  }
+
+  a:last-child {
+    margin-bottom: 0;
+  }
+}
+
+::ng-deep .list-menu {
+  background: $abyss !important;
+
+  ::ng-deep a {
+    text-decoration: none;
+    font-family: $Lato;
+    font-size: $standard-text;
+    font-weight: 400;
+    color: $tideWhite;
+    height: 2.5rem;
+    line-height: 2.5rem;
+  }
+}
+
+::ng-deep .mat-menu-content {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+::ng-deep .mat-menu-item {
+  padding: 0 2rem !important;
+}
+
+::ng-deep .mat-menu-item:hover {
+  background-color: $trench !important;
+}
+
+.announcement-banner {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to right, #a546f5, #426bff);
+  color: white;
+  padding: 8px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  z-index: 799;
+
+  .badge {
+    border: 2px solid white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .text a {
+    color: white;
+    text-decoration: underline;
+    font-weight: 600;
+  }
+  @media (max-width: 500px) {
+    flex-direction: column;
+    padding: 12px;
+    font-size: 13px;
+    gap: 6px;
+
+    .badge {
+      font-size: 13px;
+    }
+  }
+}

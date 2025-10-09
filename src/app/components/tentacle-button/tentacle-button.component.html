@@ -1,0 +1,12 @@
+<section *ngIf="type === 'method'">
+  <div [ngClass]="getButtonClass()">
+    <div>{{ text }}</div>
+  </div>
+</section>
+
+<section *ngIf="type !== 'method'">
+  <div [ngClass]="getButtonClass()">
+    <a [href]="link">{{ text }}</a>
+  </div>
+</section>
+

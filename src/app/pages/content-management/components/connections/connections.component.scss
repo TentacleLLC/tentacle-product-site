@@ -1,0 +1,91 @@
+@import '../../../../styles/theme.scss';
+
+.connections-wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: $white;
+  padding: $mobile-padding;
+  border-top: 1px solid #e7e7e7;
+
+  @media only screen and (min-width: $sm-laptop) {
+    padding: 95px 120px 200px 120px;
+  }
+}
+
+.title-container {
+  display: flex;
+  margin-bottom: 60px;
+  justify-content: center;
+  text-align: center;
+
+  .title {
+    font-size: 26px;
+    font-weight: bold;
+  }
+}
+
+.connected-companies-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 140px;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.company-container {
+  border-radius: 5px;
+  border: 1px solid #e7e7e7;;
+  width: 100px;
+  height: 100px;
+
+  @media only screen and (min-width: $tablet) {
+    width: 150px;
+    height: 150px; 
+  }
+}
+
+.chainlink-container {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #e7e7e7;
+}
+
+.connections-divider {
+  margin: 60px auto;
+  border: 1px solid $waveCrest;
+  max-width: 1280px;
+  width: 100%;
+}
+
+.shadow {
+  box-shadow: 7px 3px 8px rgb(34 49 73 / 7%) !important;
+}
+
+.content-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  @media only screen and (min-width: $sm-laptop) {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+  }
+}
+
+.connections-card {
+  margin-bottom: 25px;
+  max-width: 370px;
+  width: 100%;
+
+  @media only screen and (min-width: $sm-laptop) {
+    margin-right: 40px;
+    margin-bottom: 0;
+  }
+}
+
+.connections-card:last-child {
+  margin-right: 0;
+}

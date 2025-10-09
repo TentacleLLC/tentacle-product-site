@@ -1,0 +1,80 @@
+@import '../../styles/theme.scss';
+
+.content-card-wrapper {
+  border: 1px solid $waveCrest;
+  padding: 25px;
+  border-radius: 5px;
+  max-width: 100%;
+  height: 100%;
+  background: #FFFF;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.icon-shadow {
+  background: linear-gradient(45deg, #e0ebf9, #fbfbfb);
+  height: 40px;
+  width: 40px;
+  border-radius: 80%;
+  position: absolute;
+  z-index: 100;
+  transform: translate(-8px, -7px);
+  opacity: 0.5;
+}
+
+.title-container {
+  display: flex;
+  text-align: center;
+  color: $deep-blue;
+}
+
+.card-icon {
+  margin-right: 15px;
+ color: #7FAFED;
+ z-index: 200;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 16px;
+  margin-left: 3px;
+  margin-top: 2px;
+}
+
+.card-body {
+  margin-top: 20px;
+  color: #4c5665;
+  white-space: break-spaces;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 100;
+  line-height: 26px;
+
+  @media only screen and (min-width: $tablet) {
+    font-size: 16px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    font-size: 14px;
+  }
+
+  @media only screen and (min-width: $lg-laptop) {
+    font-size: 15px;
+  }
+}
+
+.dark-variant {
+  .card-icon {
+    color: $kelp-green;
+  }
+
+  .card-title {
+    color: $submarine-green;
+  }
+
+  .card-body {
+    color: $dark-gray;
+  }
+}

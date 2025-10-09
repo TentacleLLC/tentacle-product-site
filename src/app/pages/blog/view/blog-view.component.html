@@ -1,0 +1,23 @@
+<div class="ten-blog-navigation-bar">
+  <a href="/blog">Back to Blog</a>
+</div>
+
+<div class="tentacle-blog-post-wrapper">
+  <ng-container *ngIf="blogData">
+    <ng-container *ngIf="!blogData.pageH1">
+      <h1 class="blog-title">{{ blogData.name }}</h1>
+    </ng-container>
+    
+    <ng-container *ngIf="blogData.pageH1">
+      <h1 class="page-h1">{{ blogData.pageH1 }}</h1>
+      <div class="blog-title">{{ blogData.name }}</div>
+    </ng-container>
+    
+    <div class="published-date">
+      Published: {{ blogData.date }} in {{ blogData.category }} by:
+      {{ blogData.author }}
+    </div>
+  </ng-container>
+  <div markdown class="blog-body" [src]="blogPath"></div>
+</div>
+<conversion-bar *ngIf="blogData && blogData.category === 'Security'"></conversion-bar>

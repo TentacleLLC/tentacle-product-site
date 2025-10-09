@@ -1,0 +1,138 @@
+{
+  "index": [
+    {
+      "chapter": "Chapter 1",
+      "title": "General Provisions",
+      "articles": [1, 2, 3, 4]
+    },
+    {
+      "chapter": "Chapter 2",
+      "title": "Principles",
+      "articles": [5, 6, 7, 8, 9, 10, 11]
+    },
+    {
+      "chapter": "Chapter 3",
+      "title": "Rights of the data subject",
+      "sections": [
+        {
+          "section": "Section 1",
+          "title": "Transparency and modalities",
+          "articles": [12]
+        },
+        {
+          "section": "Section 2",
+          "title": "Information and access to personal data",
+          "articles": [13, 14, 15]
+        },
+        {
+          "section": "Section 3",
+          "title": "Rectification and erasure",
+          "articles": [16, 17, 18, 19, 20]
+        },
+        {
+          "section": "Section 4",
+          "title": "Right to object and automated individual decision-making",
+          "articles": [21, 22]
+        },
+        {
+          "section": "Section 5",
+          "title": "Restrictions",
+          "articles": [23]
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 4",
+      "title": "Controller and processor",
+      "sections": [
+        {
+          "section": "Section 1",
+          "title": "General obligations",
+          "articles": [24, 25, 26, 27, 28, 29, 30, 31]
+        },
+        {
+          "section": "Section 2",
+          "title": "Security of personal data",
+          "articles": [32, 33, 34]
+        },
+        {
+          "section": "Section 3",
+          "title": "Data protection impact assessment and prior consultation",
+          "articles": [35, 36]
+        },
+        {
+          "section": "Section 4",
+          "title": "Data protection officer",
+          "articles": [37, 38, 39]
+        },
+        {
+          "section": "Section 5",
+          "title": "Codes of conduct and certification",
+          "articles": [40, 41, 42, 43]
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 5",
+      "title": "Transfers of personal data to third countries or international organisations",
+      "articles": [44, 45, 46, 47, 48, 49, 50]
+    },
+    {
+      "chapter": "Chapter 6",
+      "title": "Independent supervisory authorities",
+      "sections": [
+        {
+          "section": "Section 1",
+          "title": "Independent status",
+          "articles": [51, 52, 53, 54]
+        },
+        {
+          "section": "Section 2",
+          "title": "Competence, tasks and powers",
+          "articles": [55, 56, 57, 58, 59]
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 7",
+      "title": "Cooperation and consistency",
+      "sections": [
+        {
+          "section": "Section 1",
+          "title": "Cooperation",
+          "articles": [60, 61, 62]
+        },
+        {
+          "section": "Section 2",
+          "title": "Consistency",
+          "articles": [63, 64, 65, 66, 67]
+        },
+        {
+          "section": "Section 3",
+          "title": "European data protection board",
+          "articles": [68, 69, 70, 71, 72, 73, 74, 75, 76]
+        }
+      ]
+    },
+    {
+      "chapter": "Chapter 8",
+      "title": "Remedies, liability and penalties",
+      "articles": [77, 78, 79, 80, 81, 82, 83, 84]
+    },
+    {
+      "chapter": "Chapter 9",
+      "title": "Provisions relating to specific processing situations",
+      "articles": [85, 86, 87, 88, 89, 90, 91]
+    },
+    {
+      "chapter": "Chapter 10",
+      "title": "Delegated acts and implementing acts",
+      "articles": [92, 93]
+    },
+    {
+      "chapter": "Chapter 11",
+      "title": "Final provisions",
+      "articles": [94, 95, 96, 97, 98, 99]
+    }
+  ]
+}

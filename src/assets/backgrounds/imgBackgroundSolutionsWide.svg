@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1920px" height="818px" viewBox="0 0 1920 818" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group</title>
+    <defs>
+        <filter x="-11.8%" y="-23.4%" width="123.6%" height="146.8%" filterUnits="objectBoundingBox" id="filter-1">
+            <feGaussianBlur stdDeviation="42" in="SourceGraphic"></feGaussianBlur>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group">
+            <rect id="Rectangle" fill="#FFFFFF" x="0" y="0" width="1920" height="800"></rect>
+            <rect id="Rectangle" fill="#BFD7F6" opacity="0.104500907" filter="url(#filter-1)" x="427" y="153" width="1067" height="539"></rect>
+            <circle id="Oval-Copy" fill="#F4F6FA" cx="1607.5" cy="570.5" r="133.5"></circle>
+            <g id="Group-2" transform="translate(1508.431882, 571.558544) rotate(58.000000) translate(-1508.431882, -571.558544) translate(1426.750271, 495.929836)" fill="#BFD7F6">
+                <ellipse id="Oval" cx="160.296147" cy="63.9275363" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-15" cx="143.99091" cy="92.0103466" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-21" cx="127.685673" cy="120.093157" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-27" cx="110.215776" cy="148.175967" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-10" cx="131.179652" cy="47.5458969" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-16" cx="114.874415" cy="75.6287073" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-22" cx="98.5691781" cy="103.711518" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-28" cx="81.0992813" cy="131.794328" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-11" cx="104.392477" cy="32.3343746" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-17" cx="88.08724" cy="60.417185" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-23" cx="71.782003" cy="88.4999953" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-29" cx="54.3121062" cy="116.582806" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-12" cx="77.6053019" cy="17.1228523" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-18" cx="61.3000649" cy="45.2056627" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-24" cx="44.9948279" cy="73.2884731" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-30" cx="27.5249311" cy="101.371283" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-13" cx="53.1474464" cy="3.08144716" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-19" cx="36.8422094" cy="31.1642575" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-25" cx="20.5369724" cy="59.2470679" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-31" cx="3.06707559" cy="87.3298782" rx="3.06707559" ry="3.08144716"></ellipse>
+            </g>
+            <circle id="Oval" fill="#F4F6FA" cx="334.5" cy="533.5" r="133.5"></circle>
+            <ellipse id="Oval" fill="#BFD7F6" transform="translate(214.134360, 551.706215) rotate(-165.000000) translate(-214.134360, -551.706215) " cx="214.13436" cy="551.706215" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-15" fill="#BFD7F6" transform="translate(239.692572, 526.318663) rotate(-165.000000) translate(-239.692572, -526.318663) " cx="239.692572" cy="526.318663" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-21" fill="#BFD7F6" transform="translate(265.250784, 500.931111) rotate(-165.000000) translate(-265.250784, -500.931111) " cx="265.250784" cy="500.931111" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-27" fill="#BFD7F6" transform="translate(292.059901, 475.879449) rotate(-165.000000) translate(-292.059901, -475.879449) " cx="292.059901" cy="475.879449" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-10" fill="#BFD7F6" transform="translate(240.713753, 577.655947) rotate(-165.000000) translate(-240.713753, -577.655947) " cx="240.713753" cy="577.655947" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-16" fill="#BFD7F6" transform="translate(266.271965, 552.268396) rotate(-165.000000) translate(-266.271965, -552.268396) " cx="266.271965" cy="552.268396" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-22" fill="#BFD7F6" transform="translate(291.830177, 526.880844) rotate(-165.000000) translate(-291.830177, -526.880844) " cx="291.830177" cy="526.880844" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-28" fill="#BFD7F6" transform="translate(318.639294, 501.829182) rotate(-165.000000) translate(-318.639294, -501.829182) " cx="318.639294" cy="501.829182" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-11" fill="#BFD7F6" transform="translate(265.126566, 601.680152) rotate(-165.000000) translate(-265.126566, -601.680152) " cx="265.126566" cy="601.680152" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-17" fill="#BFD7F6" transform="translate(290.684778, 576.292600) rotate(-165.000000) translate(-290.684778, -576.292600) " cx="290.684778" cy="576.2926" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-23" fill="#BFD7F6" transform="translate(316.242990, 550.905048) rotate(-165.000000) translate(-316.242990, -550.905048) " cx="316.24299" cy="550.905048" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-29" fill="#BFD7F6" transform="translate(343.052107, 525.853386) rotate(-165.000000) translate(-343.052107, -525.853386) " cx="343.052107" cy="525.853386" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-12" fill="#BFD7F6" transform="translate(289.539379, 625.704356) rotate(-165.000000) translate(-289.539379, -625.704356) " cx="289.539379" cy="625.704356" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-18" fill="#BFD7F6" transform="translate(315.097591, 600.316804) rotate(-165.000000) translate(-315.097591, -600.316804) " cx="315.097591" cy="600.316804" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-24" fill="#BFD7F6" transform="translate(340.655803, 574.929253) rotate(-165.000000) translate(-340.655803, -574.929253) " cx="340.655803" cy="574.929253" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-30" fill="#BFD7F6" transform="translate(367.464920, 549.877590) rotate(-165.000000) translate(-367.464920, -549.877590) " cx="367.46492" cy="549.87759" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-13" fill="#FFFFFF" transform="translate(311.785613, 647.803031) rotate(-165.000000) translate(-311.785613, -647.803031) " cx="311.785613" cy="647.803031" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-19" fill="#BFD7F6" transform="translate(337.343825, 622.415480) rotate(-165.000000) translate(-337.343825, -622.415480) " cx="337.343825" cy="622.41548" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-25" fill="#BFD7F6" transform="translate(362.902037, 597.027928) rotate(-165.000000) translate(-362.902037, -597.027928) " cx="362.902037" cy="597.027928" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-31" fill="#BFD7F6" transform="translate(389.711154, 571.976266) rotate(-165.000000) translate(-389.711154, -571.976266) " cx="389.711154" cy="571.976266" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-28" fill="#BFD7F6" transform="translate(218.284839, 597.322751) rotate(-165.000000) translate(-218.284839, -597.322751) " cx="218.284839" cy="597.322751" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-23" fill="#BFD7F6" transform="translate(215.888536, 646.398618) rotate(-165.000000) translate(-215.888536, -646.398618) " cx="215.888536" cy="646.398618" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-29" fill="#BFD7F6" transform="translate(242.697653, 621.346956) rotate(-165.000000) translate(-242.697653, -621.346956) " cx="242.697653" cy="621.346956" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-18" fill="#BFD7F6" transform="translate(214.743137, 695.810374) rotate(-165.000000) translate(-214.743137, -695.810374) " cx="214.743137" cy="695.810374" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-24" fill="#BFD7F6" transform="translate(240.301349, 670.422822) rotate(-165.000000) translate(-240.301349, -670.422822) " cx="240.301349" cy="670.422822" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-30" fill="#BFD7F6" transform="translate(267.110466, 645.371160) rotate(-165.000000) translate(-267.110466, -645.371160) " cx="267.110466" cy="645.37116" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-13" fill="#FFFFFF" transform="translate(211.431159, 743.296601) rotate(-165.000000) translate(-211.431159, -743.296601) " cx="211.431159" cy="743.296601" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-19" fill="#BFD7F6" transform="translate(236.989371, 717.909049) rotate(-165.000000) translate(-236.989371, -717.909049) " cx="236.989371" cy="717.909049" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-25" fill="#BFD7F6" transform="translate(262.547583, 692.521498) rotate(-165.000000) translate(-262.547583, -692.521498) " cx="262.547583" cy="692.521498" rx="3.41088957" ry="3.41767787"></ellipse>
+            <ellipse id="Oval-Copy-31" fill="#BFD7F6" transform="translate(289.356700, 667.469835) rotate(-165.000000) translate(-289.356700, -667.469835) " cx="289.3567" cy="667.469835" rx="3.41088957" ry="3.41767787"></ellipse>
+            <g id="Group-2-Copy" transform="translate(1633.100564, 570.296113) rotate(58.000000) translate(-1633.100564, -570.296113) translate(1551.418953, 494.667406)" fill="#BFD7F6">
+                <ellipse id="Oval" cx="160.296147" cy="63.9275363" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-15" cx="143.99091" cy="92.0103466" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-21" cx="127.685673" cy="120.093157" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-27" cx="110.215776" cy="148.175967" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-10" cx="131.179652" cy="47.5458969" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-16" cx="114.874415" cy="75.6287073" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-22" cx="98.5691781" cy="103.711518" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-28" cx="81.0992813" cy="131.794328" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-11" cx="104.392477" cy="32.3343746" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-17" cx="88.08724" cy="60.417185" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-23" cx="71.782003" cy="88.4999953" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-29" cx="54.3121062" cy="116.582806" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-12" cx="77.6053019" cy="17.1228523" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-18" cx="61.3000649" cy="45.2056627" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-24" cx="44.9948279" cy="73.2884731" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-30" cx="27.5249311" cy="101.371283" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-13" cx="53.1474464" cy="3.08144716" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-19" cx="36.8422094" cy="31.1642575" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-25" cx="20.5369724" cy="59.2470679" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-31" cx="3.06707559" cy="87.3298782" rx="3.06707559" ry="3.08144716"></ellipse>
+            </g>
+            <ellipse id="Oval" fill="#BFD7F6" transform="translate(120.858856, 201.139007) rotate(74.000000) translate(-120.858856, -201.139007) " cx="120.858856" cy="201.139007" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-15" fill="#BFD7F6" transform="translate(89.426428, 193.190645) rotate(74.000000) translate(-89.426428, -193.190645) " cx="89.4264284" cy="193.190645" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-21" fill="#BFD7F6" transform="translate(57.994001, 185.242283) rotate(74.000000) translate(-57.994001, -185.242283) " cx="57.9940007" cy="185.242283" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-10" fill="#BFD7F6" transform="translate(128.565312, 168.576272) rotate(74.000000) translate(-128.565312, -168.576272) " cx="128.565312" cy="168.576272" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-16" fill="#BFD7F6" transform="translate(97.132884, 160.627910) rotate(74.000000) translate(-97.132884, -160.627910) " cx="97.132884" cy="160.62791" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-22" fill="#BFD7F6" transform="translate(65.700456, 152.679548) rotate(74.000000) translate(-65.700456, -152.679548) " cx="65.7004564" cy="152.679548" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-11" fill="#BFD7F6" transform="translate(135.789980, 138.579787) rotate(74.000000) translate(-135.789980, -138.579787) " cx="135.78998" cy="138.579787" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-17" fill="#BFD7F6" transform="translate(104.357552, 130.631424) rotate(74.000000) translate(-104.357552, -130.631424) " cx="104.357552" cy="130.631424" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-23" fill="#BFD7F6" transform="translate(72.925124, 122.683062) rotate(74.000000) translate(-72.925124, -122.683062) " cx="72.9251243" cy="122.683062" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-12" fill="#BFD7F6" transform="translate(143.014648, 108.583301) rotate(74.000000) translate(-143.014648, -108.583301) " cx="143.014648" cy="108.583301" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-18" fill="#BFD7F6" transform="translate(111.582220, 100.634939) rotate(74.000000) translate(-111.582220, -100.634939) " cx="111.58222" cy="100.634939" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-24" fill="#BFD7F6" transform="translate(80.149792, 92.686577) rotate(74.000000) translate(-80.149792, -92.686577) " cx="80.1497923" cy="92.6865771" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-13" fill="#BFD7F6" transform="translate(149.757528, 81.153065) rotate(74.000000) translate(-149.757528, -81.153065) " cx="149.757528" cy="81.1530653" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-19" fill="#BFD7F6" transform="translate(118.325100, 73.204703) rotate(74.000000) translate(-118.325100, -73.204703) " cx="118.3251" cy="73.2047033" rx="3.07185244" ry="3.07666083"></ellipse>
+            <ellipse id="Oval-Copy-25" fill="#BFD7F6" transform="translate(86.892673, 65.256341) rotate(74.000000) translate(-86.892673, -65.256341) " cx="86.8926726" cy="65.2563413" rx="3.07185244" ry="3.07666083"></ellipse>
+            <g id="Group-2-Copy" transform="translate(208.185276, 161.816961) rotate(74.000000) translate(-208.185276, -161.816961) translate(126.503665, 86.188254)">
+                <ellipse id="Oval" fill="#BFD7F6" cx="160.296147" cy="63.9275363" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-15" fill="#BFD7F6" cx="143.99091" cy="92.0103466" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-21" fill="#BFD7F6" cx="127.685673" cy="120.093157" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-27" fill="#BFD7F6" cx="110.215776" cy="148.175967" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-10" fill="#BFD7F6" cx="131.179652" cy="47.5458969" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-16" fill="#BFD7F6" cx="114.874415" cy="75.6287073" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-22" fill="#BFD7F6" cx="98.5691781" cy="103.711518" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-28" fill="#BFD7F6" cx="81.0992813" cy="131.794328" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-11" fill="#BFD7F6" cx="104.392477" cy="32.3343746" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-17" fill="#BFD7F6" cx="88.08724" cy="60.417185" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-23" fill="#BFD7F6" cx="71.782003" cy="88.4999953" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-29" fill="#BFD7F6" cx="54.3121062" cy="116.582806" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-12" fill="#BFD7F6" cx="77.6053019" cy="17.1228523" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-18" fill="#BFD7F6" cx="61.3000649" cy="45.2056627" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-24" fill="#BFD7F6" cx="44.9948279" cy="73.2884731" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-30" fill="#BFD7F6" cx="27.5249311" cy="101.371283" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-13" fill="#FFFFFF" cx="53.1474464" cy="3.08144716" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-19" fill="#BFD7F6" cx="36.8422094" cy="31.1642575" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-25" fill="#BFD7F6" cx="20.5369724" cy="59.2470679" rx="3.06707559" ry="3.08144716"></ellipse>
+                <ellipse id="Oval-Copy-31" fill="#BFD7F6" cx="3.06707559" cy="87.3298782" rx="3.06707559" ry="3.08144716"></ellipse>
+            </g>
+            <path d="M1920,40 C1753.77584,96.8267916 1805.94456,295.705601 1920,321 L1920,40 Z" id="Path-12" fill="#F4F6FA"></path>
+            <ellipse id="Oval" fill="#BFD7F6" transform="translate(1895.399645, 203.861024) rotate(-322.000000) translate(-1895.399645, -203.861024) " cx="1895.39964" cy="203.861024" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-15" fill="#BFD7F6" transform="translate(1865.298000, 215.930802) rotate(-322.000000) translate(-1865.298000, -215.930802) " cx="1865.298" cy="215.930802" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-21" fill="#BFD7F6" transform="translate(1835.196355, 228.000579) rotate(-322.000000) translate(-1835.196355, -228.000579) " cx="1835.19635" cy="228.000579" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-27" fill="#BFD7F6" transform="translate(1804.176945, 239.351800) rotate(-322.000000) translate(-1804.176945, -239.351800) " cx="1804.17695" cy="239.3518" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-10" fill="#BFD7F6" transform="translate(1882.519751, 172.988225) rotate(-322.000000) translate(-1882.519751, -172.988225) " cx="1882.51975" cy="172.988225" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-16" fill="#BFD7F6" transform="translate(1852.418106, 185.058002) rotate(-322.000000) translate(-1852.418106, -185.058002) " cx="1852.41811" cy="185.058002" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-22" fill="#BFD7F6" transform="translate(1822.316461, 197.127779) rotate(-322.000000) translate(-1822.316461, -197.127779) " cx="1822.31646" cy="197.127779" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-28" fill="#BFD7F6" transform="translate(1791.297051, 208.479001) rotate(-322.000000) translate(-1791.297051, -208.479001) " cx="1791.29705" cy="208.479001" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-11" fill="#BFD7F6" transform="translate(1870.756513, 144.474601) rotate(-322.000000) translate(-1870.756513, -144.474601) " cx="1870.75651" cy="144.474601" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-17" fill="#BFD7F6" transform="translate(1840.654868, 156.544378) rotate(-322.000000) translate(-1840.654868, -156.544378) " cx="1840.65487" cy="156.544378" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-23" fill="#BFD7F6" transform="translate(1810.553223, 168.614156) rotate(-322.000000) translate(-1810.553223, -168.614156) " cx="1810.55322" cy="168.614156" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-29" fill="#BFD7F6" transform="translate(1779.533813, 179.965377) rotate(-322.000000) translate(-1779.533813, -179.965377) " cx="1779.53381" cy="179.965377" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-12" fill="#BFD7F6" transform="translate(1858.993275, 115.960978) rotate(-322.000000) translate(-1858.993275, -115.960978) " cx="1858.99327" cy="115.960978" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-18" fill="#BFD7F6" transform="translate(1828.891630, 128.030755) rotate(-322.000000) translate(-1828.891630, -128.030755) " cx="1828.89163" cy="128.030755" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-24" fill="#BFD7F6" transform="translate(1798.789985, 140.100532) rotate(-322.000000) translate(-1798.789985, -140.100532) " cx="1798.78998" cy="140.100532" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-30" fill="#BFD7F6" transform="translate(1767.770575, 151.451754) rotate(-322.000000) translate(-1767.770575, -151.451754) " cx="1767.77058" cy="151.451754" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-13" fill="#BFD7F6" transform="translate(1848.346693, 89.806531) rotate(-322.000000) translate(-1848.346693, -89.806531) " cx="1848.34669" cy="89.8065305" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-19" fill="#BFD7F6" transform="translate(1818.245048, 101.876308) rotate(-322.000000) translate(-1818.245048, -101.876308) " cx="1818.24505" cy="101.876308" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-25" fill="#BFD7F6" transform="translate(1788.143403, 113.946085) rotate(-322.000000) translate(-1788.143403, -113.946085) " cx="1788.1434" cy="113.946085" rx="3.06954085" ry="3.07897891"></ellipse>
+            <ellipse id="Oval-Copy-31" fill="#BFD7F6" transform="translate(1757.123993, 125.297307) rotate(-322.000000) translate(-1757.123993, -125.297307) " cx="1757.12399" cy="125.297307" rx="3.06954085" ry="3.07897891"></ellipse>
+        </g>
+    </g>
+</svg>

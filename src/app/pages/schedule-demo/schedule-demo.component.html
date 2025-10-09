@@ -1,0 +1,23 @@
+<div class="page-wrapper">
+  <ng-container *ngIf="!hasScheduledMeeting">
+    <h1 class="hero-title">Schedule a Demo</h1>
+    <div class="content-container">
+      <iframe
+        class="meetings-iframe-container"
+        src="https://meetings.hubspot.com/tentacle-dmorgan/get-a-demo-scheduler?embed=true"
+      ></iframe>
+    </div>
+  </ng-container>
+  <ng-container *ngIf="hasScheduledMeeting">
+    <h1 class="hero-title">Demo Scheduled</h1>
+    <div class="content-container">
+      <div class="confirmation-card">
+        <mat-icon class="confirmation-icon" [svgIcon]="checkmarkIcon"></mat-icon>
+        <div class="confirmation-message">Thanks for scheduling a demo. <br/><br/>If you'd like to try Tentacle for yourself, sign up for free here.</div>
+        <button class="cta-button" (click)="onConversionClick()">
+          Get Started for Free
+        </button>
+      </div>
+    </div>
+  </ng-container>
+</div>

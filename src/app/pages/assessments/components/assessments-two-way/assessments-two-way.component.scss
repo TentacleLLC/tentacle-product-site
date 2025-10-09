@@ -1,0 +1,67 @@
+@import '../../../../styles/theme.scss';
+
+.two-column-street {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+    @media only screen and (max-width: 960px) {
+        flex-direction: column;
+    }
+
+    .column {
+        border: 1px solid $waveCrest;
+        border-radius: 6px;
+        min-height: 600px;
+        width: 100%;
+        margin-right: 64px;
+        margin-bottom: 128px;
+        &:last-child {
+            margin-right: 0px;
+        }
+        @media only screen and (max-width: 960px) {
+            margin-right: 0px;
+            margin-bottom: 64px;
+        }
+        .header {
+            text-align: center;
+            padding: 48px 40px 40px 40px;
+            border-bottom: 1px solid $waveCrest;
+            text-align: center;
+            .animation {
+                height: 46px;
+                width: 108px;
+                background: white;
+                border-radius: 6px;
+                margin: 0px auto 24px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: 16px;
+            }
+            .title {
+                font-size: 18px;
+                font-weight: 500;
+            }
+        }
+        .points {
+            padding: 64px;
+            @media only screen and (max-width: 960px) {
+                padding: 32px;
+            }
+            .point {
+                font-weight: 100;
+                margin-bottom: 40px;
+                font-size: 14px;
+                border-left: 5px solid #F0E29C;
+                border-radius: 5px;
+                padding-left: 15px;
+                &.blue {
+                    border-color: #BFD7F6;
+                }
+                @media only screen and (max-width: 960px) {
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}

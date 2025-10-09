@@ -1,0 +1,416 @@
+@import '../../styles/theme.scss';
+
+.framework-hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 34px 25px 5px 25px;
+  min-height: 420px;
+  overflow: hidden;
+  background-size: auto;
+  background-position-y: bottom;
+  background-position-x: center;
+
+  @media only screen and (min-width: 500px) {
+    min-height: 488px;
+  }
+
+  @media only screen and (min-width: 768px) {
+    min-height: 500px;
+  }
+
+  @media only screen and (min-width: 1440px) {
+    min-height: 660px;
+  }
+
+  @media only screen and (min-width: 1600px) {
+    padding: 60px 225px 0 225px;
+    background-size: cover;
+  }
+
+  .hero-title {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    max-width: 500px;
+    line-height: 34px;
+    margin-top: 20px;
+    color: $abyss;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 34px;
+      margin-bottom: 20px;
+      max-width: 700px;
+    }
+  }
+
+  .hero-cta {
+    font-size: 16px;
+    font-weight: 400;
+    padding: 10px 0px 18px 0px;
+    margin-bottom: 8px;
+    color: #5E6473;
+    text-align: center;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 18px;
+      max-width: 700px;
+      line-height: 32px;
+    }
+
+  }
+
+  .hero-video-container {
+    margin-bottom: -8px;
+    max-height: 600px;
+    width: 100%;
+    max-width: 1000px;
+    box-shadow: $shadow;
+   
+    video {
+      height: 100%;
+      width: 100%;
+    }
+  }
+}
+
+.background-blue {
+  background-image: url('../../../assets/backgrounds/imgBackgroundBlueWave.svg');
+}
+
+.background-gold {
+  background-image: url('../../../assets/backgrounds/imgBackgroundGoldWave.svg');
+}
+
+.background-orange {
+  background-image: url('../../../assets/backgrounds/imgBackgroundOrangeWave.svg');
+}
+
+.hero-action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0px 0px 32px;
+  width: 100%;
+
+  @media only screen and (min-width: 500px) {
+    flex-direction: row;
+    align-items: flex-start;
+    width: max-content;
+  }
+
+  .action-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    &:first-child {
+      margin-bottom: 16px;
+    }
+
+    @media only screen and (min-width: 500px) {
+      width: inherit;
+
+      &:first-child {
+        margin-bottom: 0;
+        margin-right: 32px;
+      }
+    }
+  }
+}
+
+.cta-button {
+  background-color: $clover-green;
+  border: none;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: $tideWhite;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  width: 100%;
+
+  @media only screen and (min-width: 500px) {
+    width: max-content;
+  }
+}
+
+.cta-button-outline {
+  background-color: $abyss;
+  border: 1px solid $clover-green;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 13px;
+  color: $tideWhite;
+  text-decoration: none;
+  z-index: 200;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+
+  @media only screen and (min-width: 500px) {
+    width: max-content;
+  }
+}
+
+.premium-callout {
+  color: #4f5157;
+  font-size: 10px;
+  font-weight: 300;
+  font-style: italic;
+  margin-top: 8px;
+  display: none;
+
+  @media only screen and (min-width: 500px) {
+    display: block;
+  }
+}
+
+.centered-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: $white;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  padding: 48px;
+  border-bottom: 1px solid $waveCrest;
+
+  @media only screen and (min-width: $tablet) {
+    padding: 80px 64px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    padding: 112px 48px;
+  }
+}
+
+.article-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: $white;
+  max-width: $page-max-width;
+  margin: 48px auto 0 auto;
+  padding: 48px;
+  border-top: 1px solid $waveCrest;
+
+  @media only screen and (min-width: $tablet) {
+    margin-top: 80px;
+    padding: 80px 64px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    margin-top: 112px;
+    padding: 112px 48px;
+  }
+
+  .card-container {
+    display: grid;
+    flex-direction: column;
+    margin-top: 1.5rem;
+    grid-template-columns: 1fr;
+    grid-gap: 1.5rem;
+
+    @media screen and (min-width: $sm-laptop) {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+
+  .ten-blog-card {
+    display: inline-block;
+    width: 100%;
+    border: 1px solid $waveCrest;
+    padding: 2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: $sm-shadow;
+    text-decoration: none !important;
+    color: inherit;
+
+    .title {
+      font-size: $md-text;
+      font-weight: 500;
+      color: inherit;
+      margin-bottom: 1rem;
+    }
+
+    .category {
+      height: 31px;
+      width: max-content;
+      padding: 0 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: $red-100;
+      border-radius: 5px;
+      color: $red-900;
+      font-size: $xs-text;
+      margin-bottom: 1rem;
+    }
+
+    .preview {
+      color: $dark-text;
+      font-size: $standard-text;
+      font-weight: 100;
+    }
+  }
+}
+
+.split-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  grid-gap: 2rem;
+  margin: 0 auto;
+  max-width: $page-max-width;
+  padding: 48px;
+  border-bottom: 1px solid $waveCrest;
+  
+
+  @media only screen and (min-width: $tablet) {
+    padding: 80px 64px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 112px 48px;
+  }
+
+  .image-wrapper {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+  }
+
+  .framework-logo {
+    width: 250px;
+    height: 100%;
+    color: #5A6983;
+  }
+
+  .framework-card {
+    max-width: 405px;
+  }
+
+  .section-title-container {
+    text-align: left;
+  }
+}
+
+.section-title-container {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 32px;
+  text-align: center;
+
+  @media only screen and (min-width: $tablet) {
+    font-size: 26px;
+  }
+}
+
+.framework-copy {
+  color: $dark-gray;
+  font-weight: 400;
+  line-height: 36px;
+  font-size: 16px;
+}
+
+.content-card {
+  border: 1px solid $waveCrest;
+  border-radius: 6px;
+  background-color: $tideWhite;
+  max-width: 900px;
+  padding: 32px;
+  margin: 0 auto;
+  box-shadow: 5px 9px 11px rgb(95 100 109 / 10%);
+}
+
+.consideration-cards-container {
+  display: flex;
+  flex-direction: column;
+  grid-gap: 2rem;
+  margin-top: 16px;
+
+  @media only screen and (min-width: $sm-laptop) {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.consideration-card {
+  padding: 48px;
+  text-align: center;
+
+  .consideration-copy {
+    color: $dark-gray;
+    font-weight: 400;
+    line-height: 32px;
+    font-size: 15px;
+    text-align: left;
+  }
+  
+  .consideration-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 24px;
+  }
+  
+  .consideration-symbol {
+    color: $green-500;
+    margin-bottom: 24px;
+    width: 56px;
+    height: 56px;
+  }
+}
+
+.centered-animation-wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: $white;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  padding: 48px;
+
+  @media only screen and (min-width: $tablet) {
+    padding: 80px 64px 0 64px;
+    min-height: 500px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    padding: 112px 48px 0 48px;
+    min-height: 600px;
+  }
+
+  .framework-copy {
+    @media only screen and (min-width: $tablet) {
+      font-size: 18px;
+      max-width: 804px;
+      margin: 0 auto;
+      line-height: 32px;
+    }
+  }
+
+  .lottie-container {
+    display: none;
+    margin: 32px auto -12px auto;
+    width: 100%;
+    max-height: 600px;
+    max-width: 1000px;
+    border-top: 1px solid #eff0f4;
+    border-left: 1px solid #eff0f4;
+    border-right: 1px solid #eff0f4;
+   
+    img {
+      height: 100%;
+      width: 100%;
+    }
+
+    @media only screen and (min-width: $tablet) {
+      display: block;
+    }
+  }
+}

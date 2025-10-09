@@ -1,0 +1,43 @@
+<div class="sub-feature-content-wrapper">
+    <div class="content">
+        <h2 class="title">Track & Share Your Security Posture at the Project Level</h2>
+        <p class="copy">
+            Tentacle offers the ability to track security postures at the Project level. Create a Project for a business unit, geographic office, specific product line, or any other project requiring isolated information security data.
+        </p>
+        <p class="copy">
+            Project-specific information can be shared both internally and externally. Keep all necessary stakeholders properly informed and continually updated through the connection feature. Additionally, maintain connectivity with your partners and vendors, understanding their security posture in real-time, all the time! 
+        </p>
+        <div class="call-out-cards-wrapper">
+            <div class="call-out-card">
+                <div class="flex">
+                    <div>
+                        <img class="chip" src="../../../../../assets/chips/featured-chip-connecting.svg" height="54px" width="48px" alt="connected">
+                    </div>
+                    <div>
+                        <h2 class="title">Project Sharing</h2>
+                        <p class="copy">
+                            Segment your information across multiple Projects. Each Project can be shared independently.
+                        </p>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="call-out-card">
+                <div class="flex">
+                    <div>
+                        <img class="chip" src="../../../../../assets/chips/featured-chip-connected-user.svg" height="54px" width="48px" alt="connected-user">
+                    </div>
+                    <div>
+                        <h2 class="title">Access Permissions</h2>
+                        <p class="copy">
+                            Grant read-only and modify permissions for different stakeholders in your organization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div #projectsAnimation class="project-lottie-wrapper" (click)="onClickReplayProjectsLottie()">
+        <ng-lottie [options]="lottie" [width]="500" [height]="400" (animationCreated)="animationCreated($event)"></ng-lottie>
+    </div>
+</div>

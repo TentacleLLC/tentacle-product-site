@@ -1,0 +1,61 @@
+<hero-banner
+  [iconName]="heroBanner.iconName"
+  [heading]="heroBanner.heading"
+  [subtitle]="heroBanner.subtitle"
+>
+</hero-banner>
+
+<div class="standard-page-wrapper">
+  <div class="ten-section">
+    <h2 class="header">Be a part of the transformation</h2>
+    <div class="body">
+      {{ cultureStatements.commitments }}
+      <br /><br />
+      {{ cultureStatements.teamDynamic }}
+      <br /><br />
+      <div class="benefits">
+        <ng-container *ngFor="let benefit of cultureStatements.benefits">
+          <div class="benefit">{{ benefit }}</div>
+          <div class="benefit-spacer">&#183;</div>
+        </ng-container>
+      </div>
+    </div>
+  </div>
+  <div class="ten-section">
+    <h2 class="header">Our Values</h2>
+    <div class="body">
+      <ng-container *ngFor="let value of cultureStatements.values">
+        <div class="sub-header">{{ value.title }}</div>
+        <div class="standard-copy">{{ value.description }}</div>
+      </ng-container>
+    </div>
+  </div>
+  <div class="ten-section">
+    <div class="hr-muted"></div>
+  </div>
+  
+  <div class="ten-section">
+    <h2 class="header">Open Positions</h2>
+    <div class="ten-card-wrapper">
+      <ng-container *ngIf="openPositions">
+        <a
+          href="work-with-us/post/{{ position.descriptionUrl }}"
+          class="ten-card"
+          *ngFor="let position of openPositions"
+        >
+          <div class="card-title">{{ position.title }}</div>
+          <div class="card-details">
+            <div class="detail">
+              <img class="card-icon" src="assets/icons/people-outline.svg" alt="department-title"/>
+              {{ position.category }}
+            </div>
+            <div class="detail">
+              <img class="card-icon" src="assets/icons/compass.svg" alt="compass"/>
+              Remote
+            </div>
+          </div>
+        </a>
+      </ng-container>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+<svg width="24px" height="28px" viewBox="0 0 20 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="Free-Icons2" transform="translate(-365.000000, -419.000000)" stroke="#64A3CF" stroke-width="2">
+      <g id="telescope" transform="translate(366.000000, 420.000000)">
+        <circle id="look" stroke-linecap="square" cx="4" cy="12" r="4"></circle>
+        <circle id="look-copy-4" stroke-linecap="square" cx="14" cy="12" r="4"></circle>
+        <line x1="9" y1="12" x2="9" y2="2.5" id="look-18" stroke-linecap="round" stroke-linejoin="round"></line>
+        <line x1="1" y1="9" x2="4" y2="2" id="look-18-copy" stroke-linecap="round" stroke-linejoin="round"></line>
+        <line x1="14" y1="9" x2="17" y2="2" id="look-18-copy-2" stroke-linecap="round" stroke-linejoin="round" transform="translate(15.500000, 5.500000) scale(-1, 1) translate(-15.500000, -5.500000) "></line>
+        <path d="M9,2.5 C9,1.11928813 7.88071187,0 6.5,0 C5.48703857,0 4.61478707,0.602450808 4.22200242,1.4685955" id="look5" stroke-linecap="round"></path>
+        <path d="M13.8255664,1.58071718 C13.4592857,0.654881854 12.5561208,0 11.5,0 C10.1192881,0 9,1.11928813 9,2.5" id="look7" stroke-linecap="round" stroke-linejoin="round"></path>
+        <line x1="7.5" y1="14.5" x2="10.5407715" y2="14.5" id="直线-19" stroke-linecap="round" stroke-linejoin="round"></line>
+      </g>
+    </g>
+  </g>
+</svg>

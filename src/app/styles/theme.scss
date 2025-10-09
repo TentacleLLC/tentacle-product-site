@@ -1,0 +1,131 @@
+/* Color Palette */
+
+$blue-900: #405877;
+$blue-800: #4C698E;
+$blue-700: #668CBE;
+$blue-600: #729ED5;
+$blue-500: #7FAFED;
+$blue-400: #99BFF1;
+$blue-300: #BFD7F6;
+$blue-200: #D9E7FA;
+$blue-100: #E5EFFB;
+$blue-50: #F2F7FD;
+
+$green-900: #546324;
+$green-800: #64772B;
+$green-700: #869E3A;
+$green-600: #96B241;
+$green-500: #A7C648;
+$green-400: #B9D16D;
+$green-300: #D3E3A4;
+$green-200: #E5EEC8;
+$green-100: #EDF4DA;
+$green-50: #F6F9ED;
+
+$orange-900: #733D22;
+$orange-800: #894929;
+$orange-700: #B76236;
+$orange-600: #CE6E3D;
+$orange-500: #E57A44;
+$orange-400: #EA9569;
+$orange-300: #F2BDA2;
+$orange-200: #F7D7C7;
+$orange-100: #FAE4DA;
+$orange-50: #FCF2EC;
+
+$red-900: #691F1B;
+$red-800: #7D2520;
+$red-700: #A7322B;
+$red-600: #BC3831;
+$red-500: #D13E36;
+$red-400: #DA655E;
+$red-300: #E89F9B;
+$red-200: #F1C5C3;
+$red-100: #F6D8D7;
+$red-50: #FAECEB;
+
+$yellow-900: #71621C;
+$yellow-800: #877622;
+$yellow-700: #B49D2D;
+$yellow-600: #CBB032;
+$yellow-500: #E1C438;
+$yellow-400: #E7D060;
+$yellow-300: #F0E29C;
+$yellow-200: #F6EDC3;
+$yellow-100: #F9F3D7;
+$yellow-50: #FCF9EB;
+
+$tideWhite: #FCFCFC;
+$waveWash: #F8F9FA;
+$waveCrest: #E6E8EE;
+$oceanFoam: #B6B9C0;
+$scubaDiver: #868B98;
+$sunlightZone: #5E6473;
+$twilightZone: #464C5D;
+$midnightZone: #373E51;
+$abyss: #2B303B;
+$trench: #1F242D;
+
+/* Old Palette */ 
+$arctic-gray: #f8f9fa;
+$arctic-blue: #F5F8FC; 
+$cement-gray: #C1C4C5;
+$ash: #CCCCCC;
+$dark-gray: #555;
+$kelp-green: #A7C648;
+$clover-green: #83AD07;
+$navy: #194367;
+$deep-blue: #293448;
+$light-blue: #E1E7F1;
+$powder-blue: #d9edf7;
+$submarine-green: #252C31;
+$white: #FFFFFF;
+$lavender: #C1CEEC;
+$barracuda: #99BFF1;
+$clam: #E5EFFB;
+
+/** Widths */
+$page-max-width: 1280px;
+
+/** Typography */
+$body-line-height: 1.5;
+
+$Poppins: 'Poppins', sans-serif;
+$Lato: 'Lato', sans-serif;
+
+$xs-text: 12px;
+$sm-text: 14px;
+$standard-text: 16px;
+$md-text: 18px;
+$lg-text: 20px;
+$xl-text: 24px;
+$lg-hero-text: 32px;
+$xl-hero-text: 40px;
+
+$dark-text: #2B303B;
+$light-text: #FCFCFC;
+
+/** Breakpoints (Deprecated) */
+$mobile: 320px;
+$tablet: 688px;
+$sm-laptop: 992px;
+$lg-laptop: 1312px;
+$desktop: 1500px;
+
+/** New Breakpoints */
+$sm-view: 375px;
+$md-view: 768px;
+$lg-view: 992px;
+$xl-view: 1280px;
+$xxl-view: 1400px;
+
+/** Standard Paddings */
+$mobile-padding: 45px 25px;
+
+$lg-shadow: 0px 0px 10px rgb(0, 0, 0, 0.5);
+$shadow: 0px 0px 10px rgb(0, 0, 0, 0.15);
+$sm-shadow: 0px 0px 10px rgb(0, 0, 0, 0.05);
+
+$banner-gradient: linear-gradient(150deg, rgba(230,232,238,1) 0%, rgba(153,191,241,1) 20%, rgba(153,191,241,1) 78%, rgba(230,232,238,1) 100%);
+
+$transition: all 250ms ease-in-out;

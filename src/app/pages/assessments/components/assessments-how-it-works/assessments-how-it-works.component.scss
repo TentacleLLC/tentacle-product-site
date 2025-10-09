@@ -1,0 +1,98 @@
+@import "../../../../styles/theme.scss";
+
+.how-it-works-wrapper {
+  background-color: $white;
+  position: relative;
+  z-index: 200;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  padding: 50px;
+  border-bottom: 1px solid $waveCrest;
+
+  @media only screen and (min-width: $tablet) {
+    flex-direction: column;
+    padding: 83px 60px 100px 60px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    flex-direction: row;
+    padding: 113px 50px 130px 50px;
+  }
+
+  @media only screen and (min-width: $lg-laptop) {
+    flex-direction: row;
+    padding: 113px 40px 130px 40px;
+  }
+}
+
+.title-container {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 72px;
+  text-align: center;
+}
+
+.process-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  @media only screen and (max-width: 960px) {
+    flex-direction: column;
+  }
+}
+
+.step-container {
+  margin-bottom: 40px;
+  text-align: center;
+  width: 100%;
+
+  @media only screen and (min-width: $sm-laptop) {
+    max-width: 600px;
+    width: 24%;
+    margin-right: 0 16px;
+  }
+}
+
+.step-header {
+  margin-bottom: 8px;
+
+  .step-image {
+    height: 88px;
+    width: 88px;
+    border-radius: 6px;
+    margin: 10px auto 20px;
+  }
+
+  .step-title {
+    color: #373e51;
+    font-size: 16px;
+    font-weight: 500;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 16px;
+    }
+  }
+}
+
+.step-content {
+  font-family: "Lato", "sans-serif";
+  font-size: 13px;
+  font-weight: 400;
+  color: #5E6473;
+  line-height: 27px;
+
+  @media only screen and (min-width: $tablet) {
+    font-size: 14px;
+  }
+}
+
+.action-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  @media only screen and (min-width: $sm-laptop) {
+    width: 50%;
+  }
+}

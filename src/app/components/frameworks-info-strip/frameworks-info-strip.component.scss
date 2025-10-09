@@ -1,0 +1,53 @@
+@import '../../styles/theme.scss';
+
+.info-strip-wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: #F8F9FA;
+  align-items: center;
+  justify-content: center;
+  padding: $mobile-padding;
+  border-top: 1px solid $waveCrest;
+
+  @media only screen and (min-width: $tablet) {
+    padding: 50px 0px;
+  }
+
+  .header {
+    font-size: 16px;
+    font-weight: 100;
+    color: #868B98;
+    text-align: center;
+  }
+
+  .icon-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    max-width: 1260px;
+    align-items: center;
+    margin-top: 32px;
+
+    flex-wrap: wrap;
+
+    .icon-item {
+      margin: 0 20px 20px 0;
+
+      @media only screen and (min-width: $tablet) {
+        margin: 0 48px 0 0;
+      }
+
+      img {
+        height: 23px;
+
+        @media only screen and (min-width: $tablet) {
+          height: 25px;
+        }
+        @media only screen and (min-width: $sm-laptop) {
+          height: 36px;
+        }
+      }
+    }
+  }
+}

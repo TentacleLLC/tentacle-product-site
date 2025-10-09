@@ -1,0 +1,15 @@
+<div class="landing-bg"></div>
+<div class="landing-hero-wrapper">
+    <!-- <div class="landing-image-wrapper">
+      <ng-lottie [options]="lottie" height="142px" width="100%" (animationCreated)="animationCreated($event)"></ng-lottie>
+    </div> -->
+    <div class="hero-title">{{ langingTitle }}</div>
+    <div class="hero-cta">{{ langingSubTitle }}</div>
+    <div class="landing-button-row">
+       <!-- <button class="learn-more-button" (click)="onClickLearnMore()">Learn More</button> -->
+        <tentacle-button type="method" (click)="onClickGetStarted()" class="get-started-btn" text="Create My Free Account"></tentacle-button>
+    </div>
+    <div class="hero-image" #riskAnimation (click)="onClickReplayRiskLottie()">
+      <ng-lottie [options]="lottie" (animationCreated)="animationCreated($event)"></ng-lottie>
+    </div>
+  </div>

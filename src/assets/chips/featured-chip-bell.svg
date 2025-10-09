@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="52px" height="59px" viewBox="0 0 52 59" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group</title>
+    <defs>
+        <path d="M24.3472396,49.5489684 L41.4973975,39.6610566 C43.0458693,38.7682862 44,37.1168294 44,35.329428 L44,15.6558595 C44,13.8674546 43.0448068,12.2152302 41.4949642,11.322829 L24.3447875,1.44773681 C22.7899864,0.552480522 20.8747063,0.558886792 19.3259289,1.464524 L2.47610557,11.3173454 C0.942580112,12.2140642 7.6989736e-16,13.8571303 0,15.6335888 L0,35.3517058 C-3.71585725e-16,37.1271541 0.941517191,38.769444 2.47366309,39.6665201 L19.3235052,49.5321541 C20.8735092,50.4396862 22.7911954,50.4461046 24.3472396,49.5489684 Z" id="path-1"></path>
+        <filter x="-13.6%" y="-8.3%" width="131.8%" height="124.4%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="1" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.149019608   0 0 0 0 0.168627451   0 0 0 0 0.2  0 0 0 0.213115132 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <path d="M22.9996338,15 C22.3719444,15.8356605 22,16.8743941 22,18 C22,18.2549975 22.0190887,18.5055366 22.0559149,18.7502661 L22,18.75 C19,18.75 18,21.02 18,23.5 L18,30 L26,30 L26,23.5 C26,23.2967901 25.9932852,23.0949917 25.9793072,22.8957357 C26.3088245,22.9640832 26.650218,23 27,23 C27.3372583,23 27.6667185,22.966609 27.9852533,22.9029522 C27.995142,23.0995579 28,23.2987032 28,23.5 L28,29 L30,30 L30,32 L14,32 L14,30 L16,29 L16,23.5 C16,20.4200001 17.1400001,17.8600001 20,17.1800001 L20,15 L22.9996338,15 Z M24.1061392,17.206212 C24.4541521,15.9345677 25.6179361,15 27,15 C28.6568546,15 30,16.3431457 30,18 C30,19.4222879 29.0102406,20.6134057 27.6819143,20.9221592 C27.4628448,20.9730792 27.2345667,21 27,21 C26.3719292,21 25.7889376,20.8069935 25.3071003,20.4770565 C24.9122314,20.2066708 24.5852976,19.8443232 24.3571606,19.420877 C24.129303,18.9979508 24,18.5140755 24,18 C24,17.7252095 24.0369453,17.4590483 24.1061392,17.206212 Z M24,33 L20,33 C20,34.1000004 20.9000001,35 22,35 C23.1000004,35 24,34.1000004 24,33 Z" id="path-3"></path>
+        <filter x="-43.8%" y="-25.0%" width="187.5%" height="170.0%" filterUnits="objectBoundingBox" id="filter-4">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="reminder" transform="translate(-32.000000, -23.000000)">
+            <g id="Group" transform="translate(35.000000, 25.000000)">
+                <g id="Path">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    <use fill="#262B33" fill-rule="evenodd" xlink:href="#path-1"></use>
+                </g>
+                <g id="notification-/-notification_outline_dot">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-3"></use>
+                    <use fill="#9BC6FF" fill-rule="evenodd" xlink:href="#path-3"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

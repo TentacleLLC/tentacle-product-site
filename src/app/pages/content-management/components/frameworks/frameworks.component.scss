@@ -1,0 +1,25 @@
+.question-lottie-wrapper {
+    // box-shadow: 2px 10px 10px #eeeeee;
+    margin-top: 48px;
+    margin-bottom: 80px;
+    transform: translateX(-5px);
+    display: block;
+    @media screen and (max-width: 1200px) {
+        height: inherit;
+        box-shadow: none;
+        border-radius: none;
+        display: block;
+    }
+    @media screen and (max-width: 1080px) {
+        display: none;
+    }
+}
+
+.call-out-cards-wrapper {
+    display: none;
+    width: 100%;
+    padding: 72px 0px 100px 0px;
+    @media screen and (max-width: 1080px) {
+        display: block;
+    }
+}

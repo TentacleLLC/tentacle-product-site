@@ -1,0 +1,63 @@
+<div class="freq-page-wrapper">
+    <div class="freq-page-content">
+
+        <div class="freq-header">
+            <h1>Frequently Asked Questions</h1>
+        </div>
+
+        <div class="filter-wrapper">
+            <div class="filters">
+                <div class="filter-prompt">I want to learn more about:</div>
+                <div class="filter" [ngClass]="{ 'active': questionFilter === 'Everything' }" (click)="filterQuestions('Everything')">Everything</div>
+                <div class="filter" [ngClass]="{ 'active': questionFilter === 'Getting Started' }" (click)="filterQuestions('Getting Started')">Getting Started</div>
+                <div class="filter" [ngClass]="{ 'active': questionFilter === 'Projects' }" (click)="filterQuestions('Projects')">Tentacle Projects</div>
+                <div class="filter" [ngClass]="{ 'active': questionFilter === 'Connections' }" (click)="filterQuestions('Connections')">Connections & Project Sharing</div>
+                <div class="filter" [ngClass]="{ 'active': questionFilter === 'Frameworks' }" (click)="filterQuestions('Frameworks')">Frameworks</div>
+                <div class="filter" [ngClass]="{ 'active': questionFilter === 'Data Imports' }" (click)="filterQuestions('Data Imports')">Data Imports</div>
+            
+            </div>
+        </div>
+
+        <div class="card-count">
+            <span *ngIf="referredByCMS">Viewing {{FilteredAppQuestions.length}} Topics</span>
+            <span *ngIf="!referredByCMS">Viewing {{FilteredAppQuestions.length + FilteredInfoSecQuestions.length}} Topics</span>
+        </div>
+
+        <div class="freq-card-wrapper">
+
+            <section *ngIf="!referredByCMS">
+                <div *ngFor="let q of FilteredInfoSecQuestions" class="freq-card">
+                    <div class="question">
+                        <div class="label">GENERAL INFORMATION</div>
+                        <div class="copy">
+                           {{q.question}}
+                        </div>
+                    </div>
+                    <div class="answer">
+                        <div class="copy">
+                           {{q.response}}
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div *ngFor="let q of FilteredAppQuestions" class="freq-card">
+                <div class="question">
+                    <div class="label blue">APP USAGE</div>
+                    <div class="copy">
+                       {{q.question}}
+                    </div>
+                </div>
+                <div class="answer">
+                    <div class="copy">
+                       {{q.response}}
+                    </div>
+                    <ol *ngIf="q.additionalPoints">
+                        <li *ngFor="let i of q.additionalPoints">{{i}}</li>
+                    </ol>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

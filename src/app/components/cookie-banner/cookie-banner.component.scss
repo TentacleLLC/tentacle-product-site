@@ -1,0 +1,37 @@
+@import '../../styles/theme.scss';
+
+.tentacle-cookie-consent-banner {
+  position: fixed;
+  min-height: 90px;
+  width: 100%;
+  background: $powder-blue;
+  bottom: 0px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1500;
+  
+  .message {
+    color: #194367;
+    max-width: 770px;
+    font-weight: 300;
+    
+    @media only screen and (max-width: 600px) {
+      font-size: 11px;
+    }
+  }
+  
+  .action {
+    cursor: pointer;
+    font-size: 15px;
+    border: 1px solid $navy;
+    padding: 11px 20px;
+    border-radius: 4px;
+    font-weight: 500;
+    color: $navy;
+    margin-right: 3px;
+    white-space: nowrap;
+    margin-left: 14px;
+  }
+}

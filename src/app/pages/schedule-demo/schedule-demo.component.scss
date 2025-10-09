@@ -1,0 +1,98 @@
+@import '../../styles/theme.scss';
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+  min-height: 420px;
+  overflow: hidden;
+  background-size: auto;
+  background-image: url('../../../assets/backgrounds/imgBackgroundDifferenceWide.svg');
+  background-position-y: bottom;
+  background-position-x: center;
+
+  .hero-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    max-width: 500px;
+    line-height: 48px;
+    margin-top: 20px;
+    color: $abyss;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 34px;
+      margin-bottom: 20px;
+      max-width: none;
+    }
+  }
+}
+
+.content-container {
+  position: relative;
+  margin: 40px 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meetings-iframe-container {
+  border: none;
+  top: 0;
+  width: inherit;
+  height: 800px;
+
+  @media only screen and (min-width: $sm-laptop) {
+    width: 800px;
+  }
+}
+
+.confirmation-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid $waveCrest;
+  border-radius: 6px;
+  background-color: $tideWhite;
+  max-width: 400px;
+  padding: 56px 32px;
+  margin: 0 auto 48px auto;
+  box-shadow: 5px 9px 11px rgb(95 100 109 / 10%);
+}
+
+.confirmation-message {
+  color: $dark-gray;
+  font-size: 16px;
+  line-height: 27px;
+  text-align: center;
+  margin: 24px;
+}
+
+.confirmation-icon {
+  color: $green-500;
+  margin-bottom: 24px;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto;
+}
+
+.cta-button {
+  background-color: $clover-green;
+  border: none;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: $tideWhite;
+  min-width: 212px;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+
+  @media only screen and (max-width: 500px) {
+    min-width: 100%;
+    width: 100%;
+    margin-right: 0px;
+  }
+}

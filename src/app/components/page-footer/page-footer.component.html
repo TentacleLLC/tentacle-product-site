@@ -1,0 +1,20 @@
+<footer class="footer-wrapper">
+  <div class="footer-content-wrapper">
+    <div class="logo-copyright-column">
+      <img
+        height="21"
+        width="187"
+        class="logo-svg"
+        src="/../../assets/icons/logo-footer.svg"
+        alt="Tentacle"
+      />
+      <br />
+      <span class="copyright-text">&#169; {{ currentYear }} {{ copyrightText }}</span>
+    </div>
+    <div class="content-links">
+      <ng-container *ngFor="let route of contentRoutes">
+        <a class="footer-link" [href]="route.path">{{ route.title }}</a>
+      </ng-container>
+    </div>
+  </div>
+</footer>

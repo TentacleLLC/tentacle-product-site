@@ -1,0 +1,121 @@
+<ng-container *ngIf="frameworkContent">
+  <div [ngClass]="getHeroClass()">
+    <h1 class="hero-title">{{ frameworkContent.heroTitle }}</h1>
+    <div class="hero-cta" [innerText]="frameworkContent.heroDescription"></div>
+    <div class="hero-action-container">
+      <div class="action-content">
+        <button class="cta-button" (click)="onClickHeroConversion()">
+          {{ ctaContent.buttonText }}
+        </button>
+        <div class="premium-callout">{{ ctaContent.callout }}</div>
+      </div>
+      <div class="action-content">
+        <a routerLink="/schedule-demo" class="cta-button-outline">Schedule a Demo</a>
+      </div>
+    </div>
+    <div class="hero-video-container">
+      <video
+        autoplay
+        muted
+        [src]="frameworkContent.heroVideoUrl"
+        [poster]="frameworkVideoPoster"
+      ></video>
+    </div>
+  </div>
+
+  <testimonial-strip></testimonial-strip>
+
+  <div class="centered-content-wrapper">
+    <h2 class="section-title-container">{{ frameworkContent.sectionTitle1 }}</h2>
+    <div class="content-card">
+      <p class="framework-copy">{{ frameworkContent.sectionDescription1 }}</p>
+    </div>
+  </div>
+
+  <div class="split-content-wrapper">
+    <div class="content">
+      <h1 class="section-title-container">
+        {{ frameworkContent.sectionTitle2 }}
+      </h1>
+      <p class="framework-copy">
+        {{ frameworkContent.sectionDescription2 }}
+      </p>
+    </div>
+    <div class="image-wrapper">
+      <mat-icon
+        class="framework-logo"
+        [svgIcon]="frameworkContent.section2IconName"
+      ></mat-icon>
+    </div>
+  </div>
+
+  <div class="centered-content-wrapper">
+    <h2 class="section-title-container">{{ frameworkContent.sectionTitle3 }}</h2>
+    <div class="consideration-cards-container">
+      <div class="content-card consideration-card">
+        <mat-icon class="consideration-symbol" [svgIcon]="checkmarkIcon"></mat-icon>
+        <div class="consideration-title">Primary Goal</div>
+        <div class="consideration-copy">{{ frameworkContent.sectionDescription3a }}</div>
+      </div>
+
+      <div class="content-card consideration-card">
+        <mat-icon class="consideration-symbol" [svgIcon]="syncIcon"></mat-icon>
+        <div class="consideration-title">Validating Security</div>
+        <div class="consideration-copy">{{ frameworkContent.sectionDescription3b }}</div>
+      </div>
+
+      <div class="content-card consideration-card">
+        <mat-icon class="consideration-symbol" [svgIcon]="awardIcon"></mat-icon>
+        <div class="consideration-title">Assessment Effort Level</div>
+        <div class="consideration-copy">{{ frameworkContent.sectionDescription3c }}</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="split-content-wrapper">
+    <div class="image-wrapper">
+      <img class="framework-card" [src]="frameworkContent.section4ImageUrl" />
+    </div>
+    <div class="content">
+      <h2 class="section-title-container">
+        {{ frameworkContent.sectionTitle4 }}
+      </h2>
+      <p class="framework-copy">
+        {{ frameworkContent.sectionDescription4 }}
+      </p>
+    </div>
+  </div>
+
+  <div class="centered-animation-wrapper">
+    <h2 class="section-title-container">{{ frameworkContent.sectionTitle5 }}</h2>
+    <p class="framework-copy" style="text-align: center" [innerText]="frameworkContent.sectionDescription5"></p>
+    <div #riskLottie class="lottie-container" (click)="replayLottie()">
+      <ng-lottie
+        [options]="options"
+        (animationCreated)="onAnimationCreated($event)"
+      ></ng-lottie>
+    </div>
+  </div>
+
+  <div class="article-content-wrapper" *ngIf="frameworkContent.relatedArticles">
+    <h2 class="section-title-container">Related Articles</h2>
+    <div class="card-container">
+      <a
+        href="blog/post/{{ blog.url }}"
+        class="ten-blog-card"
+        *ngFor="let blog of frameworkContent.relatedArticles"
+      >
+        <div class="title">{{ blog?.name }}</div>
+        <div class="category">
+          {{ blog?.category }}
+        </div>
+        <div class="preview">{{ blog?.preview }}</div>
+      </a>
+    </div>
+  </div>
+
+  <conversion-bar
+    [sectionTitle]="conversionBarTitle"
+    [subtitle]="ctaContent.callout"
+  ></conversion-bar>
+</ng-container>

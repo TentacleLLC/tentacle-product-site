@@ -1,0 +1,74 @@
+@import '../../../../styles/theme.scss';
+
+.connections-wrapper {
+  background-image: url('../../../../../assets/backgrounds/imgBackgroundDifferenceWide.svg');
+  background-position: bottom;
+  background-size: cover;
+  position: relative;
+  z-index: 200;
+
+  @media only screen and (max-width: 1800px) {
+    background-image: url('../../../../../assets/backgrounds/imgBackgroundDifference.svg');
+  }
+}
+
+.connections-content {
+  max-width: $page-max-width;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8rem 4rem;
+}
+
+.title {
+  font-size: $xl-text;
+  font-weight: 600;
+  margin: 0 auto 1.5rem auto;
+  text-align: center;
+  max-width: 300px;
+
+  @media screen and (min-width: $md-view) {
+    max-width: 400px;
+  }
+}
+
+.connections-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.graph {
+  display: none;
+
+  @media screen and (min-width: $md-view) {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    box-shadow: $shadow;
+    border-radius: 6px;
+  }
+}
+
+.description {
+  font-size: $md-text;
+  max-width: 500px;
+  margin: 0 auto;
+
+  .connections-text {
+    &:last-child {
+      margin-top: 16px;
+    }
+  }
+
+  @media screen and (min-width: $md-view) {
+    font-size: $lg-text;
+    margin-bottom: 3rem;
+  }
+  
+  @media screen and (min-width: $lg-view) {
+    max-width: 600px;
+  }
+}

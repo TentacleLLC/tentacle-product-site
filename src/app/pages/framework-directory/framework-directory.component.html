@@ -1,0 +1,29 @@
+<div class="directory-wrapper">
+  <h1 class="hero-title">Frameworks That Scale <br />With Your Organization</h1>
+  <div class="hero-action-container">
+    <div class="action-content">
+      <button class="cta-button" (click)="onClickHeroConversion()">
+        {{ ctaContent.buttonText }}
+      </button>
+      <div class="premium-callout">{{ ctaContent.callout }}</div>
+    </div>
+  </div>
+  <div class="cards-container">
+    <ng-container *ngFor="let framework of supportedFrameworks">
+      <div class="content-card">
+        <mat-icon
+          class="framework-icon"
+          [svgIcon]="framework.section2IconName"
+        ></mat-icon>
+        <a
+          [routerLink]="getLinkPath(framework.metadata.canonicalPath)"
+          class="card-button"
+          (click)="onCardButtonClick(framework.frameworkName)"
+        >
+          <p>Learn More</p>
+          <mat-icon class="button-arrow" [svgIcon]="arrowIcon"></mat-icon>
+        </a>
+      </div>
+    </ng-container>
+  </div>
+</div>

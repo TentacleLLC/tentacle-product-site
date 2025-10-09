@@ -1,0 +1,13 @@
+<div
+  [ngClass]="{ 'content-card-wrapper': true, 'dark-variant': showDarkVariant }"
+  [ngStyle]="getCustomHeight()"
+>
+  <div class="title-container" *ngIf="title">
+    <ng-container *ngIf="iconName">
+      <div class="icon-shadow"></div>
+      <mat-icon class="card-icon" [svgIcon]="iconName"></mat-icon>
+    </ng-container>
+    <span class="card-title">{{ title }}</span>
+  </div>
+  <div class="card-body" *ngIf="body">{{ body }}</div>
+</div>

@@ -1,0 +1,42 @@
+<div class="sub-feature-content-wrapper" style="border-bottom: none;">
+    <div class="content">
+        <h2 class="title">Build & Selectively Share Documentation</h2>
+        <p class="copy">
+            The documentation associated with an information security program is its backbone. Tentacle enables users to centrally organize and manage all relevant and crucial documents within a project-specific Document Library. 
+        </p>
+        <p class="copy">
+            Tentacle enables users to link all documents directly to responses, which include policies, procedures, standards, guidelines, plans, diagrams, and artifacts. When it's time to update the document, a single change in your Document Library will update all questions where the document is referenced.
+        </p>
+        <div class="call-out-cards-wrapper">
+            <div class="call-out-card">
+                <div class="flex">
+                    <div>
+                        <img class="chip" src="../../../../../assets/chips/featured-chip-star.svg" height="54px" width="48px" alt="star">
+                    </div>
+                    <div>
+                        <h2 class="title">Recommended Documents</h2>
+                        <p class="copy">
+                            Each question block recommends relevant documents.  
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="call-out-card">
+                <div class="flex">
+                    <div>
+                        <img class="chip" src="../../../../../assets/chips/featured-chip-eye.svg" height="54px" width="48px" alt="eye">
+                    </div>
+                    <div>
+                        <h2 class="title">Sensitive Documents</h2>
+                        <p class="copy">
+                            Ensure sensitive documents are not shared externally. 
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div #documentsAnimation class="documents-lottie-wrapper" (click)="onClickReplayProjectsLottie()">
+        <ng-lottie [options]="lottie" [width]="500" [height]="400" (animationCreated)="animationCreated($event)"></ng-lottie>
+    </div>
+</div>

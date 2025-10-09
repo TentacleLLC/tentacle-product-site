@@ -1,0 +1,72 @@
+@import '../../styles/theme.scss';
+
+.conversion-bar-wrapper {
+  background: $waveCrest;
+  box-shadow: $shadow;
+  align-items: center;
+  position: relative;
+  z-index: 200;
+}
+
+.conversion-content {
+  max-width: $page-max-width;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  flex-direction: column;
+  padding: 4rem;
+
+  @media only screen and (min-width: $lg-view) {
+    flex-direction: row;
+    padding: 5rem 4rem;
+  }
+}
+
+.copy-container {
+  .bar-title {
+    font-size: $lg-text;
+    text-align: center;
+    max-width: 323px;
+    line-height: 32px;
+    margin: 0 auto 1rem auto;
+
+    @media only screen and (min-width: $md-view) {
+      font-size: $xl-text;
+      max-width: 375px;
+    }
+
+    @media only screen and (min-width: $lg-view) {
+      margin: 0 0 1rem 0;
+      text-align: left;
+    }
+  }
+
+  .subtitle {
+    font-size: $md-text;
+    text-align: center;
+
+    @media only screen and (min-width: $md-view) {
+      font-size: $lg-text;
+      max-width: 375px;
+    }
+
+    @media only screen and (min-width: $lg-view) {
+      text-align: left;
+    }
+  }
+}
+
+.call-to-action-container {
+  width: 300px;
+  margin-top: 2.5rem;
+
+  @media screen and (min-width: $lg-view) {
+    margin-top: 0;
+  }
+
+  a {
+    text-decoration: none;
+    color: $white;
+  }
+}

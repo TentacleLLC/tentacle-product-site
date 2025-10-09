@@ -1,0 +1,127 @@
+@import '../../styles/theme.scss';
+
+.tentacle-page-wrapper {
+  padding-top: 80px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 30px;
+  padding-right: 30px;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  @media only screen and (max-width: 860px) {
+    flex-direction: column;
+  }
+}
+
+.about-card {
+  max-width: 1100px;
+  border: 1px solid #e1e7f1;
+  border-radius: 5px;
+  padding: 30px 40px 23px 40px;
+  box-shadow: 4px 0px 11px rgb(235 240 243 / 30%), -4px 0px 10px rgb(235 240 243 / 30%);
+  background: #fefefe;
+  margin-bottom: 20px;
+  margin-right: 45px;
+  @media only screen and (max-width: 860px) {
+    margin-right: 0px;
+  }
+  .title {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    margin-top: 10px;
+  }
+  .copy {
+    font-size: 13px;
+    font-weight: 100;
+    line-height: 2;
+    color: $dark-gray;
+    margin-bottom: 30px;
+  }
+}
+
+.tentacle-contact-header {
+  font-size: 34px;
+  margin-bottom: 30px;
+  font-weight: bold;
+  @media only screen and (max-width: 480px) {
+    font-size: 24px;
+  }
+}
+
+.social-row {
+  padding: 10px 10px 10px 23px;
+  img {
+    height: 40px;
+    margin-right: 16px;
+    opacity: 0.8;
+  }
+}
+
+.tentacle-contact-card {
+  max-width: 1100px;
+  border: 1px solid #e1e7f1;
+  border-radius: 5px;
+  padding: 26px 30px 23px 30px;
+  box-shadow: 4px 0px 11px rgb(235 240 243 / 30%), -4px 0px 10px rgb(235 240 243 / 30%);
+  background: #fefefe;
+  margin-bottom: 20px;
+  min-width: 460px;
+  @media only screen and (max-width: 860px) {
+    min-width: 0px;
+  }
+  .header {
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .copy {
+    font-size: 13px;
+    font-weight: 100;
+  }
+}
+
+.contact-form-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  max-width: 600px;
+}
+
+.tentacle-contact-form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.tentacle-contact-form input,
+.tentacle-contact-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  font: 16px Helvetica;
+}
+
+.tentacle-contact-form button {
+  background-color: #48b77d;
+  color: white;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.required {
+  color: red;
+}
+

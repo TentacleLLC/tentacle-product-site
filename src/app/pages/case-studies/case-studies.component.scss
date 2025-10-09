@@ -1,0 +1,134 @@
+@import '../../styles/theme.scss';
+
+.features-hero-wrapper {
+  padding: 64px 32px;
+  overflow: hidden;
+  background-image: url('../../../assets/backgrounds/imgBackgroundBlueWave.svg');
+  background-size: auto;
+  background-position-y: bottom;
+  background-position-x: center;
+  width: 100%;
+
+  @media only screen and (min-width: 1000px) {
+    min-height: 660px;
+  }
+
+  .content-container {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    flex-direction: column-reverse;
+    align-items: center;
+
+    @media only screen and (min-width: 1000px) {
+      flex-direction: row;
+    }
+  }
+
+  .thumbnail {
+    max-width: 600px;
+  }
+
+  .hero-wrapper {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin-bottom: 48px;
+
+    @media only screen and (min-width: 1000px) {
+      margin-left: 48px;
+      margin-bottom: 0;
+    }
+  }
+
+  .hero-title {
+    font-size: 24px;
+    font-weight: bold;
+    max-width: 500px;
+    line-height: 34px;
+    margin-top: 20px;
+    color: $abyss;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 34px;
+      margin-bottom: 20px;
+      max-width: none;
+    }
+
+    @media only screen and (min-width: $lg-laptop) {
+      max-width: none;
+    }
+  }
+
+  .hero-cta {
+    font-size: 16px;
+    font-weight: 200;
+    margin-bottom: 16px;
+    color: #5e6473;
+
+    @media only screen and (min-width: $tablet) {
+      font-size: 18px;
+      margin-bottom: 32px;
+    }
+  }
+}
+
+.cta-button {
+  background-color: $clover-green;
+  border: none;
+  min-height: 42px;
+  padding: 10px 24px 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: $tideWhite;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  width: 40%;
+  transition: all .3s ease-in-out;
+
+  @media only screen and (min-width: 500px) {
+    width: max-content;
+  }
+}
+
+.disabled {
+  cursor: default;
+  background-color: $oceanFoam;
+  color: $tideWhite;
+}
+
+.form-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  @media only screen and (min-width: 768px) {
+    flex-direction: row;
+  }
+
+  .email-field {
+    height: 42px;
+    width: 100%;
+    border-radius: 4px;
+    border: 0.5px solid $twilightZone;
+    padding: 0px 16px;
+    font-weight: 300;
+    outline: 0;
+    margin-right: 16px;
+    margin-bottom: 24px;
+
+    @media only screen and (min-width: 768px) {
+      width: 60%;
+      margin-bottom: 0;
+    }
+  }
+}
+
+.thank-you-wrapper {
+  text-align: center;
+  width: 500px;
+
+  @media only screen and (min-width: 1000px) {
+    text-align: left;
+  }
+}

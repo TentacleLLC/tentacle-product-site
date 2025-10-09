@@ -1,0 +1,120 @@
+@import "../../../../styles/theme.scss";
+
+.freq-page-wrapper {
+    min-height: 1000px;
+    width: 100%;
+    padding: 0px 32px;
+    @media screen and (max-width: 800px) {
+        padding: 0px 16px;
+        min-height: 100%;
+    }
+}
+
+.freq-page-content {
+    max-width: 1280px;
+    margin: 90px auto;
+    @media screen and (max-width: 800px) {
+        margin: 48px auto;
+    }
+}
+
+.freq-header {
+    margin-bottom: 32px;
+
+    h1 {
+        font-weight: 800;
+        font-size: 28px;
+        color: $abyss;
+        margin-top: 0px;
+        @media screen and (max-width: 800px) {
+            font-size: 24px;
+        }
+    }
+}
+
+.filter-wrapper {
+    margin-bottom: 32px;
+    border: 1px solid $waveCrest;
+    padding: 24px 32px;
+    border-radius: 8px;
+    background: #f8f9fa;
+    box-shadow: 5px 6px 11px rgb(238 238 238 / 49%);
+    @media screen and (max-width: 1200px) {
+        padding: 24px 32px 16px 32px;
+    }
+    @media screen and (max-width: 800px) {
+        padding: 16px;
+    }
+    .filters {
+        display: flex;
+        flex-wrap: wrap;
+        .filter-prompt {
+            padding: 8px 16px 8px 0px;
+            font-size: 13px;
+        }
+        .filter {
+            padding: 8px 16px;
+            border-radius: 8px;
+            margin-right: 16px;
+            font-size: 12px;
+            background: $waveCrest;
+            cursor: pointer;
+            &.active {
+                background: #7fafed;
+                color: #ffffff;
+            }
+            @media screen and (max-width: 1200px) {
+                margin-bottom: 16px;
+                font-size: 11px;
+            }
+        }
+    }
+}
+
+.card-count {
+    font-size: 12px;
+    font-weight: 300;
+    margin-bottom: 24px;
+    padding-left: 8px;
+}
+
+.freq-card {
+    margin-bottom: 32px;
+    box-shadow: 5px 6px 11px rgb(238 238 238 / 49%);
+    border-radius: 8px;
+    .question {
+        border: 1px solid $waveCrest;
+        border-radius: 8px;
+        background: #f8f9fa;
+        border-bottom-right-radius: 0px;
+        border-bottom-left-radius: 0px;
+        padding: 24px;
+        font-size: 15px;
+        .label {
+            font-size: 11px;
+            margin-bottom: 8px;
+            color: #96b241;
+            &.blue {
+                color: #5f93d7;
+            }
+        }
+        .copy {
+            max-width: 900px;
+        }
+    }
+    .answer {
+        border: 1px solid $waveCrest;
+        border-top: none;
+        border-radius: 8px;
+        background: $tideWhite;
+        border-top-right-radius: 0px;
+        border-top-left-radius: 0px;
+        padding: 24px;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 26px;
+        .copy {
+            max-width: 900px;
+        }
+    }
+}

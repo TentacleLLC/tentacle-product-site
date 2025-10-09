@@ -1,0 +1,32 @@
+<div #frameworkAnimationTrigger class="framework-offerings-wrapper">
+  <div class="offerings-content-wrapper">
+    <div class="lottie-container" #frameworkAnimation>
+      <div class="framework-lottie" *ngIf="loadLottie">
+        <ng-lottie
+          [options]="lottie"
+          [width]="500"
+          [height]="400"
+          (animationCreated)="animationCreated($event)"
+        ></ng-lottie>
+      </div>
+    </div>
+    <div class="frameworks-header">
+      <h2 class="title">{{ content.HEADING }}</h2>
+      <p class="description">
+        {{ content.DESCRIPTION }}
+      </p>
+    </div>
+    <a [routerLink]="frameworksDirectoryPath" (click)="onClickSeeFeatures()">
+      <div class="learn-frameworks-btn">
+        <div>{{ content.ACTION_LABEL }}</div>
+        <img
+          height="18px"
+          width="18px"
+          class="arrow"
+          src="/assets/icons/circleArrow.svg"
+          alt="arrow"
+        />
+      </div>
+    </a>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+.pillar-img-wrapper {
+    // box-shadow: 2px 10px 10px #eeeeee;
+    margin-top: 48px;
+    margin-bottom: 24px;
+    display: block;
+    height: inherit;
+    box-shadow: none;
+    border-radius: none;
+    display: block;
+}
+
+.call-out-cards-wrapper {
+    display: none;
+    width: 100%;
+    padding: 72px 0px 100px 0px;
+    @media screen and (max-width: 1080px) {
+        display: block;
+    }
+}
+
+.additional-pillars {
+    font-size: 13px;
+    margin-bottom: 80px;
+    font-weight: 100;
+}

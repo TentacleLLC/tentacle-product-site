@@ -1,0 +1,75 @@
+@import "../../../../styles/theme.scss";
+
+.framework-offerings-wrapper {
+  position: relative;
+  z-index: 200;
+  background-color: $abyss;
+}
+
+.lottie-container {
+  @media screen and (min-width: $md-view) {
+    height: 330px;
+  }
+}
+
+.framework-lottie {
+  max-width: 432px;
+}
+
+.offerings-content-wrapper {
+  max-width: $page-max-width;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 64px 48px;
+}
+
+.frameworks-header {
+  text-align: center;
+  margin-bottom: 32px;
+  margin-top: 40px;
+
+  .title {
+    font-size: $xl-text;
+    font-weight: 600;
+    margin-top: 0px;
+    margin-bottom: 16px;
+    color: $tideWhite;
+  }
+
+  .description {
+    color: $tideWhite;
+    font-size: $md-text;
+    line-height: $body-line-height;
+    font-weight: 100;
+    max-width: 540px;
+    margin: 0 auto;
+    text-align: left;
+
+    @media screen and (min-width: $lg-view) {
+      max-width: 600px;
+    }
+  }
+}
+
+.learn-frameworks-btn {
+  display: flex;
+  background: transparent;
+  border: 1px solid $tideWhite;
+  color: $tideWhite;
+  border-radius: 6px;
+  padding: 8px 16px;
+  justify-content: center;
+  min-width: 260px;
+  align-items: center;
+  font-size: $standard-text;
+
+  .arrow {
+    margin-left: 8px;
+  }
+}
+
+a {
+  text-decoration: none;
+}

@@ -1,0 +1,54 @@
+@import '../../../../styles/theme.scss';
+
+.title {
+  font-size: 21px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 46px;
+  margin-top: 32px;
+  margin-bottom: 48px;
+  color: #373E51;
+
+  @media screen and (min-width: $tablet) {
+    font-size: 28px;
+  }
+}
+
+.post-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 30px 150px 30px;
+  min-height: 100vh;
+}
+
+
+.navigation-bar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 10px 10px 30px;
+}
+
+p, ul {
+  line-height: 36px;
+  font-weight: 100;
+  font-size: 14px;
+
+  @media screen and (min-width: $tablet) {
+    font-size: 16px;
+  }
+}
+
+.button-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-button {
+  margin-top: 48px;
+  margin-bottom: 0;
+  width: 250px;
+
+  @media screen and (min-width: $tablet) {
+    width: 300px;
+  }
+}

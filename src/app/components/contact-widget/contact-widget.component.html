@@ -1,0 +1,84 @@
+<div *ngIf="showForm" class="contact-widget-overlay"></div>
+<div class="contact-widget-wrapper" *ngIf="showContactWidget">
+  <div (click)="onClickShowContactForm()" *ngIf="!showForm" class="contact-widget-btn">
+    <img height="22px" width="22px" src="assets/icons/chat.svg" alt="submit-question"/>
+  </div>
+  <div *ngIf="showForm" class="contact-widget-form-wrapper">
+    <div (click)="onClickCloseContactForm()" class="close-form-button">
+      <img height="22px" width="22px" src="assets/icons/chatclose.svg" alt="close"/>
+    </div>
+    <form
+      *ngIf="!formSubmitted"
+      #myform="ngForm"
+      (ngSubmit)="postQuestionData()"
+      class="form form-register"
+    >
+      <div>
+        <label class="widget-field" for="name"><span class="">Full Name</span></label>
+        <input
+          name="name"
+          id="name"
+          type="text"
+          class="form-input"
+          maxlength="50"
+          [(ngModel)]="name"
+          required
+          autocomplete="off"
+        />
+      </div>
+      <div>
+        <label class="widget-field" for="email"
+          ><span class="">Contact Email</span></label
+        >
+        <input
+          name="email"
+          id="email"
+          type="email"
+          class="form-input"
+          maxlength="50"
+          [(ngModel)]="email"
+          email
+          autocomplete="off"
+          required
+        />
+      </div>
+      <div>
+        <label class="widget-field" for="question"
+          ><span class="">Ask a Question</span></label
+        >
+        <textarea
+          name="question"
+          placeholder="Ask us anything! We will get back with you as soon as possible."
+          id="question"
+          maxlength="1000"
+          type="text"
+          class="form-input"
+          [(ngModel)]="question"
+          required
+        ></textarea>
+      </div>
+      <br />
+      <re-captcha
+      (resolved)="human($event)"
+      [siteKey]="key"
+    ></re-captcha>
+    <br>
+
+      <div class="form-field">
+        <input
+          class="submit-question-button"
+          [disabled]="myform.invalid || !isOrganic"
+          type="submit"
+          value="Submit My Question"
+        />
+      </div>
+    </form>
+    <div class="success-prompt" *ngIf="formSubmitted">
+      <img src="assets/icons/note-success.svg" alt="success"/>
+      <div class="message">
+        <div class="header">Thanks for the note!</div>
+        <div class="body">Someone will be in touch with you soon.</div>
+      </div>
+    </div>
+  </div>
+</div>

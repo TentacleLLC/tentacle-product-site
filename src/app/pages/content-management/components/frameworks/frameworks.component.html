@@ -1,0 +1,48 @@
+<div class="sub-feature-content-wrapper">
+    <div class="content" style="width:100%;padding: 10px 0px 10px 10px;">
+        <h2 class="title">Program Mapping To Industry Security Frameworks</h2>
+        <div style="width: 80%;">
+            <p class="copy">
+                Tentacle gives users the ability to measure security posture by a single or multiple Frameworks.
+                Users can locate the controls from today’s leading Frameworks and respond with the actions their
+                organization is taking to address them.
+            </p>
+            <p class="copy">
+                Tentacle is continuing to add new Frameworks into the platform, allowing users to measure themselves
+                against the criteria most applicable to their industry and/or organization.
+            </p>
+        </div>
+        <div class="question-lottie-wrapper" #questionAnimation (click)="onClickReplayQuestionLottie()">
+            <ng-lottie [options]="lottie" [width]="500" [height]="400" (animationCreated)="animationCreated($event)"></ng-lottie>
+        </div>
+    </div>
+    <div class="call-out-cards-wrapper">
+        <div class="call-out-card">
+            <div class="flex">
+                <div>
+                    <img class="chip" src="../../../../../assets/chips/featured-chip-stack.svg" height="54px" width="48px" alt="stack">
+                </div>
+                <div>
+                    <h2 class="title">Category & Subcategory Breakdown</h2>
+                    <p class="copy">
+                        Understand how each question block is categorized with its respective Framework.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="call-out-card">
+            <div class="flex">
+                <div>
+                    <img class="chip" src="../../../../../assets/chips/featured-chip-filter.svg" height="54px" width="48px" alt="featured">
+                </div>
+                <div>
+                    <h2 class="title">Filtering</h2>
+                    <p class="copy">
+                        Filter question blocks by specific Frameworks, risk levels, categories, areas, and more.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

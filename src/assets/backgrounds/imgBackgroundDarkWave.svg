@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1781px" height="989px" viewBox="0 0 1781 989" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 7</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#2E465D" offset="0%"></stop>
+            <stop stop-color="#25282B" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-7">
+            <rect id="Rectangle" fill="url(#linearGradient-1)" x="0" y="0" width="1781" height="988.382904"></rect>
+            <path d="M0,988.895717 L1781,988.895717 L1781,777.860742 C1541.26197,704.896873 1320.76197,654.316633 1119.5,626.120021 C963.825022,604.310105 740.400374,824.785073 569.674825,898.593615 C465.522646,943.620973 30.7287987,835.927898 0,861.464453 L0,988.895717 Z" id="Path-3" fill="#E8F4C4" opacity="0.766315279"></path>
+            <path d="M0,989 L1781,988.800125 L1781,827.320048 C1675.53255,952.504806 1545.87077,950.096299 1392.01466,820.094527 C1225.28857,679.21817 1106.9162,695.221282 895.8,736.675001 C767.591485,761.849383 649.8,762.913034 0,989 Z" id="Path-3" fill="#6E8E0F" opacity="0.110151018"></path>
+            <path d="M0,988.554302 L1781,988.221465 L1781,647.234138 C1453.4868,630.872169 1352.6,571.88766 1008.6,848.499737 C1006.91915,849.851314 674.38591,680.965962 439.57478,731.313849 C246.969846,772.611939 166.908031,923.230749 0,988.554302 Z" id="Path-3" fill="#D2ED7F" opacity="0.258026123"></path>
+        </g>
+    </g>
+</svg>

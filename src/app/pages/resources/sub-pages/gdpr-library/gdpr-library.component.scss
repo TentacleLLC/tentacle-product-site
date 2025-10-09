@@ -1,0 +1,50 @@
+@import '../../../../styles/theme.scss';
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 80px 30px 0 30px;
+  max-width: 1280px;
+}
+
+.library-header {
+  margin-bottom: 30px;
+
+  h1 {
+    font-weight: 800;
+    font-size: 28px;
+    color: $abyss;
+    margin-top: 0px;
+  }
+}
+
+.gdpr-library-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  @media only screen and (min-width: $tablet) {
+    flex-direction: row;
+  }
+}
+
+.navigation-wrapper {
+  width: 100%;
+  margin-bottom: 40px;
+
+  @media only screen and (min-width: $tablet) {
+    width: 30%;
+    margin-right: 40px;
+    margin-bottom: 120px;
+  }
+}
+
+.content-wrapper {
+  width: 100%;
+
+  @media only screen and (min-width: $tablet) {
+    width: 70%;
+  }
+}

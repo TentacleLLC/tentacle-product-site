@@ -1,0 +1,60 @@
+@import '../../styles/theme.scss';
+
+.hero-banner-container {
+  background-color: $arctic-blue;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $mobile-padding;
+  text-align: center;
+
+  @media only screen and (min-width: $sm-laptop) {
+    padding: 80px 150px;
+  }
+
+  @media only screen and (min-width: $lg-laptop) {
+    padding: 100px 300px;
+  }
+}
+
+.hero-banner-icon {
+  height: 80px;
+  width: 80px;
+
+  svg {
+    color: $clover-green;
+  }
+}
+
+.hero-banner-heading {
+  color: $submarine-green;
+  font-weight: 600;
+  font-family: "Poppins";
+  margin-top: 21px;
+  margin-bottom: 15px;
+  
+  @media only screen and (min-width: $mobile) {
+    font-size: 21px;
+  }
+
+  @media only screen and (min-width: $tablet) {
+    font-size: 26px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    font-size: 34px;
+  }
+}
+
+.hero-banner-subtitle {
+  color: #5c5f67;
+  font-weight: 100;
+
+  @media only screen and (min-width: $tablet) {
+    font-size: 12px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    font-size: 17px;
+  }
+}

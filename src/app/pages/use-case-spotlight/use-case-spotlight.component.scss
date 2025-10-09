@@ -1,0 +1,549 @@
+@import '../../styles/theme.scss';
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url('../../../assets/backgrounds/imgBackgroundDifference.svg');
+}
+
+.useCase-hero {
+  display: flex;
+  flex-direction: column;
+  padding: 6rem 2rem;
+  width: 100%;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  align-items: center;
+
+  @media screen and (min-width: $xl-view) {
+    padding: 6rem 2rem;
+    flex-direction: row;
+    min-height: 37rem;
+    justify-content: space-between;
+  }
+  
+  @media screen and (min-width: $xxl-view) {
+    padding: 6rem 0;
+  }
+
+  .hero-title {
+    font-size: $lg-text;
+    text-align: center;
+    margin: 0 0 1rem 0;
+
+    @media screen and (min-width: $md-view) {
+      font-size: $xl-text;
+    }
+
+    @media screen and (min-width: $xl-view) {
+      text-align: left;
+    }
+  }
+
+  .body-content {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    width: 100%;
+    max-width: 600px;
+
+    @media screen and (min-width: $xl-view) {
+      margin-bottom: 0;
+      margin-right: 1.5rem;
+      max-width: 475px;
+    }
+
+    .hero-subtitle {
+      margin-bottom: 2rem;
+      font-size: $standard-text;
+      font-family: $Lato;
+      line-height: $body-line-height;
+      text-align: center;
+
+      @media screen and (min-width: $md-view) {
+        font-size: $lg-text;
+      }
+
+      @media screen and (min-width: $xl-view) {
+        text-align: left;
+      }
+    }
+
+    .hero-actions {
+      display: flex;
+      width: 100%;
+      flex-direction: column;
+      justify-content: space-between;
+
+      @media only screen and (min-width: $md-view) {
+        flex-direction: row;
+      }
+
+      .cta-button {
+        background-color: $green-600;
+        border: none;
+        min-height: 42px;
+        padding: 10px 24px 10px 24px;
+        border-radius: 6px;
+        font-weight: 500;
+        font-size: $sm-text;
+        color: $tideWhite;
+        font-family: 'Poppins', sans-serif;
+        cursor: pointer;
+        width: 100%;
+        margin-bottom: 0.5rem;
+
+        @media only screen and (min-width: $md-view) {
+          font-size: $standard-text;
+          margin-bottom: 0;
+          margin-right: 1rem;
+          width: 50%;
+        }
+      }
+
+      .cta-button-outline {
+        background-color: $abyss;
+        border: 1px solid $green-600;
+        min-height: 42px;
+        padding: 10px 24px 10px 24px;
+        border-radius: 6px;
+        font-weight: 500;
+        font-size: $sm-text;
+        color: $tideWhite;
+        text-decoration: none;
+        z-index: 200;
+        cursor: pointer;
+        text-align: center;
+        width: 100%;
+
+        @media only screen and (min-width: $md-view) {
+          font-size: $standard-text;
+          width: 50%;
+        }
+      }
+    }
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 800px;
+    box-shadow: $sm-shadow;
+
+    @media screen and (min-width: $xl-view) {
+      max-width: 700px;
+    }
+  }
+}
+
+.rightImage-section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  padding: 2rem;
+  border-bottom: 1px solid $waveCrest;
+  align-items: center;
+
+  @media screen and (min-width: $lg-view) {
+    flex-direction: row;
+    padding: 4rem 2rem;
+  }
+
+  .section-text {
+    margin-bottom: 1.5rem;
+    max-width: 500px;
+
+    @media screen and (min-width: $lg-view) {
+      max-width: unset;
+      margin-right: 3rem;
+      margin-bottom: 0;
+      width: 50%;
+    }
+  }
+}
+
+.focus-section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 2rem;
+  align-items: center;
+  background-image: url("../../../assets/backgrounds/imgBackgroundSolutionsWide.svg");
+  background-position: bottom;
+  background-size: cover;
+
+  @media screen and (min-width: $lg-view) {
+    flex-direction: row;
+    padding: 4rem 2rem;
+  }
+
+  .container {
+    max-width: $page-max-width;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-header {
+    font-size: $xl-text;
+    text-align: center;
+    line-height: 32px;
+    margin-bottom: 2rem;
+  }
+
+
+  .focus-features {
+    display: flex;
+    flex-direction: column;
+
+    @media only screen and (min-width: $xl-view) {
+      flex-direction: row;
+      justify-content: space-between;
+      max-width: none;
+    }
+  }
+
+  
+  .card {
+    border: 1px solid $waveCrest;
+    padding: 64px 32px;
+    width: 100%;
+    margin-bottom: 48px;
+    background: $tideWhite;
+    border-radius: 6px;
+    box-shadow: $sm-shadow;
+    text-align: center;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    @media only screen and (min-width: $xl-view) {
+      margin-right: 48px;
+      margin-bottom: 0;
+
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+
+    .title {
+      font-size: $md-text;
+      font-weight: 600;
+      margin: 16px;
+    }
+
+    .body {
+      font-size: $standard-text;
+      color: $dark-text;
+      line-height: $body-line-height;
+      max-width: 500px;
+
+      @media screen and (min-width: $md-view) {
+        font-size: $md-text;
+      }
+
+      @media only screen and (min-width: $xl-view) {
+        max-width: 325px;
+      }
+    }
+
+    .graphic {
+      margin: 0 auto 24px auto;
+      transform: scale(1.5);
+    }
+  }
+}
+
+.leftImage-section {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  padding: 2rem;
+  border-bottom: 1px solid $waveCrest;
+  align-items: center;
+
+  @media screen and (min-width: $lg-view) {
+    flex-direction: row;
+    padding: 4rem 2rem;
+  }
+
+  .section-text {
+    margin-bottom: 1.5rem;
+    max-width: 500px;
+
+    @media screen and (min-width: $lg-view) {
+      margin-left: 4rem;
+      max-width: unset;
+      margin-bottom: 0;
+    }
+  }
+}
+
+.section-text {
+  display: flex;
+  flex-direction: column;
+
+  .section-header {
+    font-size: $xl-text;
+    text-align: center;
+    line-height: 32px;
+
+    @media screen and (min-width: $lg-view) {
+      text-align: left;
+    }
+  }
+
+  .section-description {
+    margin-top: 1rem;
+    font-size: $lg-text;
+  }
+}
+
+.section-image {
+  border: 2px solid $waveCrest;
+  border-radius: 10px;
+  box-shadow: $sm-shadow;
+  max-width: 600px;
+  display: none;
+  
+  @media screen and (min-width: $md-view) {
+    display: block;
+  }
+
+  @media screen and (min-width: $lg-view) {
+    max-width: unset;
+    width: 50%;
+  }
+}
+
+.feature-section {
+  background-color: $blue-100;
+}
+
+.feature-content {
+  max-width: $page-max-width;
+  margin: 0 auto;
+  align-items: center;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+
+  @media screen and (min-width: $lg-view) {
+    padding: 6rem 2rem;
+  }
+
+  .section-header {
+    margin-bottom: 3rem;
+    text-align: center;
+    font-size: $xl-text;
+  }
+}
+
+.features-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 1rem;
+
+  @media screen and (min-width: $md-view) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media screen and (min-width: $lg-view) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.useCaseFeature {
+  border-radius: 0.5rem;
+  background-color: $waveWash;
+  padding: 1rem;
+  box-shadow: $sm-shadow;
+  align-items: center;
+  
+  .feature-heading {
+    margin: 0 0 0.5rem 0;
+    font-size: $md-text;
+  }
+
+  .feature-text {
+    font-size: $standard-text;
+  }
+}
+
+.quote-section {
+  background-color: $abyss;
+}
+
+.quote-content {
+  max-width: $page-max-width;
+  margin: 0 auto;
+  align-items: center;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+
+  .section-header {
+    color: $tideWhite;
+  }
+
+  @media screen and (min-width: $lg-view) {
+    padding: 6rem 2rem;
+  }
+
+  .section-header {
+    margin-bottom: 3rem;
+    text-align: center;
+    font-size: $xl-text;
+  }
+
+  .quote-container {
+    display: flex;
+    flex-direction: column;
+    
+    @media screen and (min-width: $lg-view) {
+      flex-direction: row;
+    }
+  }
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  max-width: 600px;
+  border-radius: 6px;
+  font-size: $standard-text;
+  display: flex;
+  background-color: $tideWhite;
+  box-shadow: $sm-shadow;
+  padding: 2rem;
+  justify-content: center;
+  
+  &:first-child {
+    margin-bottom: 1.5rem;
+  }
+
+  @media only screen and (min-width: $md-view) {
+    font-size: $md-text;
+  }
+  
+  @media only screen and (min-width: $lg-view) {
+    max-width: unset;
+    width: 50%;
+
+    &:first-child {
+      margin-bottom: 0;
+      margin-right: 3rem;
+    }
+  }
+
+  .quote {
+    font-weight: 400;
+    line-height: $body-line-height;
+    -webkit-font-smoothing: antialiased;
+    margin-bottom: 1.5rem;
+    height: 180px;
+  }
+
+  .quote-logo {
+    border: 0.5px solid $trench;
+    margin-right: 1rem;
+  }
+
+  .quote-attribution {
+    display: flex;
+    align-items: center;
+  }
+
+  .author-details {
+    display: flex;
+    flex-direction: column;
+    font-size: $sm-text;
+
+    @media only screen and (min-width: $md-view) {
+      font-size: $standard-text;
+    }
+  }
+}
+
+.article-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: $white;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  padding: 48px;
+
+  @media only screen and (min-width: $tablet) {
+    padding: 80px 64px;
+  }
+
+  @media only screen and (min-width: $sm-laptop) {
+    padding: 112px 48px;
+  }
+
+  .section-title-container {
+    font-size: $xl-text;
+    font-weight: 600;
+    margin-bottom: 32px;
+    text-align: center;
+  }
+
+  .card-container {
+    display: grid;
+    flex-direction: column;
+    margin-top: 1.5rem;
+    grid-template-columns: 1fr;
+    grid-gap: 1.5rem;
+
+    @media screen and (min-width: $sm-laptop) {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+
+  .ten-blog-card {
+    display: inline-block;
+    width: 100%;
+    border: 1px solid $waveCrest;
+    padding: 2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: $sm-shadow;
+    text-decoration: none !important;
+    color: inherit;
+
+    .title {
+      font-size: $md-text;
+      font-weight: 500;
+      color: inherit;
+      margin-bottom: 1rem;
+    }
+
+    .category {
+      height: 31px;
+      width: max-content;
+      padding: 0 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: $red-100;
+      border-radius: 5px;
+      color: $red-900;
+      font-size: $xs-text;
+      margin-bottom: 1rem;
+    }
+
+    .preview {
+      color: $dark-text;
+      font-size: $standard-text;
+      font-weight: 100;
+    }
+  }
+}

@@ -1,0 +1,71 @@
+@import '../../styles/theme.scss';
+
+.footer-wrapper {
+  background-color: $trench;
+  z-index: 200;
+  position: relative;
+}
+
+.footer-content-wrapper {
+  max-width: $page-max-width;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 5rem 2rem;
+  margin: 0 auto;
+  
+  @media screen and (min-width: $md-view) {
+    align-items: center;
+    flex-direction: row;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.logo-copyright-column {
+  color: $arctic-gray;
+  max-width: 310px;
+  margin-bottom: 2rem;
+
+  @media screen and (min-width: $md-view) {
+    margin-bottom: 0;
+    margin-right: auto;
+  }
+}
+
+.logo-svg {
+  margin-bottom: 1rem;
+}
+
+.copyright-text {
+  font-family: $Lato;
+  color: $cement-gray;
+  opacity: .4;
+}
+
+.content-links {
+  display: flex;
+  flex-direction: column;
+
+  @media screen and (min-width: $md-view) {
+    flex-direction: row;
+  }
+}
+
+.footer-link {
+  color: $tideWhite;
+  margin-bottom: 0.5rem;
+  font-size: $sm-text;
+  font-family: $Lato;
+
+  @media only screen and (min-width: $md-view) {
+    margin-bottom: 0;
+    margin-right: 1.5rem;
+  }
+
+  &:last-child {
+    margin: 0;
+  }
+}

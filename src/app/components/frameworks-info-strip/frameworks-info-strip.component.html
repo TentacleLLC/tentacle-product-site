@@ -1,0 +1,17 @@
+<div class="info-strip-wrapper">
+  <div class="header">{{ headerText }}</div>
+  <ng-container *ngFor="let row of frameworkRows">
+    <div class="icon-row">
+      <ng-container *ngFor="let item of row">
+        <div class="icon-item">
+          <img
+            [src]="item.iconPath"
+            [alt]="item.alt"
+            width="100%"
+            [ngStyle]="{width: item?.width}"
+          />
+        </div>
+      </ng-container>
+    </div>
+  </ng-container>
+</div>

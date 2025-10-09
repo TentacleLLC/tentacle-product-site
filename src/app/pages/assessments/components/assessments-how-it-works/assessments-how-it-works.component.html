@@ -1,0 +1,36 @@
+<div #HIWAnimation class="how-it-works-wrapper">
+  <h2 class="title-container">A New Approach to 3rd Party Assessments</h2>
+    <div class="process-container">
+
+      <div class="step-container">
+        <div class="step-header">
+          <div #checklistAnimation class="step-image" (click)="onClickReplayCriteriaLottie()">
+            <ng-lottie [options]="lottieConfig" [width]="88" [height]="88" (animationCreated)="animationTwoCreated($event)"></ng-lottie>
+          </div>
+          <span class="step-title">Define Criteria</span>
+        </div>
+        <div class="step-content">Select a preset of required questions or build your own filter to determine requirements.</div>
+      </div>
+
+        <div class="step-container">
+          <div class="step-header">
+            <div #connectAnimation class="step-image" (click)="onClickReplayConnectLottie()">
+              <ng-lottie [options]="lottieConnect" [width]="88" [height]="88" (animationCreated)="animationOneCreated($event)"></ng-lottie>
+            </div>
+            <span class="step-title">Connect with an Organization</span>
+          </div>
+          <div class="step-content">Send a Tentacle Magic Link to external parties and quickly start an Assessment.</div>
+        </div>
+
+        <div class="step-container">
+          <div class="step-header">
+            <div #assessAnimation class="step-image" (click)="onClickReplayAssessLottie()">
+              <ng-lottie [options]="lottieAssess" [width]="88" [height]="88" (animationCreated)="animationThreeCreated($event)"></ng-lottie>
+            </div>
+            <span class="step-title">Track Completion and Findings</span>
+          </div>
+          <div class="step-content">Finalize assessments with notes and findings. Log additional assessments as content changes</div>
+        </div>
+
+    </div>
+  </div>

@@ -1,0 +1,22 @@
+<div class="ten-blog-navigation-bar">
+  <a href="/resources/guides">Back to Guides</a>
+</div>
+
+<div class="tentacle-blog-post-wrapper">
+  <ng-container *ngIf="guideData">
+    <ng-container *ngIf="!guideData.pageH1">
+      <h1 class="blog-title">{{ guideData.name }}</h1>
+    </ng-container>
+    
+    <ng-container *ngIf="guideData.pageH1">
+      <h1 class="page-h1">{{ guideData.pageH1 }}</h1>
+      <div class="blog-title">{{ guideData.name }}</div>
+    </ng-container>
+    
+    <div class="published-date">
+      Published: {{ guideData.date }}
+    </div>
+  </ng-container>
+  <div markdown class="blog-body" [src]="guidePath"></div>
+</div>
+<conversion-bar></conversion-bar>

@@ -1,0 +1,49 @@
+<div class="find-solution-wrapper">
+  <div class="find-solution-content">
+    <div class="find-solution-header">
+      <h2 class="title">{{ content.sectionTitle }}</h2>
+      <div class="case-bar">
+        <div
+          class="bar-option"
+          (click)="setSelectedCase(content.buildProgram)"
+          [ngClass]="{ selected: selectedCase.title === content.buildProgram }"
+        >
+          {{ content.buildProgram }}
+        </div>
+        <div
+          class="bar-option"
+          (click)="setSelectedCase(content.respondAssessments)"
+          [ngClass]="{ selected: selectedCase.title === content.respondAssessments }"
+        >
+          {{ content.respondAssessments }}
+        </div>
+        <div
+          class="bar-option"
+          (click)="setSelectedCase(content.conductAssessments)"
+          [ngClass]="{ selected: selectedCase.title === content.conductAssessments }"
+        >
+          {{ content.conductAssessments }}
+        </div>
+        <div
+          class="bar-option"
+          (click)="setSelectedCase(content.managedServices)"
+          [ngClass]="{ selected: selectedCase.title === content.managedServices }"
+        >
+          {{ content.managedServices }}
+        </div>
+      </div>
+    </div>
+  
+    <div class="use-case-cards">
+      <ng-container *ngFor="let option of selectedCase.options">
+        <div class="card">
+          <div class="graphic">
+            <mat-icon [svgIcon]="option.icon"></mat-icon>
+          </div>
+          <h3 class="title">{{ option.title }}</h3>
+          <p class="body">{{ option.body }}</p>
+        </div>
+      </ng-container>
+    </div>
+  </div>
+</div>

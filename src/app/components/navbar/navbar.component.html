@@ -1,0 +1,123 @@
+<!-- Mobile Navigation -->
+<div class="hamburger-button" *ngIf="showDesktopNavLinks" (click)="toggleMobileNav()">
+  <div class="bar" [ngClass]="{ 'rotate-forward': showMobileNav }"></div>
+  <div class="bar" [ngClass]="{ hide: showMobileNav }"></div>
+  <div class="bar" [ngClass]="{ 'rotate-back': showMobileNav }"></div>
+</div>
+<div
+  *ngIf="showMobileNav"
+  class="tentacle-mobile-menu-wrapper animate__animated animate__slideInLeft"
+>
+  <div class="mobile-nav-container">
+    <ng-container *ngFor="let route of mobileRoutes; let i = index">
+      <!-- Nav item without any dropdown menu -->
+      <a
+        *ngIf="!route.listRoutes"
+        class="nav-item mobile-nav-item"
+        [routerLink]="route.path"
+        (click)="toggleMobileNav()"
+      >
+        {{ route.title }}
+      </a>
+
+      <div *ngIf="route.listRoutes">
+        <button class="nav-item mobile-nav-item" (click)="toggleMobileDropdown(i)">
+          <div>{{ route.title }}</div>
+          <mat-icon
+            *ngIf="!isMobileDropdownOpen(i)"
+            class="menu-arrow"
+            [svgIcon]="chevronDown"
+          ></mat-icon>
+          <mat-icon
+            *ngIf="isMobileDropdownOpen(i)"
+            class="menu-arrow"
+            [svgIcon]="chevronUp"
+          ></mat-icon>
+        </button>
+        <div class="mobile-dropdown" *ngIf="isMobileDropdownOpen(i)">
+          <ng-container *ngFor="let menuRoute of route.listRoutes">
+            <a
+              class="mobile-dropdown-item"
+              [routerLink]="menuRoute.path"
+              (click)="toggleMobileNav()"
+            >
+              {{ menuRoute.title }}
+            </a>
+          </ng-container>
+        </div>
+      </div>
+    </ng-container>
+    <div class="horizontal-divider"></div>
+    <a class="nav-item mobile-nav-item" target="_blank" (click)="onClickSignIn()">
+      {{ copy.signIn }}
+    </a>
+    <a
+      *ngIf="showGetStartedLink"
+      class="nav-item mobile-nav-item"
+      target="_blank"
+      (click)="onClickGetStarted()"
+    >
+      {{ copy.getStarted }}
+    </a>
+  </div>
+</div>
+
+<!-- Desktop Navigation -->
+<div class="navbar-wrapper">
+  <a class="logo-container" routerLink="/">
+    <mat-icon
+      class="logo-svg"
+      [svgIcon]="logoIcon"
+      alt="Tentacle-Logo"
+      height="32px;"
+      width="162px;"
+    ></mat-icon>
+  </a>
+
+  <div class="nav-item-container" *ngIf="showDesktopNavLinks">
+    <ng-container *ngFor="let route of desktopRoutes; let i = index">
+      <!-- Nav item without any dropdown menu -->
+      <a
+        *ngIf="!route.listRoutes"
+        class="nav-item"
+        [routerLink]="route.path"
+      >
+        {{ route.title }}
+      </a>
+
+      <!-- Nav item with list menu -->
+      <div *ngIf="route.listRoutes">
+        <button [matMenuTriggerFor]="i" class="nav-item">
+          {{ route.title }}
+        </button>
+        <mat-menu #i="matMenu" class="list-menu">
+          <ng-container *ngFor="let menuRoute of route.listRoutes">
+            <a mat-menu-item [routerLink]="menuRoute.path">
+              {{ menuRoute.title }}
+            </a>
+          </ng-container>
+        </mat-menu>
+      </div>
+    </ng-container>
+
+    <!-- sign in / get started section -->
+    <div class="vertical-divider"></div>
+    <a class="nav-item sign-in" target="_blank" (click)="onClickSignIn()">
+      {{ copy.signIn }}
+    </a>
+    <a
+      *ngIf="showGetStartedLink"
+      class="nav-item registration-button"
+      target="_blank"
+      (click)="onClickGetStarted()"
+    >
+      {{ copy.getStarted }}
+    </a>
+  </div>
+</div>
+<div class="announcement-banner" role="region" aria-live="polite">
+  <span class="badge">ANNOUNCEMENT</span>
+  <span class="text">
+    Cytracom acquires Tentacle – <a href="https://www.cytracom.com/post/cytracom-acquires-tentacle" target="_blank">Read More Here</a>
+  </span>
+</div>

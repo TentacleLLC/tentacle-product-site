@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="52px" height="59px" viewBox="0 0 52 59" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group</title>
+    <defs>
+        <path d="M24.3472396,49.5489684 L41.4973975,39.6610566 C43.0458693,38.7682862 44,37.1168294 44,35.329428 L44,15.6558595 C44,13.8674546 43.0448068,12.2152302 41.4949642,11.322829 L24.3447875,1.44773681 C22.7899864,0.552480522 20.8747063,0.558886792 19.3259289,1.464524 L2.47610557,11.3173454 C0.942580112,12.2140642 7.6989736e-16,13.8571303 0,15.6335888 L0,35.3517058 C-3.71585725e-16,37.1271541 0.941517191,38.769444 2.47366309,39.6665201 L19.3235052,49.5321541 C20.8735092,50.4396862 22.7911954,50.4461046 24.3472396,49.5489684 Z" id="path-1"></path>
+        <filter x="-13.6%" y="-8.3%" width="131.8%" height="124.4%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="1" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.149019608   0 0 0 0 0.168627451   0 0 0 0 0.2  0 0 0 0.213115132 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="idexed" transform="translate(-32.000000, -23.000000)">
+            <g id="Group" transform="translate(35.000000, 25.000000)">
+                <g id="Path">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    <use fill="#262B33" fill-rule="evenodd" xlink:href="#path-1"></use>
+                </g>
+                <path d="M14.62,26.0100002 L13,27.2700005 L22,34.2700005 L31,27.2700005 L29.3700008,26 L21.9899998,31.7399998 L14.62,26.0100002 Z M29.3600006,24.2700005 L31,23 L22,16 L13,23 L14.63,24.2700005 L22,30 L29.3600006,24.2700005 Z" id="basic-/-layers" fill="#98C826"></path>
+            </g>
+        </g>
+    </g>
+</svg>

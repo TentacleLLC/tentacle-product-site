@@ -1,0 +1,50 @@
+<div class="features-hero-wrapper">
+  <div class="content-container">
+    <div class="thumbnail">
+      <img
+        width="100%"
+        src="assets/caseStudies/blueMountain.png"
+        alt="Blue Mountain Case Study Thumbnail"
+        style="border-radius: 4px"
+      />
+    </div>
+    <div class="hero-wrapper">
+      <ng-container *ngIf="!hasDownloadedForm">
+        <h1 class="hero-title">{{ heroTitle }}</h1>
+        <div class="hero-cta">{{ heroCaption }}</div>
+        <form #caseStudyForm="ngForm" class="form-wrapper" (ngSubmit)="onFormSubmit()">
+          <input
+            class="email-field"
+            name="email"
+            id="email"
+            type="email"
+            placeholder="you@company.co"
+            maxlength="50"
+            [(ngModel)]="email"
+            email
+            pattern="[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?"
+            autocomplete="off"
+            required
+          />
+          <button
+            class="cta-button"
+            [disabled]="caseStudyForm.invalid"
+            [ngClass]="{ disabled: caseStudyForm.invalid }"
+            type="submit"
+          >
+            {{ submitLabel }}
+          </button>
+        </form>
+      </ng-container>
+      <ng-container *ngIf="hasDownloadedForm">
+        <div class="thank-you-wrapper">
+          <h1 class="hero-title">{{ downloadedTitle }}</h1>
+          <div class="hero-cta">{{ downloadedCaption }}</div>
+          <button class="cta-button" (click)="onClickGetStarted()">
+            {{ getStarted }}
+          </button>
+        </div>
+      </ng-container>
+    </div>
+  </div>
+</div>

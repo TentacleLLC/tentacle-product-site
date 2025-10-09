@@ -1,0 +1,23 @@
+<hero-banner
+  [iconName]="heroBanner.iconName"
+  [heading]="heroBanner.heading"
+  [subtitle]="heroBanner.subtitle"
+>
+</hero-banner>
+
+<div class="navigation-bar">
+  <a href="/work-with-us">Back to Job Openings</a>
+</div>
+
+<div class="post-wrapper">
+  <ng-container *ngIf="jobPostData">
+    <h1 class="title">{{ jobPostData.title }}</h1>
+  </ng-container>
+  <div markdown [src]="jobPostPath"></div>
+  <div class="button-wrapper">
+    <button class="contact-button" (click)="onClickGetInTouch()">
+      Jump aboard
+    </button>
+  </div>
+</div>
+

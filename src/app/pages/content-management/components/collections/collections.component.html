@@ -1,0 +1,32 @@
+<div class="collections-wrapper">
+  <div class="collections-content">
+    <div>
+      <div class="content">
+        <div class="collections-half-card">
+          <img src="../../../assets/mocks/imgCollectionsHalf.png" alt="Overview Dashboard" />
+        </div>
+        <h2 class="title">Build up your library with curated Collections</h2>
+        <p class="copy">
+          Jumping into thousands of security questions can be a daunting starting line for
+          any organization. Collections are designed to provide an easy path towards
+          generating a more complete library of security responses.
+        </p>
+        <p class="copy">
+          These curated sets of security questions related to important topic areas allow
+          you to address the library in smaller, guided, and more focused sets. New
+          Collections will be introduced over time to provide relative and focused
+          security questions for you to address.
+        </p>
+      </div>
+      <div class="cta-wrapper">
+        <tentacle-button type="method" (click)="onClickStartWithCollections()" class="get-started-btn"
+          text="Get Started with Collections"></tentacle-button>
+      </div>
+    </div>
+    <div #collectionsAnimation class="collections-card" (click)="onClickReplayCardAnimation()">
+      <img [hidden]="!showCardOne" src="../../../assets/mocks/imgCollectionsCard.png" alt="Collections of Questions" />
+      <img class="bounce-transition" [hidden]="!showCardTwo" src="../../../assets/mocks/imgCollectionsCardBreach.png" alt="Collections of Questions Two" />
+      <img class="bounce-transition" [hidden]="!showCardThree" src="../../../assets/mocks/imgCollectionsCardRemote.png" alt="Collections of Questions Three" />
+    </div>
+  </div>
+</div>

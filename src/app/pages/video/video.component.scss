@@ -1,0 +1,27 @@
+.video-page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    .video-content {
+        max-width: 1080px;
+        padding-top: 112px;
+        width: 100%;
+        @media only screen and (max-width: 768px) {
+            padding-top: 32px;
+        }
+        .video {
+            padding: 32px;
+            @media only screen and (max-width: 768px) {
+                iframe {
+                    height: 350px;
+                }
+            }
+            @media only screen and (max-width: 450px) {
+                iframe {
+                    height: 256px;
+                }
+            }
+        }
+    }
+}

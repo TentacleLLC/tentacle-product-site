@@ -1,0 +1,21 @@
+<div #animationDiv class="connections-wrapper">
+  <div class="title-container">
+    <h2 class="title">{{ sectionTitle }}</h2>
+  </div>
+  <div class="connected-companies-container">
+    <ng-lottie [options]="options" (animationCreated)="animationCreated($event)"></ng-lottie>
+  </div>
+  <div class="connections-divider"></div>
+  <div id="contentCardContainer" class="content-card-container">
+    <ng-container *ngFor="let card of contentCards">
+      <content-card
+        class="connections-card shadow"
+        [title]="card.title"
+        [body]="card.body"
+        [iconName]="card.icon"
+        [showDarkVariant]="true"
+        [height]="400"
+      ></content-card>
+    </ng-container>
+  </div>
+</div>

@@ -1,0 +1,154 @@
+<div class="ten-page-wrapper">
+
+    <div *ngIf="!formPreviouslySubmitted && formSubmitted" class="ten-form-wrapper" style="margin-bottom: 500px;">
+        <div *ngIf="companyName != null">
+            <div class="ten-form-header">
+                Form Submitted Thanks!
+            </div>
+            <div>
+                <br>
+                We will get it in the mail!
+                <br>
+                <br>
+
+            </div>
+        </div>
+    </div>
+
+    <div *ngIf="formPreviouslySubmitted" class="ten-form-wrapper" style="margin-bottom: 500px;">
+        <div>
+            <div class="ten-form-header">
+                Looks like you've already submitted your form.  
+            </div>
+            <div>
+                <br>
+                If there's an issue, reach out to us. 
+                <br>
+                <br>
+
+            </div>
+        </div>
+    </div>
+
+    <div *ngIf="!companyName" class="ten-form-wrapper" style="margin-bottom: 500px;">
+        <div class="ten-form-header">
+            The link you attempted to use is not valid.
+        </div>
+    </div>
+
+    <div *ngIf="companyName != null && !formSubmitted && !formPreviouslySubmitted" class="ten-form-wrapper">
+        <div style="margin-bottom:20px">
+            <svg width="136px" height="130px" viewBox="0 0 156 150" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g id="Artboard-Copy-25" transform="translate(-272.000000, -211.000000)">
+                        <g id="Group-2" transform="translate(272.000000, 211.000000)">
+                            <g id="Group" transform="translate(105.000000, 1.000000)" fill="#D3D4D7">
+                                <circle id="Oval" opacity="0.562092372" cx="21.5" cy="62.5" r="3.5"></circle>
+                                <circle id="Oval-Copy-2" opacity="0.562092372" cx="47.5" cy="89.5" r="3.5"></circle>
+                                <circle id="Oval-Copy-3" opacity="0.436513265" cx="3.5" cy="3.5" r="3.5"></circle>
+                                <ellipse id="Oval-Copy" opacity="0.318896339" cx="35.5" cy="39.5" rx="11.5" ry="11"></ellipse>
+                                <ellipse id="Oval-Copy-4" opacity="0.336209252" cx="32.5" cy="7.5" rx="7.5" ry="7"></ellipse>
+                                <ellipse id="Oval-Copy-5" opacity="0.250476656" cx="47" cy="62.2333333" rx="4" ry="3.73333333"></ellipse>
+                                <circle id="Oval-Copy-6" opacity="0.562092372" cx="23" cy="82.5" r="2"></circle>
+                            </g>
+                            <ellipse id="Oval-Copy-7" fill="#BAD6F9" opacity="0.346346901" cx="78" cy="120.5" rx="78" ry="29.5"></ellipse>
+                            <g id="Group-9" transform="translate(79.000000, 69.500000) scale(-1, 1) translate(-79.000000, -69.500000) translate(24.000000, 0.000000)">
+                                <polygon id="Path-6" stroke="#4F6172" stroke-width="0.5" fill="#455869" transform="translate(17.281238, 40.574029) scale(-1, 1) rotate(1.000000) translate(-17.281238, -40.574029) " points="18.9382399 49.1480132 15.41658 47.821086 13.4968947 32.5545836 21.0655821 32.0000449"></polygon>
+                                <path d="M44.3989934,137.283867 C36.1612116,138.157202 30.1511714,134.035589 26.368873,124.919029 C22.5865745,115.802468 22.3977153,104.982733 25.8022954,92.4598214 C27.4077832,93.8567648 23.0503935,93.0500137 12.7301262,90.0395681 C7.13496842,88.4074478 19.7672551,45.7135761 31.1844065,30.8876239 C51.3556552,4.69387747 75.8377405,-0.0740979487 86.2543282,1.02798777 C96.670916,2.13007349 104.911859,5.66473101 108.244808,8.50489186" id="Path-5-Copy" fill="#455869" transform="translate(59.803060, 69.141063) scale(-1, 1) rotate(1.000000) translate(-59.803060, -69.141063) "></path>
+                                <path d="M1.40586223,92.9358337 C1.56975194,65.3514712 8.87747971,38.6992777 46.1684034,15.9594638 C57.8730647,9.7391525 73.9154199,1.28204896 83.2057301,9.11041054 C91.3480099,15.971399 93.5721589,38.6596374 92.9726321,41.759485 C92.1169091,46.1839929 87.2253663,48.4741607 78.2980039,48.6299884 L78.2980039,34.6273028 C76.9369504,33.1585383 75.6981943,33.151535 74.6584165,35.5228259 L75.968298,110.565886 L19.2201536,137.5036 L19.2201536,68.3098056 C18.2383664,67.7768511 17.2913718,65.9409552 16.187515,69.979346 L16.187515,85.1647632 L1.40586223,92.9358337 Z" id="Path-3-Copy" stroke="#4F6172" stroke-width="0.5" fill="#4F6172" stroke-linejoin="bevel" transform="translate(47.235276, 71.730088) scale(-1, 1) rotate(1.000000) translate(-47.235276, -71.730088) "></path>
+                                <path d="M59.4736442,9.78666722 C59.0323562,20.8329939 49.8824939,36.6810163 42.7966498,36.6810163 C37.1942843,36.1684164 34.7608813,31.6404337 34.5737952,24.277017 L30.8588912,26.9171919 C31.7399015,36.2101193 35.8831061,41.7877935 42.7966498,40.9555105 C49.7101935,40.1232275 62.5179366,27.532287 63.0797004,8.53854691 L59.4736442,9.78666722 Z" id="Path-4-Copy" fill="#A2B8CE" opacity="0.963875907" transform="translate(46.969296, 24.787930) scale(-1, 1) rotate(1.000000) translate(-46.969296, -24.787930) "></path>
+                                <g id="Group-8" transform="translate(44.069704, 68.040203) scale(-1, 1) rotate(1.000000) translate(-44.069704, -68.040203) translate(35.569704, 54.540203)" fill="#A7C648">
+                                    <path d="M11.9963813,10.4622435 L12.0023341,11.7988548 L10.2790692,12.5504123 L10.3237544,22.583752 C10.3961814,22.7506029 10.526635,22.9412103 10.8170183,22.8145671 C11.1074016,22.687924 11.2478252,22.4565282 11.3179443,22.1501617 L11.3138176,21.2235877 C11.408565,20.8323281 11.5897413,20.5556326 11.937716,20.4038725 C12.2856906,20.2521123 12.4513439,20.3491142 12.5644453,20.6781587 L12.5685719,21.6047327 C12.466356,22.8195121 11.6174165,23.7535308 10.831062,24.0964789 C10.0447076,24.4394271 9.22472377,24.2522425 9.0709074,23.1301489 L9.02026944,11.7601979 L11.9963813,10.4622435 Z" id="Path-27"></path>
+                                    <path d="M13.8850943,8.21877531 L13.8914051,9.63577775 L13.8973441,10.9692708 L13.9255274,17.2974032 C13.9979545,17.4642541 14.1284081,17.6548615 14.4187914,17.5282184 C14.7091747,17.4015752 14.8495983,17.1701794 14.9197173,16.8638129 L14.9155907,15.9372389 C14.9141601,15.6160249 14.8598508,15.1710683 15.4555679,14.9112617 C16.0512851,14.651455 16.1114852,14.9908336 16.1662184,15.39181 L16.170345,16.3183839 C16.068129,17.5331633 15.2191895,18.467182 14.4328351,18.8101302 C13.6464807,19.1530784 12.8264968,18.9658937 12.6726805,17.8438001 L12.6322473,8.76517219 L13.8850943,8.21877531 Z" id="Path-27-Copy"></path>
+                                    <path d="M2.35936416,13.2454251 L2.36567501,14.6624275 L2.37161394,15.9959206 L2.39979733,22.324053 C2.32913439,22.5533088 2.2008811,22.8567447 1.9104978,22.9833878 C1.62011451,23.110031 1.47817822,23.0017792 1.40560744,22.7576432 L1.40148079,21.8310692 C1.40005021,21.5098552 1.4501933,21.0193444 0.854476129,21.2791511 C0.258758962,21.5389577 0.201809361,21.9294282 0.150853114,22.3764982 L0.154979764,23.3030722 C0.267598891,24.4241568 1.12155041,24.6155035 1.90790484,24.2725553 C2.69425927,23.9296071 3.50939979,23.0293051 3.6526443,21.7776561 L3.61221113,12.6990282 L2.35936416,13.2454251 Z" id="Path-27-Copy"></path>
+                                    <path d="M4.17709324,13.8724242 L4.18304606,15.2090355 L5.90631095,14.457478 L5.95099609,24.4908177 C5.88033315,24.7200736 5.75207986,25.0235094 5.46169656,25.1501525 C5.17131326,25.2767957 5.02937698,25.1685439 4.9568062,24.9244079 L4.95267955,23.9978339 C4.85482119,23.6905744 4.67188749,23.572676 4.32391284,23.7244362 C3.97593819,23.8761964 3.81178956,24.1170329 3.70205187,24.5432629 L3.70617852,25.4698369 C3.81879765,26.5909215 4.67274917,26.7822682 5.4591036,26.43932 C6.24545803,26.0963718 7.06059855,25.1960699 7.20384306,23.9444208 L7.1532051,12.5744698 L4.17709324,13.8724242 Z" id="Path-27"></path>
+                                    <path d="M2.37161394,15.9959206 L0.0255692422,17.0190874 L0,11.2779193 C0.0983566836,10.867017 0.307841451,10.5916524 0.628454302,10.4518253 C0.949067152,10.3119983 1.15558861,10.4059326 1.24801869,10.7336281 L1.25329038,11.9173045 L2.43721955,11.4009644 L2.44297587,12.6934552 L1.25904671,13.2097954 L1.267649,15.1413032 L2.36567501,14.6624275 L2.37161394,15.9959206 Z" id="Path-28"></path>
+                                    <path d="M13.8366591,10.995737 L16.1827038,9.97257016 L16.1571345,4.23140198 C16.0555062,3.907718 15.8443857,3.81578952 15.5237728,3.95561655 C15.20316,4.09544357 14.9982743,4.36880243 14.9091158,4.77569312 L14.9143875,5.95936955 L13.7192092,6.48061576 L13.7249655,7.77310658 L14.9201439,7.25186037 L14.9287461,9.18336824 L13.8307201,9.66224395 L13.8366591,10.995737 Z" id="Path-28"></path>
+                                    <path d="M8.04632418,0.51498824 C11.3553468,-0.928156572 13.6688768,0.837070878 13.8038684,3.63310319 L13.8221178,7.73073608 L2.35707272,12.7309197 L2.33849648,8.63349455 C2.32640473,5.84490759 4.73730159,1.95813305 8.04632418,0.51498824 Z M8.05192363,1.7722564 C4.68323473,3.24142313 3.62317322,6.83231184 3.59166811,8.08641753 L3.60406085,10.8690105 L12.624097,6.93515444 L12.6117043,4.15256152 C12.6071593,3.13205702 11.4206125,0.303089663 8.05192363,1.7722564 Z" id="Combined-Shape"></path>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </svg>
+        </div>
+        <div class="ten-form-header" style="margin-bottom:16px;">
+            Get Your T-Shirt
+        </div>
+        <div style="margin-bottom:8px;">
+            Fill out this form to get your t-shirt. One per user.
+        </div>
+        <div class="disclaimer">
+            Currently only shipping to customers in the continental U.S.
+        </div>
+        <div class="ten-welcome-form-wrapper">
+            <form #myform="ngForm" (ngSubmit)="postContactData()" class="form form-register">
+
+                <div class="form-field">
+                    <label class="user" for="first-name"><span class="">First Name</span></label>
+                    <input name="firstName" id="first-name" type="text" class="form-input" [(ngModel)]="firstName"
+                        required>
+                </div>
+                <div class="form-field">
+                    <label class="user" for="last-name"><span class="">Last Name</span></label>
+                    <input name="lastName" id="last-name" type="text" class="form-input" [(ngModel)]="lastName"
+                        required>
+                </div>
+                <div class="form-field">
+                    <label class="user" for="addressOne"><span class="">Address 1</span></label>
+                    <input name="addressOne" id="addressOne" type="text" class="form-input" [(ngModel)]="addressOne"
+                        required>
+                </div>
+                <div class="form-field">
+                    <label class="user" for="addressTwo"><span class="">Address 2</span></label>
+                    <input name="addressTwo" id="addressTwo" type="text" class="form-input" [(ngModel)]="addressTwo">
+                </div>
+                <div style="display: flex;justify-content: space-between;">
+                    <div class="form-field" style="flex-basis: 45%;margin-right: 10px;">
+                        <label class="user" for="city"><span class="">City</span></label>
+                        <input name="city" id="city" type="text" class="form-input" [(ngModel)]="city" required>
+                    </div>
+                    <div class="form-field" style="flex-basis: 30%;margin-right: 10px;">
+                        <label class="user" for="state"><span class="">State</span></label>
+                        <input name="state" id="state" type="text" class="form-input" [(ngModel)]="state" required>
+                    </div>
+                    <div class="form-field" style="flex-basis: 25%;">
+                        <label class="user" for="postalCode"><span class="">Zip</span></label>
+                        <input name="postalCode" id="postalCode" type="text" class="form-input" [(ngModel)]="postalCode"
+                            required>
+                    </div>
+                </div>
+               
+                <!-- <div class="form-field">
+                  <label class="user" for="tshirt"><span class="">T-Shirt Size</span></label>
+                  <input name="tshirt" id="tshirt" type="text" class="form-input" [(ngModel)]="tShirtSize" required>
+                </div> -->
+
+                <div class="form-field">
+                    <label class="user" for="tshirt"><span class="">T-Shirt Size</span></label>
+                    <select name="tshirt" id="tshirt" [(ngModel)]="tShirtSize" required>
+                        <option [ngValue]="undefined" disabled selected="true">Select Your Size</option>
+                        <option value="Sm">SM</option>
+                        <option value="MD">MD</option>
+                        <option value="LG">LG</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">2XL</option>
+                        <option value="XXL">3XL</option>
+                    </select>
+                </div>
+
+
+                <!-- <div class="form-field">
+                  <label class="lock" for="register-password"><span class="">Password</span></label>
+                  <input name="password" id="register-password" type="password" class="form-input" placeholder="Password" ngModel required>
+                </div> -->
+                <br>
+
+                <div class="form-field">
+                    <input class="temp-button" [disabled]="myform.invalid" type="submit" value="Submit">
+                </div>
+            </form>
+        </div>
+    </div>
+
+</div>

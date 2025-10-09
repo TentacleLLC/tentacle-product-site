@@ -1,0 +1,1091 @@
+<div class="ten-survey-wrapper" [ngClass]="{ complete: formSubmitted }">
+  <div class="survey-page-content">
+    <div *ngIf="!formPreviouslySubmitted && formSubmitted">
+      <div *ngIf="companyName != null">
+        <div class="ten-survey-complete-container">
+          <div style="height: 132px; width: 132px">
+            <ng-lottie
+              [options]="lottie"
+              [width]="50"
+              [height]="50"
+              (animationCreated)="animationCreated($event)"
+            ></ng-lottie>
+          </div>
+          <div class="ten-form-header title">Feedback Submitted!</div>
+          <div class="description">
+            Thank you again for sharing your insights! Your gift package will be
+            in the mail within the next few days.
+            <br /><br />
+            Please don’t hesitate to reach out if you have additional questions,
+            concerns, or suggestions. You can always reach us at
+            <a href="mailto:support@tentacle.co">support@tentacle.co</a>.
+            <br /><br />
+            - Team Tentacle
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      *ngIf="formPreviouslySubmitted"
+      class="ten-survey-content-wrapper"
+      style="margin-bottom: 500px"
+    >
+      <div class="ten-survey-complete-container">
+        <div class="ten-form-header title">
+          Looks like you've already<br />
+          submitted your survey...
+        </div>
+        <div class="description">
+          You can only submit the survey one time. Don't hesitate to reach out with any
+          other questions or concerns. You can always reach us at support@tentacle.co
+          <br />
+          <br />
+          - Team Tentacle
+        </div>
+      </div>
+    </div>
+
+    <div
+      *ngIf="!companyName"
+      class="ten-survey-content-wrapper"
+      style="margin-bottom: 500px"
+    >
+      <div class="ten-survey-complete-container">
+        <div class="ten-form-header title">
+          The link you attempted to<br />
+          use is not valid.
+        </div>
+        <div class="description">
+          If you feel like this is a mistake, don't hesitate to reach out. You can always
+          reach us at support@tentacle.co
+          <br />
+          <br />
+          - Team Tentacle
+        </div>
+      </div>
+    </div>
+
+    <div
+      *ngIf="companyName != null && !formSubmitted && !formPreviouslySubmitted"
+      class="ten-survey-content-wrapper"
+    >
+      <div style="margin-bottom: 8px; text-align: center">
+        <svg
+          width="140px"
+          height="34px"
+          viewBox="0 0 120 14"
+          version="1.1"
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+        >
+          <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+            <g
+              id="Desktop-HD"
+              transform="translate(-63.000000, -38.000000)"
+              fill="#373E51"
+              fill-rule="nonzero"
+            >
+              <path
+                d="M69.0290058,41.0277194 L72.8974264,41.0277194 L72.8974264,39.0121908 L63,39.0121908 L63,41.0277194 L66.8684205,41.0277194 L66.8684205,51.3878092 L69.0290058,51.3878092 L69.0290058,41.0277194 Z M87.917237,39.0121908 L78.8911093,39.0121908 L78.8911093,51.3878092 L88.0044229,51.3878092 L88.0044229,49.4254705 L81.0169324,49.4254705 L81.0169324,46.1194462 L87.1331242,46.1194462 L87.1331242,44.1568232 L81.0169324,44.1568232 L81.0169324,40.9745295 L87.917237,40.9745295 L87.917237,39.0121908 Z M102.797438,47.5692274 L96.2775556,39.0121908 L94.2941455,39.0121908 L94.2941455,51.3878092 L96.4199686,51.3878092 L96.4199686,42.5835959 L103.131324,51.3878092 L104.923261,51.3878092 L104.923261,39.0121908 L102.797438,39.0121908 L102.797438,47.5692274 Z M116.94595,41.0277194 L120.81437,41.0277194 L120.81437,39.0121908 L110.916944,39.0121908 L110.916944,41.0277194 L114.785364,41.0277194 L114.785364,51.3878092 L116.94595,51.3878092 L116.94595,41.0277194 Z M131.547492,38.9237306 L129.560998,38.9237306 L124.194157,51.3878092 L126.389785,51.3878092 L127.644309,48.4000711 L133.412038,48.4000711 L134.649181,51.3878092 L136.914333,51.3878092 L131.547492,38.9237306 Z M132.627925,46.4730028 L128.428422,46.4730028 L130.519483,41.5226417 L132.627925,46.4730028 Z M152.596309,49.4078354 L151.219836,47.993609 C150.697001,48.4885314 150.168278,48.8802027 149.633949,49.1689074 C149.09962,49.4578965 148.460723,49.6023911 147.71698,49.6023911 C147.136394,49.6023911 146.599262,49.4871936 146.105582,49.2576521 C145.611621,49.027826 145.184943,48.7123842 144.824705,48.3116109 C144.464748,47.911122 144.185809,47.4423679 143.988449,46.9062021 C143.790809,46.3700362 143.692129,45.7951868 143.692129,45.1825071 C143.692129,44.5695429 143.790809,43.9978223 143.988449,43.4673452 C144.185809,42.9371525 144.464748,42.4743717 144.824705,42.0795716 C145.184943,41.6847714 145.611621,41.3724584 146.105582,41.1426324 C146.599262,40.9128064 147.136394,40.7976089 147.71698,40.7976089 C148.414187,40.7976089 149.035702,40.9392591 149.581806,41.2219906 C150.127629,41.5050066 150.644857,41.8761983 151.13265,42.3358503 L152.509123,40.7270683 C152.21869,40.4440524 151.910876,40.1849292 151.585681,39.94913 C151.260205,39.7136153 150.906135,39.510242 150.522629,39.3392947 C150.139403,39.1683474 149.718051,39.0357992 149.259414,38.9413657 C148.800496,38.8472167 148.292239,38.8 147.734641,38.8 C146.805312,38.8 145.957281,38.9678185 145.19083,39.3037399 C144.423818,39.6399458 143.761654,40.0995978 143.204336,40.6829804 C142.646458,41.266363 142.213893,41.9470234 141.906079,42.7249617 C141.597984,43.5028999 141.444077,44.3337437 141.444077,45.2177774 C141.444077,46.113473 141.601068,46.95029 141.914769,47.7282283 C142.228471,48.5061665 142.661036,49.1808538 143.213027,49.7525744 C143.764737,50.324295 144.418211,50.7751294 145.173169,51.1050777 C145.928406,51.4350259 146.753169,51.6 147.647736,51.6 C148.216827,51.6 148.736579,51.5499389 149.207271,51.4498167 C149.677682,51.3496945 150.110248,51.2023555 150.505248,51.0077998 C150.900248,50.8132442 151.268896,50.5837026 151.611752,50.3183218 C151.954609,50.0532255 152.282607,49.7494456 152.596309,49.4078354 Z M158.57233,51.3878092 L167.110665,51.3878092 L167.110665,49.4254705 L160.698153,49.4254705 L160.698153,39.0121908 L158.57233,39.0121908 L158.57233,51.3878092 Z M182.113094,39.0121908 L173.086967,39.0121908 L173.086967,51.3878092 L182.2,51.3878092 L182.2,49.4254705 L175.212509,49.4254705 L175.212509,46.1194462 L181.328982,46.1194462 L181.328982,44.1568232 L175.212509,44.1568232 L175.212509,40.9745295 L182.113094,40.9745295 L182.113094,39.0121908 L182.113094,39.0121908 Z"
+                id="Fill-1"
+              ></path>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="ten-form-header" [ngClass]="{ 'push-space': !surveyStarted }">
+        User Feedback Rewards Survey
+      </div>
+
+      <div *ngIf="question != 0" class="ten-survey-progress-wrapper">
+        <div class="progress-bar">
+          <div class="progress-indicator" [style.width.%]="progressWidth"></div>
+        </div>
+        <div class="mini-card">
+          <img
+            *ngIf="selectedGiftCard === 'Starbucks'"
+            src="assets/logos/gift-cards/card-logo-starbucks.svg"
+            height="26px"
+            alt="Starbucks"
+          />
+          <img
+            *ngIf="selectedGiftCard === 'DoorDash'"
+            src="assets/logos/gift-cards/card-logo-doorDash-simple.svg"
+            height="12px"
+            alt="DoorDash"
+          />
+          <img
+            *ngIf="selectedGiftCard === 'Amazon'"
+            src="assets/logos/gift-cards/card-logo-amazon.svg"
+            height="10px"
+            alt="Amazon"
+          />
+        </div>
+      </div>
+
+      <div class="ten-survey-form-container">
+        <!--SELECT CARD-->
+        <div *ngIf="question == 0" class="survey-content">
+          <div class="header-section">
+            <div class="title">First things first...</div>
+            <div class="question">Which gift card would you like to receive?</div>
+          </div>
+          <div class="form-section">
+            <div class="gift-card-row">
+              <div class="gift-card-wrapper">
+                <div
+                  class="gift-card"
+                  (click)="onSelectGiftCard('Starbucks')"
+                  [ngClass]="{ selected: selectedGiftCard === 'Starbucks' }"
+                >
+                  <img
+                    src="assets/logos/gift-cards/card-logo-starbucks.svg"
+                    height="75px"
+                    alt="Starbucks"
+                  />
+                </div>
+                <div class="gift-card-label">Starbucks $25</div>
+              </div>
+              <div class="gift-card-wrapper">
+                <div
+                  class="gift-card"
+                  (click)="onSelectGiftCard('DoorDash')"
+                  [ngClass]="{ selected: selectedGiftCard === 'DoorDash' }"
+                >
+                  <img
+                    src="assets/logos/gift-cards/card-logo-doorDash.svg"
+                    height="18px"
+                    alt="DoorDash"
+                  />
+                </div>
+                <div class="gift-card-label">DoorDash $25</div>
+              </div>
+              <div class="gift-card-wrapper">
+                <div
+                  class="gift-card"
+                  (click)="onSelectGiftCard('Amazon')"
+                  [ngClass]="{ selected: selectedGiftCard === 'Amazon' }"
+                >
+                  <img
+                    src="assets/logos/gift-cards/card-logo-amazon.svg"
+                    height="75px"
+                    width="99px"
+                    alt="Amazon"
+                  />
+                </div>
+                <div class="gift-card-label">Amazon $25</div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button
+              class="next-button"
+              (click)="onClickSurveyStart()"
+              [disabled]="!selectedGiftCard"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--FIRST QUESTION-->
+        <div *ngIf="question == 1" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q1Label }}</div>
+            <div class="question">{{ q1Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q1"
+              name="q1"
+              [items]="q1Items"
+              [(ngModel)]="q1Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q1Response == 'Other'">
+              <label class="notes-label">Tell us more about your use case!</label>
+              <textarea
+                id="q1N"
+                name="q1N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q1Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(1)"
+              [disabled]="!q1Response || (q1Response == 'Other' && !q1Notes)"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--SECOND QUESTION-->
+        <div *ngIf="question == 2" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q2Label }}</div>
+            <div class="question">{{ q2Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q2"
+              name="q2"
+              [items]="q2Items"
+              [(ngModel)]="q2Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q2Response">
+              <label class="notes-label">
+                <span *ngIf="q2Response == 'Yes'"
+                  >Awesome! What features help you the most?</span
+                >
+                <span *ngIf="q2Response == 'No'"
+                  >What could we do to address your use case more effectively?</span
+                >
+                <span *ngIf="q2Response == 'Not Sure Yet'"
+                  >What questions or concerns do you have?</span
+                >
+              </label>
+              <textarea
+                id="q2N"
+                name="q2N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q2Notes"
+              ></textarea>
+              <div class="checkbox-wrapper" *ngIf="q2Response == 'Not Sure Yet'">
+                <input
+                  class="styled-checkbox"
+                  id="q2C"
+                  name="q2C"
+                  type="checkbox"
+                  [(ngModel)]="q2ContactOptIn"
+                />
+                <label for="q2C"
+                  >I would like to be contacted by the Customer Success team to discuss my
+                  use case.</label
+                >
+              </div>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(2)"
+              [disabled]="!q2Response || !q2Notes"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--THIRD QUESTION-->
+        <div *ngIf="question == 3" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q3Label }}</div>
+            <div class="question">{{ q3Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q3"
+              name="q3"
+              [items]="q3Items"
+              [(ngModel)]="q3Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q3Response">
+              <label class="notes-label">
+                <span *ngIf="q3Response == 'Plan to fully integrate into my organization’s InfoSec program.'">
+                  Optional: This project has been a labor of love, and we’re so stoked to hear that it’s helping your organization!
+                  Please let us know what else we might offer to help your efforts.
+                </span>
+                <span *ngIf="q3Response == 'Will continue to use the app in the near-term.'">
+                  That’s awesome. Solid foundations are built one brick at a time.
+                  Please let us know what else we might offer to help your efforts. 
+                </span>
+                <span
+                  *ngIf="q3Response == 'Have signed up and about to get started.'"
+                >
+                  Woo hoo! Do you have a dream feature/functionality in mind? 
+                </span>
+                <span *ngIf="q3Response == 'Still trying to figure out if Tentacle will address our needs.'">
+                  We totally get it. The InfoSec space can be challenging and time-intensive.
+                  Is there a key feature/functionality that you’re looking for? 
+                </span>
+                <span *ngIf="q3Response == 'Don’t plan to utilize.'">
+                  Bummer. What could we do differently to better address your desired use case?
+                </span>
+              </label>
+              <textarea
+                id="q3N"
+                name="q3N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q3Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(3)"
+              [disabled]="!q3Response || (!q3Notes && q3Response != 'Plan to fully integrate into my organization’s InfoSec program.')"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--FOURTH QUESTION-->
+        <div *ngIf="question == 4" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q4Label }}</div>
+            <div class="question">{{ q4Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q4"
+              name="q4"
+              [items]="q4Items"
+              [(ngModel)]="q4Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q4Response">
+              <label class="notes-label">
+                <span *ngIf="q4Response == '1'">Argh. We’re sorry to hear it. Which aspect(s) were too slow? Too confusing?</span>
+                <span *ngIf="q4Response == '2'">Which aspect(s) were too slow? Which were most helpful and informative?</span>
+                <span *ngIf="q4Response == '3'">How can we make it even better?</span>
+                <span *ngIf="q4Response == '4'">Great to hear! Which parts really stood out?</span>
+                <span *ngIf="q4Response == '5'">Awesome! What surprised you?</span>
+              </label>
+              <textarea
+                id="q4N"
+                name="q4N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q4Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(4)"
+              [disabled]="!q4Response || !q4Notes"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION FIVE-->
+        <div *ngIf="question == 5" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q5Label }}</div>
+            <div class="question">{{ q5Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q5"
+              name="q5"
+              [items]="q5Items"
+              [(ngModel)]="q5Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q5Response">
+              <label class="notes-label">
+                <span *ngIf="q5Response == '1'">
+                  Regrettable, yet understandable that our app may not address all
+                  organizations’ particular use cases. Which use case(s) were you hoping we would address?
+                </span>
+                <span *ngIf="q5Response == '2'">
+                  That’s not good! Please tell us what was confusing and what support would have been useful.
+                </span>
+                <span *ngIf="q5Response == '3'">
+                  Good! Any advice on what we could do to further improve the process?
+                </span>
+                <span *ngIf="q5Response == '4'">
+                  Great! What questions do you still have about Tentacle?
+                </span>
+                <span *ngIf="q5Response == '5'">
+                  We love to hear it! Even so, what could we have done even better?
+                </span>
+              </label>
+              <textarea
+                id="q5N"
+                name="q5N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q5Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(5)"
+              [disabled]="!q5Response || !q5Notes"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION SIX-->
+        <div *ngIf="question == 6" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q6Label }}</div>
+            <div class="question">{{ q6Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q6"
+              name="q6"
+              [items]="q6Items"
+              [(ngModel)]="q6Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q6Response">
+              <label class="notes-label">
+                <span *ngIf="q6Response == '1'">
+                  We are very sorry to hear this. What content should we add?
+                  How would you change the existing content?
+                </span>
+                <span *ngIf="q6Response == '2'">
+                  That’s not good. Please let us know the ways in which we fell short of your expectations.
+                </span>
+                <span *ngIf="q6Response == '3'">
+                  Good! Which content is most helpful to you? What would you like to see added in the future?
+                </span>
+                <span *ngIf="q6Response == '4'">
+                  Great! Which content is most impressive to you? What would you like to see added in the future?
+                </span>
+                <span *ngIf="q6Response == '5'">
+                  Awesome! Any content or Framework suggestions for the future?
+                </span>
+              </label>
+              <textarea
+                id="q6N"
+                name="q6N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q6Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(6)"
+              [disabled]="!q6Response || !q6Notes"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION SEVEN-->
+        <div *ngIf="question == 7" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q7Label }}</div>
+            <div class="question">{{ q7Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q7"
+              name="q7"
+              [items]="q7Items"
+              [(ngModel)]="q7Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q7Response">
+              <label class="notes-label">
+                <span *ngIf="q7Response == 'Great price for the value.'">
+                  Awesome! What are the most valuable features?
+                  Any additional suggestions for our subscription services? 
+                </span>
+                <span *ngIf="q7Response == 'Fair price for the value.'">
+                  What are the most valuable features?
+                  What additional features could we add to increase our value? 
+                </span>
+                <span *ngIf="q7Response == 'Expensive – yet worth the price.'">
+                  What are the most valuable features?
+                  Are there features we could add to better justify our pricing? 
+                </span>
+                <span *ngIf="q7Response == 'Too expensive. Not worth the price.'">
+                  What price levels do you feel better align with our offering?
+                  Are there features we could add to better justify our prices? 
+                </span>
+                <span *ngIf="q7Response == 'I haven’t looked at the pricing.'">
+                  Based on your experience thus far, what price levels or ranges do you think would be fair? 
+                </span>
+                <span *ngIf="q7Response == 'I plan to only use the Free Tier.'">
+                  What additional features could we add to our paid tiers that might prompt you to consider a paid subscription? 
+                </span>
+              </label>
+              <textarea
+                id="q7N"
+                name="q7N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q7Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(7)"
+              [disabled]="!q7Response || !q7Notes"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION EIGHT-->
+        <div *ngIf="question == 8" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q8Label }}</div>
+            <div class="question">{{ q8Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q8"
+              name="q8"
+              [items]="q8Items"
+              [(ngModel)]="q8Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q8Response">
+              <label class="notes-label">
+                Optional: We would love to hear your feedback on our Tentacle Connections functionality!
+              </label>
+              <textarea
+                id="q8N"
+                name="q8N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q8Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(8)"
+              [disabled]="!q8Response"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION NINE-->
+        <div *ngIf="question == 9" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q9Label }}</div>
+            <div class="question">{{ q9Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q9"
+              name="q9"
+              [items]="q9Items"
+              [(ngModel)]="q9Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q9Response">
+              <label class="notes-label">
+                Optional: We would love to hear your feedback on this feature.
+              </label>
+              <textarea
+                id="q9N"
+                name="q9N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q9Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(9)"
+              [disabled]="!q9Response"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION 10-->
+        <div *ngIf="question == 10" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q10Label }}</div>
+            <div class="question">{{ q10Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q10"
+              name="q10"
+              [items]="q10Items"
+              [(ngModel)]="q10Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q10Response">
+              <label class="notes-label">
+                Optional: We would love to hear your feedback on this feature.
+              </label>
+              <textarea
+                id="q10N"
+                name="q10N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q10Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(10)"
+              [disabled]="!q10Response"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION 11-->
+        <div *ngIf="question == 11" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q11Label }}</div>
+            <div class="question">{{ q11Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q11"
+              name="q11"
+              [items]="q11Items"
+              [(ngModel)]="q11Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q11Response">
+              <label class="notes-label">
+                Optional: We would love to hear your feedback on this feature.
+              </label>
+              <textarea
+                id="q11N"
+                name="q11N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q11Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(11)"
+              [disabled]="!q11Response"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION 12-->
+        <div *ngIf="question == 12" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q12Label }}</div>
+            <div class="question">{{ q12Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q12"
+              name="q12"
+              [items]="q12Items"
+              [(ngModel)]="q12Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q12Response">
+              <label class="notes-label">
+                <span *ngIf="q12Response != 'Other'">
+                  Optional: Are there any specific features we could add or improve upon to help you in this area?
+                </span>
+                <span *ngIf="q12Response == 'Other'">
+                  Please describe your top area(s) of interest.
+                </span>
+              </label>
+              <textarea
+                id="q12N"
+                name="q12N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q12Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(12)"
+              [disabled]="!q12Response || (!q12Notes && q12Response == 'Other')"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION 13-->
+        <div *ngIf="question == 13" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q13Label }}</div>
+            <div class="question">{{ q13Text }}</div>
+          </div>
+          <div class="form-section">
+            <div class="notes-wrapper" style="margin-top: 0px">
+              <div
+                class="character-remaining-prompt"
+                *ngIf="q13Response && q13Response.length < 100"
+              >
+                <div class="progress-prompt">
+                  <span>Fill the feedback bar to continue!</span>
+                </div>
+                <div class="char-progress-indicator">
+                  <div class="char-progress" [style.width.%]="q13Response.length"></div>
+                </div>
+              </div>
+              <textarea
+                id="q13N"
+                name="q13N"
+                placeholder="Bring on the feedback..."
+                [(ngModel)]="q13Response"
+                style="min-height: 200px"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(13)"
+              [disabled]="!q13Response || q13Response.length < 100"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION 14-->
+        <div *ngIf="question == 14" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q14Label }}</div>
+            <div class="question">{{ q14Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q14"
+              name="q14"
+              [items]="q14Items"
+              [(ngModel)]="q14Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q14Response == 'Other'">
+              <label class="notes-label">Please elaborate?</label>
+              <textarea
+                id="q14N"
+                name="q14N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q14Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(14)"
+              [disabled]="!q14Response || (q14Response == 'Other' && !q14Notes)"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION 15-->
+        <div *ngIf="question == 15" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q15Label }}</div>
+            <div class="question">{{ q15Text }}</div>
+          </div>
+          <div class="form-section">
+            <radio-button
+              id="q15"
+              name="q15"
+              [items]="q15Items"
+              [(ngModel)]="q15Response"
+              required
+            >
+            </radio-button>
+            <div class="notes-wrapper" *ngIf="q15Response">
+              <label class="notes-label">
+                Optional: What are the primary factors driving your decision (functionality, pricing, other)?
+              </label>
+              <textarea
+                id="q15N"
+                name="q15N"
+                placeholder="Enter Response..."
+                [(ngModel)]="q15Notes"
+              ></textarea>
+            </div>
+          </div>
+          <div class="footer-section">
+            <button class="back-button" (click)="onClickQuestionBack()">
+              <img
+                src="assets/icons/chevron-left.svg"
+                height="12px"
+                width="12px"
+                alt="back"
+              />
+            </button>
+            <button
+              class="next-button"
+              (click)="onClickResponse(15)"
+              [disabled]="!q15Response"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!--QUESTION 16-->
+        <div *ngIf="question == 16" class="survey-content">
+          <div class="header-section">
+            <div class="title">{{ q16Label }}</div>
+            <div class="question">{{ q16Text }}</div>
+          </div>
+          <form #myForm="ngForm" class="form form-register">
+            <div class="form-section address-section-wrapper">
+              <div class="form-field">
+                <label class="user" for="addressOne"
+                  ><span class="">Address 1</span></label
+                >
+                <input
+                  name="addressOne"
+                  id="addressOne"
+                  type="text"
+                  class="form-input"
+                  [(ngModel)]="addressOne"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label class="user" for="addressTwo"
+                  ><span class="">Address 2</span></label
+                >
+                <input
+                  name="addressTwo"
+                  id="addressTwo"
+                  type="text"
+                  class="form-input"
+                  [(ngModel)]="addressTwo"
+                />
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <div class="form-field" style="flex-basis: 45%; margin-right: 10px">
+                  <label class="user" for="city"><span class="">City</span></label>
+                  <input
+                    name="city"
+                    id="city"
+                    type="text"
+                    class="form-input"
+                    [(ngModel)]="city"
+                    required
+                  />
+                </div>
+                <div class="form-field" style="flex-basis: 30%; margin-right: 10px">
+                  <label class="user" for="state"><span class="">State</span></label>
+                  <input
+                    name="state"
+                    id="state"
+                    type="text"
+                    class="form-input"
+                    [(ngModel)]="state"
+                    required
+                  />
+                </div>
+                <div class="form-field" style="flex-basis: 25%">
+                  <label class="user" for="postalCode"><span class="">Zip</span></label>
+                  <input
+                    name="postalCode"
+                    id="postalCode"
+                    type="text"
+                    class="form-input"
+                    [(ngModel)]="postalCode"
+                    required
+                  />
+                </div>
+              </div>
+              <div
+                class="form-field"
+                style="max-width: 400px; margin-bottom: 56px; margin-top: 16px"
+              >
+                <label class="user" for="tshirt"
+                  ><span class=""
+                    >We are throwing in a T-Shirt too. Select a size</span
+                  ></label
+                >
+                <select name="tshirt" id="tshirt" [(ngModel)]="tShirtSize" required>
+                  <option [ngValue]="undefined" disabled selected="true">
+                    Select Your Size
+                  </option>
+                  <option value="Sm">SM</option>
+                  <option value="MD">MD</option>
+                  <option value="LG">LG</option>
+                  <option value="XL">XL</option>
+                  <option value="XXL">2XL</option>
+                  <option value="XXL">3XL</option>
+                </select>
+              </div>
+            </div>
+            <div class="footer-section">
+              <button class="back-button" (click)="onClickQuestionBack()">
+                <img
+                  src="assets/icons/chevron-left.svg"
+                  height="12px"
+                  width="12px"
+                  alt="back"
+                />
+              </button>
+              <button
+                class="next-button"
+                (click)="onClickCompleteSurvey()"
+                [disabled]="myForm.invalid"
+              >
+                Submit My Survey Responses
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,144 @@
+<ng-container *ngIf="useCaseContent" class="spotlight-container">
+  <div class="hero-container">
+    <div class="useCase-hero">
+      <div class="body-content">
+        <h1 class="hero-title" [innerText]="useCaseContent.heroTitle"></h1>
+        <h2 class="hero-subtitle">{{ useCaseContent.heroDescription }}</h2>
+        <div class="hero-actions">
+          <button class="cta-button" (click)="onClickHeroConversion()">
+            {{ getStartedLabel }}
+          </button>
+          <a routerLink="/schedule-demo" class="cta-button-outline">
+            {{ demoLabel }}
+          </a>
+        </div>
+      </div>
+      <ng-container *ngIf="useCaseContent.heroImage">
+        <img class="hero-image" [src]="useCaseContent.heroImage" />
+      </ng-container>
+      <ng-container *ngIf="useCaseContent.heroVideo">
+        <video class="hero-image" autoplay muted [src]="useCaseContent.heroVideo"></video>
+      </ng-container>
+    </div>
+  </div>
+  <frameworks-info-strip [headerText]="infoStripText"></frameworks-info-strip>
+  <ng-container *ngIf="useCaseContent.useCaseFocus">
+    <div class="focus-section">
+      <div class="container">
+        <h2 class="section-header">{{ useCaseContent.useCaseFocus.title }}</h2>
+        <div class="focus-features">
+          <ng-container *ngFor="let feature of useCaseContent.useCaseFocus.features">
+            <div class="card">
+              <div class="graphic">
+                <mat-icon [svgIcon]="feature.iconName"></mat-icon>
+              </div>
+              <h3 class="title">{{ feature.title }}</h3>
+              <p class="body">{{ feature.description }}</p>
+            </div>
+          </ng-container>
+        </div>
+      </div>
+    </div>
+  </ng-container>
+  <div class="rightImage-section">
+    <div class="section-text">
+      <h2 class="section-header" [innerText]="useCaseContent.sectionTitle1"></h2>
+      <p class="section-description">{{ useCaseContent.sectionDescription1 }}</p>
+    </div>
+    <!-- check whether video or image -->
+    <ng-container *ngIf="!checkIsVideo(useCaseContent.sectionImage1)">
+      <img class="section-image" [src]="useCaseContent.sectionImage1" />
+    </ng-container>
+    <ng-container *ngIf="checkIsVideo(useCaseContent.sectionImage1)">
+      <video
+        class="section-image"
+        autoplay
+        muted
+        [src]="useCaseContent.sectionImage1"
+      ></video>
+    </ng-container>
+  </div>
+  <div class="leftImage-section">
+    <img class="section-image" [src]="useCaseContent.sectionImage2" />
+    <div class="section-text">
+      <h2 class="section-header" [innerText]="useCaseContent.sectionTitle2"></h2>
+      <p class="section-description">{{ useCaseContent.sectionDescription2 }}</p>
+    </div>
+  </div>
+  <div class="rightImage-section">
+    <div class="section-text">
+      <h2 class="section-header" [innerText]="useCaseContent.sectionTitle3"></h2>
+      <p class="section-description">{{ useCaseContent.sectionDescription3 }}</p>
+    </div>
+    <!-- check whether video or image -->
+    <ng-container *ngIf="!checkIsVideo(useCaseContent.sectionImage3)">
+      <img class="section-image" [src]="useCaseContent.sectionImage3" />
+    </ng-container>
+    <ng-container *ngIf="checkIsVideo(useCaseContent.sectionImage3)">
+      <video
+        class="section-image"
+        autoplay
+        muted
+        [src]="useCaseContent.sectionImage3"
+      ></video>
+    </ng-container>
+  </div>
+  <div class="feature-section">
+    <div class="feature-content">
+      <h2 class="section-header">{{ useCaseContent.usefulFeatures.sectionTitle }}</h2>
+      <div class="features-container">
+        <ng-container *ngFor="let feature of useCaseContent.usefulFeatures.features">
+          <div class="useCaseFeature">
+            <h3 class="feature-heading">{{ feature.title }}</h3>
+            <p class="feature-text">{{ feature.description }}</p>
+          </div>
+        </ng-container>
+      </div>
+    </div>
+  </div>
+  <div class="quote-section">
+    <div class="quote-content">
+      <h2 class="section-header">{{ quoteHeader }}</h2>
+      <div class="quote-container">
+        <ng-container *ngFor="let testimonial of testimonials">
+          <div class="testimonial">
+            <p class="quote">
+              {{ testimonial.quote }}
+            </p>
+            <div class="quote-attribution">
+              <img
+                [src]="testimonial.logo"
+                class="quote-logo"
+                alt="Testimonial's Author's Logo"
+                width="75px"
+              />
+              <p class="author-details">
+                <span>{{ testimonial.authorDetails.name }}</span>
+                <span>{{ testimonial.authorDetails.role }}</span>
+                <span>{{ testimonial.authorDetails.company }}</span>
+              </p>
+            </div>
+          </div>
+        </ng-container>
+      </div>
+    </div>
+  </div>
+  <div class="proof-section"></div>
+  <div class="article-content-wrapper" *ngIf="useCaseContent.relatedArticles">
+    <h2 class="section-title-container">Related Articles</h2>
+    <div class="card-container">
+      <a
+        href="blog/post/{{ blog.url }}"
+        class="ten-blog-card"
+        *ngFor="let blog of useCaseContent.relatedArticles"
+      >
+        <div class="title">{{ blog?.name }}</div>
+        <div class="category">
+          {{ blog?.category }}
+        </div>
+        <div class="preview">{{ blog?.preview }}</div>
+      </a>
+    </div>
+  </div>
+  <conversion-bar [sectionTitle]="useCaseContent.conversionText"></conversion-bar>
+</ng-container>

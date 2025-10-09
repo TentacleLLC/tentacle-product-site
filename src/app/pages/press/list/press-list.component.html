@@ -1,0 +1,22 @@
+<hero-banner
+  [iconName]="heroBanner.iconName"
+  [heading]="heroBanner.heading"
+  [subtitle]="heroBanner.subtitle"
+>
+</hero-banner>
+
+<div class="standard-page-wrapper">
+  <div class="ten-blog-card-wrapper">
+    <ng-container *ngIf="articles">
+      <a
+        href="press/release/{{ a.url }}"
+        class="ten-blog-card"
+        *ngFor="let a of articles"
+      >
+        <div class="title">{{ a?.name }}</div>
+        <div class="date">Published: {{ a?.date }}</div>
+        <div class="preview">{{ a?.preview }}</div>
+      </a>
+    </ng-container>
+  </div>
+</div>

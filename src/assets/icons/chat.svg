@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="22px" viewBox="0 0 22 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Linear" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-dasharray="0,0" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7,18 C3,18 1,17 1,12 L1,7 C1,3 3,1 7,1 L15,1 C19,1 21,3 21,7 L21,12 C21,16 19,18 15,18 L14.5,18 C14.19,18 13.8899998,18.1499996 13.6999998,18.3999996 L12.1999998,20.3999996 C11.5399998,21.2799996 10.4600002,21.2799996 9.80000019,20.3999996 L8.30000019,18.3999996 C8.14000019,18.1799996 7.77000001,18 7.5,18 L7,18 Z M6,7 L16,7 M6,12 L12,12" id="Combined-Shape" stroke="#fff" stroke-width="1.5" fill-rule="nonzero"></path>
+    </g>
+</svg>

@@ -1,0 +1,25 @@
+.project-lottie-wrapper {
+    margin-top: 72px;
+    height: 413px;
+    box-shadow: 2px 10px 10px #eeeeee;
+    border-radius: 15px;
+    contain: content;
+    display: block;
+    @media screen and (max-width: 1200px) {
+        height: inherit;
+        box-shadow: none;
+        border-radius: none;
+        display: block;
+    }
+    @media screen and (max-width: 1080px) {
+        display: none;
+    }
+}
+
+.call-out-cards-wrapper {
+    width: 90%;
+    padding: 72px 0px 100px 0px;
+    @media screen and (max-width: 1080px) {
+        width: 100%
+    }
+}

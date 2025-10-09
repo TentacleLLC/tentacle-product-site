@@ -1,0 +1,8 @@
+.fixed-nav-offset {
+  height:70px;
+  width:100%;
+  display:block;
+  @media screen and (max-width: 768px) {
+    margin-bottom: 30px;
+  }
+}
