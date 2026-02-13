@@ -19,7 +19,6 @@ import { WelcomeComponent } from './welcome/welcome.component';
 import { BlogListComponent } from './blog/list/blog-list.component';
 import { BlogViewComponent } from './blog/view/blog-view.component';
 import { TermsComponent } from './terms/terms.component';
-import { PrivacyComponent } from './privacy/privacy.component';
 import { CookiesComponent } from './cookies/cookies.component';
 import { ContactComponent } from './contact/contact.component';
 import { AssessmentsComponent } from './assessments/assessments.component';
@@ -78,7 +77,6 @@ const PageComponents = {
   BlogListComponent,
   BlogViewComponent,
   TermsComponent,
-  PrivacyComponent,
   CookiesComponent,
   ContactComponent,
   AssessmentsComponent,

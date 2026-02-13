@@ -54,10 +54,6 @@ const routes: Routes = [
     component: PageComponents.TermsComponent,
   },
   {
-    path: RouteList.PRIVACY.path,
-    component: PageComponents.PrivacyComponent,
-  },
-  {
     path: RouteList.COOKIES.path,
     component: PageComponents.CookiesComponent,
   },

@@ -5,7 +5,7 @@ const POLICY_ROUTES = {
   },
   PRIVACY: {
     title: 'Privacy Policy',
-    path: 'privacy-policy',
+    path: 'https://www.cytracom.com/legal/privacy-policy',
   },
   TERMS: {
     title: 'Terms of Service',
